@@ -141,6 +141,13 @@ available. These are cost-reference changes, not changes to physical initial gra
 or executed joint trajectories. Labels include source directory to distinguish seeds
 reused across runs. Default output: `results/free_perturbations.png`.
 
+Saved experiments and provenance limits: [`results/README.md`](results/README.md).
+Historical posture-weight comparison and limitations: [`report.md`](report.md).
+
+Multi-trajectory analysis features and comparison rules are specified in
+[`docs/free_trajectory_analysis_plan.md`](docs/free_trajectory_analysis_plan.md);
+analysis script is not implemented yet.
+
 ## Files
 
 | File | Purpose |
