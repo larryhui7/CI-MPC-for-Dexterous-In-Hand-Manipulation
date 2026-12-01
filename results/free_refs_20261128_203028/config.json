@@ -1,0 +1,162 @@
+{
+  "cfg": {
+    "system": "free",
+    "urdf": "dg3fm/dg3f_m.urdf",
+    "mesh_dir": "dg3fm/meshes",
+    "build_dir": "build/free",
+    "results_dir": "results",
+    "meshcat_port": 7123,
+    "obj_radius": 0.04,
+    "obj_center": [
+      0.0,
+      0.0,
+      0.21
+    ],
+    "obj_mass": 1.0,
+    "mu": 1.0,
+    "hand_spheres": {
+      "2": [
+        [
+          0.0,
+          0.01,
+          0.011
+        ],
+        [
+          0.012,
+          0.01,
+          0.011
+        ],
+        [
+          0.024,
+          0.012,
+          0.011
+        ],
+        [
+          0.024,
+          0.027,
+          0.011
+        ]
+      ],
+      "3": [
+        [
+          0.008,
+          0.0125
+        ],
+        [
+          0.019,
+          0.0125
+        ],
+        [
+          0.03,
+          0.0125
+        ],
+        [
+          0.041,
+          0.0125
+        ]
+      ],
+      "4": [
+        [
+          0.016,
+          0.0112
+        ],
+        [
+          0.005,
+          0.0112
+        ],
+        [
+          0.027,
+          0.0112
+        ]
+      ],
+      "tip": [
+        [
+          0.0175,
+          0.011
+        ],
+        [
+          0.007,
+          0.011
+        ]
+      ]
+    },
+    "finger_azimuth": [
+      0.0,
+      2.0943951023931953,
+      -2.0943951023931953
+    ],
+    "grasp_j1": [
+      0.0,
+      -1.0471975511965976,
+      1.0471975511965976
+    ],
+    "grasp_gap": 0.001,
+    "grasp_elevation": 0.0,
+    "grasp_ik_guess": [
+      1.2,
+      0.6
+    ],
+    "h": 0.1,
+    "kappa": 100.0,
+    "Kp": 100.0,
+    "hinge_damping": 0.5,
+    "contact_detection_tolerance": 0.025,
+    "N": 10,
+    "u_max": 0.2,
+    "omega_ref": 0.29,
+    "w_obj": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      10000.0,
+      10000.0,
+      10000.0
+    ],
+    "w_posture": 0.1,
+    "w_posture_terminal_scale": 2.0,
+    "w_u": 1.0,
+    "mu_init": 0.001,
+    "tol_step": 1e-06,
+    "tol_rel_cost": 1e-05,
+    "max_iter_first": 100,
+    "max_iter_mpc": 20,
+    "mpc_steps": 200,
+    "contact_phi": 0.003,
+    "contact_dot_radius": 0.007
+  },
+  "amplitudes": [],
+  "seeds": [],
+  "nominal": true,
+  "sweep_axis": "w_posture",
+  "conditions": [
+    {
+      "w_posture": 0.25,
+      "w_posture_terminal": 0.2,
+      "ball_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "w_posture": 0.5,
+      "w_posture_terminal": 0.2,
+      "ball_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "w_posture": 1.0,
+      "w_posture_terminal": 0.2,
+      "ball_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "ball_position_target": "shifted initial position; hand fixed after nominal IK"
+}
