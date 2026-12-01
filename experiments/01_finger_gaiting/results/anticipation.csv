@@ -1,0 +1,15 @@
+finger,step,kind,lead
+0,4,break,4
+0,26,make,5
+0,42,break,3
+0,77,make,4
+1,1,break,1
+1,4,make,4
+1,8,break,8
+1,43,make,5
+1,59,break,3
+2,1,break,1
+2,8,make,8
+2,25,break,3
+2,60,make,5
+2,76,break,3

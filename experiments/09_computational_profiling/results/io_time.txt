@@ -1,0 +1,1 @@
+file I/O + plotting (excluded from all timings above): 0.402 s

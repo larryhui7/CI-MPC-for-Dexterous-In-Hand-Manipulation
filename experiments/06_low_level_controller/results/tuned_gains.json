@@ -1,0 +1,30 @@
+{
+  "dg3fm": {
+    "ff_pos": {
+      "kp_scale": 1.0
+    },
+    "osc": {
+      "osc_omega": 250.0,
+      "osc_k_null": 30.0
+    },
+    "contact": {
+      "cc_w_f": 0.03,
+      "cc_w_u": 30.0,
+      "kp_scale": 2.0
+    }
+  },
+  "allegro": {
+    "ff_pos": {
+      "kp_scale": 2.0
+    },
+    "osc": {
+      "osc_omega": 150.0,
+      "osc_k_null": 3.0
+    },
+    "contact": {
+      "cc_w_f": 0.001,
+      "cc_w_u": 30.0,
+      "kp_scale": 0.5
+    }
+  }
+}

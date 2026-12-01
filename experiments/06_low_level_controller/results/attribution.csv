@@ -1,0 +1,4 @@
+condition,planner_share,controller_share,interaction_share,grand_mean
+nominal,0.521816,0.233165,0.245019,0.791662
+disturbance,0.424413,0.233887,0.3417,0.791168
+mu=0.5,0.329184,0.23581,0.435006,0.783625

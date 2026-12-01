@@ -1,0 +1,85 @@
+config,component,n,mean_ms,median_ms,std_ms,p95_ms,max_ms
+N=5,collision detection (per call),180,0.0255033,0.02425,0.00520466,0.0357729,0.04925
+N=5,contact dynamics: forward CQDC step (per call),4020,0.364536,0.327771,0.099416,0.57421,1.28571
+N=5,contact optimization = forward - collision (per call),4020,0.339033,0.302268,0.099416,0.548707,1.26021
+N=5,linearization: step w/ gradients - forward (per call),1655,0.711474,0.689006,0.115143,0.936556,1.61805
+N=5,DDP backward pass (per call),331,0.664704,0.63375,0.0945497,0.851979,1.08775
+N=5,forward pass + line search rollout (per call),774,1.92619,1.91675,0.245389,2.33697,3.148
+N=5,warm start: shift (per MPC step),30,0.00491947,0.00452102,0.00086048,0.00690464,0.00725
+N=5,"total MPC solve (per MPC step, after the first)",29,110.001,94.6212,51.623,230.388,275.016
+N=10,collision detection (per call),330,0.022302,0.0213545,0.00429626,0.0317349,0.048875
+N=10,contact dynamics: forward CQDC step (per call),10970,0.340335,0.290542,0.101622,0.582656,1.32283
+N=10,contact optimization = forward - collision (per call),10970,0.318033,0.26824,0.101622,0.560354,1.30053
+N=10,linearization: step w/ gradients - forward (per call),4220,0.732344,0.682373,0.126647,1.00649,1.52629
+N=10,DDP backward pass (per call),422,1.33566,1.3186,0.154299,1.59274,2.31283
+N=10,forward pass + line search rollout (per call),1067,3.60479,3.51979,0.396156,4.32454,4.91058
+N=10,warm start: shift (per MPC step),30,0.00522097,0.0048955,0.000781153,0.00678764,0.00791601
+N=10,"total MPC solve (per MPC step, after the first)",29,274.97,245.181,92.0173,453.565,499.14
+N=20,collision detection (per call),630,0.0208413,0.019917,0.00415348,0.0284715,0.048583
+N=20,contact dynamics: forward CQDC step (per call),25580,0.328231,0.284458,0.0927383,0.513885,1.39796
+N=20,contact optimization = forward - collision (per call),25580,0.307389,0.263617,0.0927383,0.493044,1.37712
+N=20,linearization: step w/ gradients - forward (per call),8540,0.709242,0.667519,0.110561,0.941646,1.77431
+N=20,DDP backward pass (per call),427,2.54098,2.495,0.271377,2.9528,4.11821
+N=20,forward pass + line search rollout (per call),1249,6.95927,6.87367,0.438561,7.67946,9.90567
+N=20,warm start: shift (per MPC step),30,0.0057001,0.00535452,0.000942471,0.00684594,0.00891695
+N=20,"total MPC solve (per MPC step, after the first)",29,573.727,492.122,205.687,941.133,967.564
+N=40,collision detection (per call),1230,0.0187572,0.0180835,0.0036014,0.0228146,0.044292
+N=40,contact dynamics: forward CQDC step (per call),76280,0.326777,0.285333,0.0960904,0.503877,2.193
+N=40,contact optimization = forward - collision (per call),76280,0.308019,0.266576,0.0960904,0.48512,2.17424
+N=40,linearization: step w/ gradients - forward (per call),21520,0.713708,0.684369,0.140985,0.909895,3.60685
+N=40,DDP backward pass (per call),538,5.22732,5.12181,0.54606,6.07547,8.98521
+N=40,forward pass + line search rollout (per call),1877,13.8653,13.7654,0.968164,14.4696,33.493
+N=40,warm start: shift (per MPC step),30,0.00680553,0.00687502,0.000527162,0.00758721,0.00799994
+N=40,"total MPC solve (per MPC step, after the first)",29,1560.41,1595.06,367.61,1926.25,1949.04
+tol=10mm,collision detection (per call),330,0.0185626,0.0174375,0.00421632,0.0286375,0.040166
+tol=10mm,contact dynamics: forward CQDC step (per call),17380,0.212453,0.181708,0.0688733,0.34946,1.68979
+tol=10mm,contact optimization = forward - collision (per call),17380,0.193891,0.163145,0.0688733,0.330897,1.67123
+tol=10mm,linearization: step w/ gradients - forward (per call),4650,0.381362,0.351443,0.0786951,0.536986,1.05617
+tol=10mm,DDP backward pass (per call),465,1.28894,1.23946,0.152118,1.62177,1.84854
+tol=10mm,forward pass + line search rollout (per call),1708,2.32495,2.23258,0.290454,2.86839,4.71121
+tol=10mm,warm start: shift (per MPC step),30,0.00537637,0.00518747,0.000744971,0.00683126,0.00704196
+tol=10mm,"total MPC solve (per MPC step, after the first)",29,228.099,171.929,106.553,456.748,466.099
+tol=50mm,collision detection (per call),330,0.0398318,0.0375625,0.00839264,0.0609977,0.071041
+tol=50mm,contact dynamics: forward CQDC step (per call),12630,1.24983,0.999666,0.53681,2.51506,7.24783
+tol=50mm,contact optimization = forward - collision (per call),12630,1.21,0.959835,0.53681,2.47523,7.208
+tol=50mm,linearization: step w/ gradients - forward (per call),4200,2.9006,2.65334,0.64648,4.24347,8.75567
+tol=50mm,DDP backward pass (per call),420,1.36719,1.32998,0.157829,1.66559,2.11583
+tol=50mm,forward pass + line search rollout (per call),1233,12.7093,12.0986,2.34255,17.11,23.0085
+tol=50mm,warm start: shift (per MPC step),30,0.006518,0.00639597,0.000894773,0.00796874,0.00974996
+tol=50mm,"total MPC solve (per MPC step, after the first)",29,1032.76,800.699,592.42,2192.43,2891.24
+tol=100mm,collision detection (per call),330,0.115556,0.112208,0.0130393,0.151584,0.174792
+tol=100mm,contact dynamics: forward CQDC step (per call),10680,7.61606,6.91775,2.2858,11.9062,50.1867
+tol=100mm,contact optimization = forward - collision (per call),10680,7.5005,6.80219,2.2858,11.7906,50.0711
+tol=100mm,linearization: step w/ gradients - forward (per call),4320,17.9954,17.4843,2.53696,22.5743,59.2477
+tol=100mm,DDP backward pass (per call),432,1.45178,1.44417,0.139959,1.66921,2.06337
+tol=100mm,forward pass + line search rollout (per call),1038,76.4051,76.9294,8.03334,87.805,144.736
+tol=100mm,warm start: shift (per MPC step),30,0.00827216,0.00787448,0.00111523,0.0103644,0.011875
+tol=100mm,"total MPC solve (per MPC step, after the first)",29,6087.34,5475.45,2197.36,9654.57,9817.41
+free (19 states),collision detection (per call),330,0.0230007,0.021917,0.00422785,0.0321411,0.045541
+free (19 states),contact dynamics: forward CQDC step (per call),5250,0.453461,0.436583,0.0543893,0.574123,1.66562
+free (19 states),contact optimization = forward - collision (per call),5250,0.43046,0.413582,0.0543893,0.551122,1.64262
+free (19 states),linearization: step w/ gradients - forward (per call),2540,0.954215,0.969164,0.100144,1.10405,1.5755
+free (19 states),DDP backward pass (per call),254,1.16703,1.15971,0.0306996,1.22123,1.35825
+free (19 states),forward pass + line search rollout (per call),495,4.75639,4.78896,0.247201,5.13086,6.06158
+free (19 states),warm start: shift (per MPC step),30,0.00547637,0.00491648,0.0015707,0.00683767,0.013167
+free (19 states),"total MPC solve (per MPC step, after the first)",29,213.004,213.171,39.121,274.015,304.882
+"allegro (4 fingers, 16 dof)",collision detection (per call),330,0.0124789,0.011417,0.00340261,0.0191464,0.032583
+"allegro (4 fingers, 16 dof)",contact dynamics: forward CQDC step (per call),11930,0.427263,0.40625,0.111527,0.644398,1.71996
+"allegro (4 fingers, 16 dof)",contact optimization = forward - collision (per call),11930,0.414784,0.393771,0.111527,0.631919,1.70748
+"allegro (4 fingers, 16 dof)",linearization: step w/ gradients - forward (per call),3640,0.810645,0.788591,0.118223,1.00908,1.47999
+"allegro (4 fingers, 16 dof)",DDP backward pass (per call),364,1.31824,1.28119,0.140471,1.59834,1.96863
+"allegro (4 fingers, 16 dof)",forward pass + line search rollout (per call),1163,4.474,4.35454,0.411895,5.25265,7.77842
+"allegro (4 fingers, 16 dof)",warm start: shift (per MPC step),30,0.0051598,0.004834,0.000840737,0.00677137,0.00725
+"allegro (4 fingers, 16 dof)","total MPC solve (per MPC step, after the first)",29,303.936,222.314,178.776,564.181,711.518
+low-level pd,physics plant AdvanceTo,100,0.67249,0.657062,0.0559402,0.789394,0.949083
+low-level pd,wall time per simulated second,1,7285.77,,,,
+low-level ff_torque,physics plant AdvanceTo,100,0.902974,0.88598,0.080023,1.08112,1.18808
+low-level ff_torque,wall time per simulated second,1,4303.31,,,,
+low-level ff_pos,physics plant AdvanceTo,100,0.911733,0.901812,0.0718442,1.08021,1.206
+low-level ff_pos,wall time per simulated second,1,4224.08,,,,
+low-level contact,contact controller LQ solve,100,2.48228,2.47683,0.0434825,2.56129,2.73321
+low-level contact,physics plant AdvanceTo,100,0.895596,0.854396,0.0748662,1.02586,1.14338
+low-level contact,wall time per simulated second,1,4669.12,,,,
+low-level osc,OSC torque computation,1000,0.0775874,0.076375,0.00533956,0.0827973,0.149042
+low-level osc,physics plant AdvanceTo,1000,0.0752423,0.071584,0.0147641,0.0889274,0.233083
+low-level osc,wall time per simulated second,1,4344.25,,,,

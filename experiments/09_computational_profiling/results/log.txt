@@ -1,0 +1,13 @@
+profiling N=5
+profiling N=10
+profiling N=20
+profiling N=40
+profiling tol=10mm
+profiling tol=50mm
+profiling tol=100mm
+profiling free (19 states)
+profiling allegro (4 fingers, 16 dof)
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/09_computational_profiling/results/timings.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/09_computational_profiling/results/scaling.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/09_computational_profiling/results/profile.png
+file I/O + plotting: 0.402 s

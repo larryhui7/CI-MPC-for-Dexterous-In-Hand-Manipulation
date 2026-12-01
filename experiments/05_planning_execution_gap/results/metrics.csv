@@ -1,0 +1,8 @@
+plant,controller,execution,rotation_deg,rot_speed,slip_mm_s,joint_speed,final_err_deg,ratio,max_tau,plan_fail,contact_frac,frac_planned_force_at_distance,contact_mode_agreement,planned_force_median_N,measured_force_median_N,planned_joint_torque_max,planned_torque_over_2Nm,one_step_yaw_err_deg,one_step_joint_err_mrad,planner_failures,min_planned_tip_phi_mm
+physics,pd,closed loop,0,0,nan,0.184292,-362.109,0,0.208049,0,0,,,,,,,,,,
+physics,contact,closed loop,363.186,0.79235,4.556,0.112926,1.07699,1.00297,7.99756,0,0.357917,,,,,,,,,,
+physics,pd,open-loop replay,0,0,nan,0.0873896,-362.109,0,0.132187,0,0,,,,,,,,,,
+physics,contact,open-loop replay,356.308,0.777344,6.74011,0.104152,-5.80089,0.98398,3.94499,0,0.324167,,,,,,,,,,
+model,-,closed loop,362.103,,,,,0.999983,,,,,,,,,,,,,
+exact,-,closed loop,362.815,,,,,1.00195,,,,,,,,,,,,,
+summary,,,,,,,,,,,,0.183845,0.925,82.997,93.0642,7.12749,1,1.10679,8.84591,0,0.567595

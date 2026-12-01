@@ -1,0 +1,25 @@
+parameter,controller,nominal,successful_values,failed_values,min_ratio
+object mass x,contact,1,0.25 4 16,,0.998663
+object mass x,ff_pos,1,0.25 4 16,,0.999807
+object inertia x,contact,1,10 100 1000,,0.980489
+object inertia x,ff_pos,1,10 100 1000,,0.999799
+friction mu,contact,1,0.2 0.4 0.7 1.5,,0.957838
+friction mu,ff_pos,1,0.4 0.7 1.5,0.2,0.586525
+contact stiffness [N/m],contact,30000,3000 100000 300000,10000,0.0304497
+contact stiffness [N/m],ff_pos,30000,3000 10000 100000 300000,,0.992781
+dissipation [s/m],contact,5,0.5 50,,0.997233
+dissipation [s/m],ff_pos,5,0.5 50,,0.99971
+object radius [mm],contact,0.04,0.038 0.042 0.044,0.036,0.021923
+object radius [mm],ff_pos,0.04,0.038 0.042 0.044,0.036,0.687362
+hinge damping [N m s],contact,0.5,0.125 0.25 1 2,,0.996513
+hinge damping [N m s],ff_pos,0.5,0.125 0.25 1,2,0.519816
+effort limit [N m],contact,10,1 2 5,0.5,0.247111
+effort limit [N m],ff_pos,10,2 5,0.5 1,0.168564
+joint stiffness x,contact,1,0.3 3,,1.00012
+joint stiffness x,ff_pos,1,0.3,3,0.650286
+disturbance [N m],contact,0,0.1 0.3 1,,0.997171
+disturbance [N m],ff_pos,0,0.1 0.3 1,,0.995388
+"state noise x (0.01 rad hand, 0.01 rad object)",contact,0,0.5 1 3,,0.997015
+"state noise x (0.01 rad hand, 0.01 rad object)",ff_pos,0,0.5 1 3,,0.916207
+delay [s],contact,0,0.02 0.05 0.1 0.2,,0.809014
+delay [s],ff_pos,0,0.02,0.05 0.1 0.2,0.549488

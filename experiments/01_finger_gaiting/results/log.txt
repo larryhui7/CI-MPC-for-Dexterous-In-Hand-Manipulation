@@ -1,0 +1,21 @@
+== baseline closed loop (full logging) ==
+{'rotation_deg': np.float64(362.103), 'commanded_deg': np.float64(362.109), 'ratio': np.float64(1.0), 'success': True, 'final_err_deg': np.float64(-0.006), 'mean_abs_err_deg': np.float64(0.023), 'min_recontacts': 2, 'total_recontacts': 6, 'gaiting': True, 'mean_duty': 0.325, 'first_contact_step': 0, 'mean_solve_ms': 295.641, 'mean_iters': 12.949, 'torque_far_frac': 0.329}
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/baseline_timeline.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/simulation.mp4
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/anticipation.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/predicted_vs_realized.png
+break: 8 events, never predicted 0, lead [steps] median 3.0, max 8 (N = 10)
+make: 6 events, never predicted 0, lead [steps] median 5.0, max 8 (N = 10)
+plans containing a full break -> make cycle of one finger: 1.25%
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/force_vs_distance.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/counterfactual.csv
+counterfactual (4 releases): J(push warm start, optimized) - J(MPC) median -0.0001; push init cost / MPC cost median 13.38; push solution keeps contact in plan: 0%
+planner kappa -> exact-plant rotation ratio: {10.0: np.float64(1.005), 30.0: np.float64(1.001), 100.0: np.float64(1.002), 300.0: np.float64(1.001), 1000.0: np.float64(1.001)}
+share of torque from fingers beyond 3 mm (planning model): {'w_posture=0.0': 0.18, 'w_posture=0.003': 0.19, 'w_posture=0.01': 0.19, 'w_posture=0.03': 0.28, 'w_posture=0.1': 0.33, 'w_posture=0.3': 0.36, 'w_posture=1.0': 0.39, 'w_posture=3.0': 0.37, 'kappa=10.0': 0.97, 'kappa=30.0': 0.4, 'kappa=100.0': 0.33, 'kappa=300.0': 0.26, 'kappa=1000.0': 0.13, 'kappa=3000.0': 0.1, 'omega_ref=0.2': 0.35, 'omega_ref=0.4': 0.34, 'omega_ref=0.79': 0.33, 'omega_ref=1.2': 0.23, 'omega_ref=1.6': 0.14, 'N=1': 0.42, 'N=2': 0.4, 'N=4': 0.33, 'N=6': 0.31, 'N=10': 0.33, 'N=15': 0.33, 'w_posture_terminal_scale=0.0': 0.32, 'w_posture_terminal_scale=1.0': 0.33, 'w_posture_terminal_scale=10.0': 0.35, 'w_posture_terminal_scale=30.0': 0.33, 'u_max=0.02': 0.04, 'u_max=0.05': 0.33, 'u_max=0.1': 0.38, 'joint_limits=urdf': 0.33, 'joint_limits=relaxed': 0.33}
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/ablations.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/ablations.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/gait_ablations.png
+long plan N=40: final yaw 181.0 deg (ref 181.1); re-contacts per finger [1 1 2], releases [2 2 2]
+long plan N=80: final yaw 362.1 deg (ref 362.1); re-contacts per finger [4 4 3], releases [5 4 4]
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/long_horizon_plans.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/long_plans.csv

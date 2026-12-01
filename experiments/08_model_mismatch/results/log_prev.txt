@@ -1,0 +1,10 @@
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/08_model_mismatch/results/metrics.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/08_model_mismatch/results/one_at_a_time.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/08_model_mismatch/results/monte_carlo.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/08_model_mismatch/results/envelope.csv

@@ -1,0 +1,7 @@
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/06_low_level_controller/results/tuning.csv
+dg3fm    ff_pos   best {'kp_scale': 1.0}: ratio 1.000, slip 4.5 mm/s, final error -0.08 deg, max torque 3.9 N m
+dg3fm    osc      best {'osc_omega': 250.0, 'osc_k_null': 30.0}: ratio 1.001, slip 4.9 mm/s, final error 0.35 deg, max torque 4.5 N m
+dg3fm    contact  best {'cc_w_f': 0.03, 'cc_w_u': 30.0, 'kp_scale': 2.0}: ratio 1.000, slip 3.1 mm/s, final error -0.01 deg, max torque 10.0 N m
+allegro  ff_pos   best {'kp_scale': 2.0}: ratio 0.437, slip 1.7 mm/s, final error -203.96 deg, max torque 10.0 N m
+allegro  osc      best {'osc_omega': 150.0, 'osc_k_null': 3.0}: ratio 1.005, slip 8.2 mm/s, final error 1.93 deg, max torque 5.6 N m
+allegro  contact  best {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5}: ratio 0.994, slip 9.0 mm/s, final error -2.14 deg, max torque 10.0 N m

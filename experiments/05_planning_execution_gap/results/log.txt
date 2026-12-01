@@ -1,0 +1,3 @@
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/metrics.csv
+{'frac_planned_force_at_distance': 0.1838447879559373, 'contact_mode_agreement': 0.925, 'planned_force_median_N': 82.9969971829749, 'measured_force_median_N': 93.0641672380761, 'planned_joint_torque_max': 7.127491468592363, 'planned_torque_over_2Nm': 1.0, 'one_step_yaw_err_deg': 1.1067898333799406, 'one_step_joint_err_mrad': 8.845905168825526, 'planner_failures': 0, 'min_planned_tip_phi_mm': 0.5675952460013449}
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/plan_vs_execution.png

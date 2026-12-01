@@ -5,7 +5,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_dg_mount.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_dg_mount.dae" />
       </geometry>
     </visual>
     </link>
@@ -18,7 +18,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_dg_base.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_dg_base.dae" />
       </geometry>
     </visual>
     </link>
@@ -37,7 +37,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_1_1.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_1_1.dae" />
       </geometry>
     </visual>
     </link>
@@ -58,7 +58,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_1_2.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_1_2.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_1_2_sphere0"><origin xyz="0.0 0.0 0.01" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_2_sphere1"><origin xyz="0.012 0.0 0.01" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_2_sphere2"><origin xyz="0.024 0.0 0.012" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_2_sphere3"><origin xyz="0.024 0.0 0.027" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -79,7 +79,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_1_3.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_1_3.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_1_3_sphere0"><origin xyz="0.008 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_3_sphere1"><origin xyz="0.019 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_3_sphere2"><origin xyz="0.03 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_3_sphere3"><origin xyz="0.041 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -100,7 +100,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_1_4.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_1_4.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_1_4_sphere0"><origin xyz="0.016 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_4_sphere1"><origin xyz="0.005 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_4_sphere2"><origin xyz="0.027 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -121,7 +121,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_1_tip.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_1_tip.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_1_tip_sphere0"><origin xyz="0.0175 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_1_tip_sphere1"><origin xyz="0.007 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -140,7 +140,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_1.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_1.dae" />
       </geometry>
     </visual>
     </link>
@@ -161,7 +161,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_2.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_2.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_2_2_sphere0"><origin xyz="0.0 0.0 0.01" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_2_sphere1"><origin xyz="-0.012 0.0 0.01" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_2_sphere2"><origin xyz="-0.024 0.0 0.012" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_2_sphere3"><origin xyz="-0.024 0.0 0.027" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -182,7 +182,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_3.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_3.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_2_3_sphere0"><origin xyz="-0.008 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_3_sphere1"><origin xyz="-0.019 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_3_sphere2"><origin xyz="-0.03 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_3_sphere3"><origin xyz="-0.041 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -203,7 +203,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_4.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_4.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_2_4_sphere0"><origin xyz="-0.016 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_4_sphere1"><origin xyz="-0.005 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_4_sphere2"><origin xyz="-0.027 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -224,7 +224,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_tip.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_tip.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_2_tip_sphere0"><origin xyz="-0.0175 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_2_tip_sphere1"><origin xyz="-0.007 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -243,7 +243,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_1.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_1.dae" />
       </geometry>
     </visual>
     </link>
@@ -264,7 +264,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_2.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_2.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_3_2_sphere0"><origin xyz="0.0 0.0 0.01" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_2_sphere1"><origin xyz="-0.012 0.0 0.01" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_2_sphere2"><origin xyz="-0.024 0.0 0.012" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_2_sphere3"><origin xyz="-0.024 0.0 0.027" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -285,7 +285,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_3.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_3.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_3_3_sphere0"><origin xyz="-0.008 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_3_sphere1"><origin xyz="-0.019 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_3_sphere2"><origin xyz="-0.03 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_3_sphere3"><origin xyz="-0.041 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0125" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -306,7 +306,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_4.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_4.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_3_4_sphere0"><origin xyz="-0.016 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_4_sphere1"><origin xyz="-0.005 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_4_sphere2"><origin xyz="-0.027 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.0112" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>
@@ -327,7 +327,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/URDFs/dg3fm/meshes/l_23_tip.dae" />
+        <mesh filename="file:///Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/dg3fm/meshes/l_23_tip.dae" />
       </geometry>
     </visual>
     <collision name="l_dg_3_tip_sphere0"><origin xyz="-0.0175 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision><collision name="l_dg_3_tip_sphere1"><origin xyz="-0.007 0.0 0.0" rpy="0 0 0" /><geometry><sphere radius="0.011" /></geometry><drake:proximity_properties><drake:mu_static value="1.0" /><drake:mu_dynamic value="1.0" /></drake:proximity_properties></collision></link>

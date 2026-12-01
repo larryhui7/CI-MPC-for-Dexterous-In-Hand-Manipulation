@@ -1,0 +1,5 @@
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/04_trajectory_initialization/results/open_loop_metrics.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/04_trajectory_initialization/results/open_loop_init.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/04_trajectory_initialization/results/mpc_metrics.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/04_trajectory_initialization/results/mpc_init_gaits.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/04_trajectory_initialization/results/mpc_init.png

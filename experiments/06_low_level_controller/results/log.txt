@@ -1,0 +1,8 @@
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/06_low_level_controller/results/metrics.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/06_low_level_controller/results/controller_comparison.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/06_low_level_controller/results/yaw_traces.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/06_low_level_controller/results/gain_sensitivity.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/06_low_level_controller/results/attribution.csv
+{'condition': 'nominal', 'planner_share': np.float64(0.5218161712311087), 'controller_share': np.float64(0.23316524750660644), 'interaction_share': np.float64(0.24501858126228485), 'grand_mean': np.float64(0.7916617624570245)}
+{'condition': 'disturbance', 'planner_share': np.float64(0.4244128362403014), 'controller_share': np.float64(0.23388691319279356), 'interaction_share': np.float64(0.341700250566905), 'grand_mean': np.float64(0.7911678531152035)}
+{'condition': 'mu=0.5', 'planner_share': np.float64(0.3291839405330699), 'controller_share': np.float64(0.235810082114298), 'interaction_share': np.float64(0.43500597735263213), 'grand_mean': np.float64(0.7836251154676056)}
