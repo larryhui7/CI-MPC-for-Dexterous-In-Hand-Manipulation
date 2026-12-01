@@ -93,6 +93,54 @@ tilt, drop, joint limits, contact proximity, and solve time. Failed cases are
 recorded and sweep continues; interrupted cases do not have partial trajectories.
 Use `--output PATH` to choose a new output directory (existing directories refused).
 
+### Replay saved controls in inertial Drake dynamics
+
+`exact=True` in `ccp.step` selects qsim's **unsmoothed quasi-dynamic SOCP**;
+it does not integrate Drake `MultibodyPlant` dynamics.
+
+```bash
+uv run --python 3.12 --with drake --with scipy python replay_drake.py \
+  results/free_refs_20261128_200440/nominal_cond_1_wp_0.1_wt_0.2_ball_0_0_0.05.npz
+```
+
+`replay_drake.py` needs Drake, NumPy, SciPy, and Matplotlib, but not qsim.
+It starts from saved `x0` with **zero velocities** and applies saved increments
+without replanning. Default commands are `q_Drake + u_saved`, held for each
+saved MPC interval; `--command-mode recorded` instead uses fixed absolute
+`q_saved + u_saved` targets. These differ once trajectories diverge.
+
+The plant uses gravity, the same simplified sphere collision geometry, SAP
+point contact, 1 ms dynamics steps, and implicit joint PD control. Default Kp is
+saved `Kp`; Kd is 1 N m s/rad and actuator effort limit is 2 N m (source URDF
+limit). Override via `--kp`, `--kd`, `--effort-limit`, and `--dt`. This introduces
+inertia, actuator saturation, and servo dynamics absent from the quasi-dynamic
+model; it is a model-transfer diagnostic, not an isolated smoothing comparison
+or a closed-loop MPC test. No floor or artificial object damping is added.
+
+Outputs are `<trajectory>_drake_replay.npz` and a 12-panel comparison PNG;
+use `--output STEM` to choose another name (existing outputs refused). Contact
+forces are sampled at MPC boundaries, not averaged over the interval. Fingertip
+gaps beyond the diagnostic query's 1 m range are NaN. Yaw computed from quaternion
+z-twist becomes ill-conditioned near upside-down poses, so interpret it together
+with tilt and position after loss of grasp.
+
+### Plot reference perturbations
+
+Standalone NumPy/Matplotlib script; no Drake or simulation required:
+
+```bash
+~/.virtualenvs/uci-ridd/bin/python plot_free_perturbations.py \
+  results/free_refs_20261118_023122 results/free_refs_20261118_024127 \
+  --output results/free_perturbations.png --csv results/free_perturbations.csv
+```
+
+Accepts sweep directories or individual sweep `.npz` files. Heatmap shows signed
+`q_r_ref - x0[:12]` offsets, grouped by finger; magnitude panel compares actual RMS,
+maximum absolute offset, and requested pre-clipping RMS from `summary.csv` when
+available. These are cost-reference changes, not changes to physical initial grasp
+or executed joint trajectories. Labels include source directory to distinguish seeds
+reused across runs. Default output: `results/free_perturbations.png`.
+
 ## Files
 
 | File | Purpose |
