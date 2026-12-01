@@ -19,7 +19,8 @@ def make_costs(cfg, q_r_ref, q_o_ref):
     q_o_ref = q_o_ref.reshape(len(q_o_ref), -1)
     # weight matrices
     W_o, W_r, W_u = cfg["w_obj"], cfg["w_posture"], cfg["w_u"]
-    W_r_f = W_r * cfg["w_posture_terminal_scale"]  # terminal weight
+    # Optional absolute terminal weight; retain legacy multiplier otherwise.
+    W_r_f = cfg.get("w_posture_terminal", W_r * cfg["w_posture_terminal_scale"])
 
     def stage(x, u, i, terminal=False):
         W_r_i = W_r_f if terminal else W_r

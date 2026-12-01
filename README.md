@@ -26,6 +26,73 @@ hinge by some angle. We have made some modifications namely not using Croccodyl.
 
 You can acess Meshcat at **http://localhost:7123** only while the command is running; press Enter if you want to quit. `--no-meshcat` skips the viewer (and the "press Enter" prompt). All parameters are in the `CONFIGURATION` block at the top of `run_rotz.py`; `run_free.py` overrides only the Free-specific ones. Outputs go to `results/`.
 
+## Reference-posture sweep (Free system)
+
+Keep physical initial grasp and object target fixed; vary only fixed hand posture
+reference in the cost. This tests reference sensitivity, not different initial grasps.
+
+```bash
+# Smoke test: one perturbed reference, 10 MPC steps
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  .venv/bin/python -u sweep_free_refs.py --steps 10 --seeds 0 --amplitudes 0.05
+
+# Full sweep: 3 seeds x 3 amplitudes, 200 steps each
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  .venv/bin/python -u sweep_free_refs.py
+```
+
+Nominal baseline is skipped by default; add `--nominal` to include it.
+Each seed produces a random unit-RMS 12-joint direction, reused at each amplitude
+(default 0.02, 0.05, 0.1 rad RMS). References are clipped to joint limits; requested
+and actual offsets are recorded. These posture targets need not be valid grasps.
+Runs are sequential and headless. Solver settings remain unchanged.
+
+### Sweep posture weights and initial ball position
+
+```bash
+# Three separate one-factor-at-a-time sweeps. Remove --dry-run to execute.
+.venv/bin/python -u sweep_free_refs.py --w-posture 0.1 0.5 1.0 --dry-run
+
+.venv/bin/python -u sweep_free_refs.py --w-posture-terminal 0.1 0.5 1.0 --dry-run
+
+.venv/bin/python -u sweep_free_refs.py \
+  --ball-offset 0 0 0 --ball-offset 0 0 0.005 --ball-offset 0 0 0.01 --dry-run
+```
+
+`--w-posture-terminal` specifies **absolute terminal posture weights**, not
+`w_posture_terminal_scale`. Stage-weight sweeps hold the **absolute terminal
+weight fixed** at its baseline value (normally baseline `w_posture` times
+`w_posture_terminal_scale`), rather than changing both weights together.
+Terminal-weight sweeps hold stage weight fixed. Zero weights are allowed.
+
+Repeat `--ball-offset DX DY DZ` for positions in **meters**, relative to the
+nominal grasp. Offsets are applied **after** nominal grasp IK: finger positions
+and hand references stay fixed across ball positions. Positive DZ raises the
+ball without moving fingers to follow it; this can create initial contact gaps,
+though actual clearance depends on geometry. The ball position target is its
+shifted initial position, not the original nominal center. No settling phase is
+inserted; MPC starts immediately from the shifted state.
+
+Choose **one** of `--w-posture`, `--w-posture-terminal`, or `--ball-offset` per
+invocation; combining axes is rejected. These sweeps automatically use the
+**nominal, unperturbed hand reference**, with one run per supplied value/position.
+Random posture offsets are disabled; supplying `--seeds` or `--amplitudes` is
+rejected. All other parameters remain at baseline values.
+
+Without a weight/ball flag, the original random-reference sweep remains available
+with `--seeds`, `--amplitudes`, and optional `--nominal`. Explicit weight/ball
+sweeps include weights, position offsets, and a condition index in filenames.
+Each NPZ records effective weights, ball offset, initial state, and serialized
+per-case config; `summary.csv` and top-level `config.json` also record conditions.
+Preview run count with `--dry-run` first.
+
+Outputs: timestamped `results/free_refs_*/` containing `config.json`, per-case
+compressed trajectories (`x`, `u`, contacts, timing, `q_r_ref`, initial state), and
+`summary.csv` updated after every case. Metrics include yaw tracking, position,
+tilt, drop, joint limits, contact proximity, and solve time. Failed cases are
+recorded and sweep continues; interrupted cases do not have partial trajectories.
+Use `--output PATH` to choose a new output directory (existing directories refused).
+
 ## Files
 
 | File | Purpose |

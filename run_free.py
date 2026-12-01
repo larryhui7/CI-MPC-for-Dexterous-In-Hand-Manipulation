@@ -59,10 +59,12 @@ def q_o_ref(x0, t):
     return q
 
 
-def make_cost(x0, k):
-    """Costs for the horizon that starts at MPC step k (t_i = (k + i) h)."""
+def make_cost(x0, k, q_r_ref=None):
+    """Horizon cost; optional fixed hand reference independent of initial state."""
     t = CFG["h"] * (k + np.arange(CFG["N"] + 1))
-    return mpc.make_costs(CFG, x0[:NQ], q_o_ref(x0, t))
+    if q_r_ref is None:
+        q_r_ref = x0[:NQ]
+    return mpc.make_costs(CFG, q_r_ref, q_o_ref(x0, t))
 
 
 def make_problem(files):
@@ -125,7 +127,7 @@ def cmd_traj(args):
              costs=info["costs"])
 
 
-def run_mpc(files, x0, zero_input=False):
+def run_mpc(files, x0, zero_input=False, q_r_ref=None, progress=False):
     """Closed loop through the same smoothed model (planner verification)."""
     m, q_lim = make_problem(files)
     N, steps = CFG["N"], CFG["mpc_steps"]
@@ -138,7 +140,7 @@ def run_mpc(files, x0, zero_input=False):
             u0, info = np.zeros(scene.NU), dict(costs=[np.nan], iters=0, time=0.0, reason="-")
         else:
             iters = CFG["max_iter_first"] if k == 0 else CFG["max_iter_mpc"]
-            _, U, info = mpc.mpc_solve(m, x, U, make_cost(x0, k), CFG, q_lim, iters)
+            _, U, info = mpc.mpc_solve(m, x, U, make_cost(x0, k, q_r_ref), CFG, q_lim, iters)
             u0 = U[0]
         x_next, contacts = ccp.step(m, x, u0, contacts=True)
         tips = ccp.per_body(contacts)
@@ -152,6 +154,9 @@ def run_mpc(files, x0, zero_input=False):
         log["f_tip"].append([np.linalg.norm(tips[t]["f"]) if t in tips else 0.0
                              for t in scene.TIP_FRAMES])
         x = x_next
+        if progress and (k == 0 or (k + 1) % 5 == 0 or k + 1 == steps):
+            print(f"step {k + 1}/{steps}: solve={info['time']:.2f}s, "
+                  f"iters={info['iters']}, reason={info['reason']}", flush=True)
         if not zero_input:
             U = mpc.shift(U)
     log["x"].append(x)
