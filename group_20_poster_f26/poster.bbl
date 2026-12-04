@@ -1,0 +1,27 @@
+\begin{thebibliography}{1}
+
+\bibitem{jiang2024cimpc}
+Y.~Jiang, M.~Yu, X.~Zhu, M.~Tomizuka, and X.~Li.
+\newblock {Contact-Implicit Model Predictive Control for Dexterous In-hand
+  Manipulation: A Long-Horizon and Robust Approach}.
+\newblock In {\em 2024 IEEE/RSJ International Conference on Intelligent Robots
+  and Systems (IROS)}, pages 5260--5266, Abu Dhabi, United Arab Emirates, 2024.
+
+\bibitem{pang2023global}
+T.~Pang, H.~J.~T. Suh, L.~Yang, and R.~Tedrake.
+\newblock {Global Planning for Contact-Rich Manipulation via Local Smoothing of
+  Quasi-Dynamic Contact Models}.
+\newblock {\em IEEE Transactions on Robotics}, 39(6), 2023.
+
+\bibitem{tassa2014control}
+Y.~Tassa, N.~Mansard, and E.~Todorov.
+\newblock {Control-limited differential dynamic programming}.
+\newblock In {\em 2014 IEEE International Conference on Robotics and Automation
+  (ICRA)}, pages 1168--1175, Hong Kong, China, 2014.
+
+\bibitem{drake}
+R.~Tedrake and {the Drake Development Team}.
+\newblock {Drake: Model-based design and verification for robotics}, 2019.
+\newblock \url{https://drake.mit.edu}.
+
+\end{thebibliography}

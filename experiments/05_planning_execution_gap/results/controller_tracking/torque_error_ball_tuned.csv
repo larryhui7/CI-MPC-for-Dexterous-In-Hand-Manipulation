@@ -1,0 +1,6 @@
+controller,window_s,planned_rms_Nm,applied_rms_Nm,applied_vs_planned_pct,contact_rms_Nm,contact_vs_planned_contact_pct,applied_vs_planned_pct_end_of_period_sample,applied_vs_planned_pct_f1,applied_vs_planned_pct_f2,applied_vs_planned_pct_f3,applied_vs_planned_pct_f4
+pd,0.11,1.23304,0.178034,98.5244,0.274013,101.006,100.485,99.4995,97.3962,99.5006,99.8657
+ff_torque,0.11,0.78544,0.179671,94.81,0.465625,109.705,100.124,98.8849,99.6146,90.505,95.1556
+ff_pos,0.11,1.27049,0.197871,94.9154,0.260386,100.854,101.456,99.2095,94.5102,99.3637,92.9148
+contact,1.66,1.44416,1.89664,57.9366,1.88248,60.0174,58.0626,70.3486,44.3777,48.8678,63.9497
+osc,4.33,1.23462,1.01514,28.1335,1.0006,34.0895,29.3074,23.9376,28.6939,26.0618,37.1003

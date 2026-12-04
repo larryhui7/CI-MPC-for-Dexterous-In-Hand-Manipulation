@@ -1,0 +1,17 @@
+label,controller,gains,held_s,dropped,torque_err_pct,ball_torque_err_pct,applied_over_planned,yaw_err_deg,planner_failures
+osc pure FF,osc,"{'osc_omega': 1e-06, 'osc_k_null': 0.0}",0.11,True,1.29674,46.3847,0.998331,3.65146,0
+osc w=25,osc,"{'osc_omega': 25.0, 'osc_k_null': 3.0}",0.26,True,7.99284,22.2364,0.983614,1.67848,0
+osc w=50,osc,"{'osc_omega': 50.0, 'osc_k_null': 3.0}",1.67,True,5.73771,11.4481,0.979617,1.6595,57
+osc w=100,osc,"{'osc_omega': 100.0, 'osc_k_null': 3.0}",8,False,13.2929,20.1376,0.922728,0.925314,0
+osc w=150,osc,"{'osc_omega': 150.0, 'osc_k_null': 3.0}",4.33,True,28.1335,34.0895,0.822229,1.33641,0
+osc w=250,osc,"{'osc_omega': 250.0, 'osc_k_null': 3.0}",0.26,True,54.4931,61.9071,0.579363,0.141205,52
+osc w=400,osc,"{'osc_omega': 400.0, 'osc_k_null': 3.0}",0.11,True,98.1426,101.595,0.217939,0.830173,0
+contact W_F=0.001,contact,"{'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5}",1.66,True,57.9366,60.0174,1.31331,1.88139,58
+contact W_F=0.01,contact,"{'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5}",3.25,True,34.0501,38.6845,1.04626,1.01753,0
+contact W_F=0.1,contact,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}",8,False,12.5101,19.1772,1.03814,1.06024,0
+contact W_F=1,contact,"{'cc_w_f': 1.0, 'cc_w_u': 30.0, 'kp_scale': 0.5}",1.11,True,44.4806,49.1187,1.09163,1.52748,0
+contact kp x0.25,contact,"{'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25}",1.55,True,95.0472,95.4651,1.84478,2.07445,0
+contact kp x1,contact,"{'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0}",0.11,True,76.384,94.0135,0.3962,0.156033,0
+ff_torque kp x0.1,ff_torque,{'kp_scale': 0.1},8,False,10.1493,16.2041,0.947181,1.24902,0
+ff_torque kp x0.25,ff_torque,{'kp_scale': 0.25},8,False,21.3663,26.0813,0.857911,1.05259,0
+ff_torque kp x0.5,ff_torque,{'kp_scale': 0.5},1.91,True,41.2904,44.8081,0.719974,1.30514,0

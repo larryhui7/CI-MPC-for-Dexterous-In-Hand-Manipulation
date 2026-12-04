@@ -53,6 +53,8 @@ SIM = dict(
     cc_horizon=10,           # low-level horizon (x ctrl_dt)
     cc_w_q=1e4, cc_w_f=0.01, cc_w_u=30.0,  # W_xi [1/rad^2], W_F [1/N^2], W_u [s^2/rad^2]
                              # (tuned: larger W_F chatters, see exp. 06)
+    cc_preview=False,        # True: the low-level horizon follows the plan past the current
+                             # MPC step (default: the reference is held at X_ref[1] beyond it)
     # operational-space control
     osc_omega=250.0,         # [rad/s] task-space natural frequency (critically damped)
     osc_k_null=10.0,         # [N m/rad] null-space posture stiffness
@@ -273,9 +275,16 @@ def _osc(S, cfg, geo, xi, v, xi_ref, v_ref, F_ref):
     return tau
 
 
+def _plan_point(X_ref, s, nu):
+    """Hand joints of the piecewise-linear plan X_ref at s MPC steps after X_ref[0]."""
+    seg = min(int(np.floor(s)), len(X_ref) - 2)
+    frac = min(s - seg, 1.0)
+    return X_ref[seg, :nu] + frac * (X_ref[seg + 1, :nu] - X_ref[seg, :nu])
+
+
 # ------------------------------ closed loop ----------------------------------
 def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, noise=None,
-        delay=0.0, disturbance=None, seed=0, q_r_ref=None):
+        delay=0.0, disturbance=None, seed=0, q_r_ref=None, fine=False):
     """Execute CI-MPC in the physics plant.
 
     replan=True: closed-loop MPC (solve at every h from the measured state).
@@ -283,7 +292,9 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
     planned forces per planner step) without replanning.
     noise = (sigma_hand [rad], sigma_object [rad or m]) added to the planner's
     state; delay [s]: the planner sees the state of `delay` seconds ago;
-    disturbance = (t_start, t_end, torque [N m]) on the object hinge."""
+    disturbance = (t_start, t_end, torque [N m]) on the object hinge.
+    fine=True also logs the applied joint torque at the plant rate (fine_t, fine_tau);
+    the physics is unchanged (inputs are held over each controller period)."""
     cfg = P.cfg
     S = build(P, {**(true or {}), "pd": controller != "osc"})  # osc: explicit torques only
     plant, tr = S["plant"], S["tr"]
@@ -297,7 +308,9 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
     U = np.zeros((cfg["N"], nu))
     xi_d = P.x0[:nu].copy()
     hist = []          # (t, x) for the observation delay
-    L = {k: [] for k in ["t", "x", "xi_d", "F", "tau_obj", "phi", "slip", "qdot", "tau_cmd"]}
+    fine_t, fine_tau = [], []
+    net_port = plant.get_net_actuation_output_port()
+    L = {k: [] for k in ["t", "x", "xi_d", "F", "tau_obj", "phi", "slip", "qdot", "tau_cmd", "tau_ff"]}
     M = {k: [] for k in ["x", "x_obs", "X_pred", "F_plan", "tau_plan", "phi_plan", "time", "iters",
                          "fail"]}
     act_port = plant.get_actuation_input_port()
@@ -337,7 +350,7 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
             X_ref = X
             U = mpc.shift(U)
         else:
-            X_ref = plan["X"][k:k + 2]
+            X_ref = plan["X"][k:k + (3 if tr["cc_preview"] else 2)]
             F_p = plan["F"][k]
             phi_p, tau_p, info = np.full(nf, np.nan), np.zeros(nf), dict(time=0.0, iters=0, fail=0)
             X = X_ref
@@ -366,8 +379,11 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
             elif controller == "ff_pos":
                 xd, vd, ff = xi_ref_now + tau_ff / S["kp"], v_plan, gc
             elif controller == "contact":
-                refs = [X_ref[0, :nu] + min((j + 1 + i) / n_sub, 1.0) * (X_ref[1, :nu] - X_ref[0, :nu])
-                        for i in range(tr["cc_horizon"])]
+                if tr["cc_preview"]:  # follow the plan into the next step(s)
+                    refs = [_plan_point(X_ref, (j + 1 + i) / n_sub, nu) for i in range(tr["cc_horizon"])]
+                else:                 # held at the end of the current step (paper setting here)
+                    refs = [X_ref[0, :nu] + min((j + 1 + i) / n_sub, 1.0) * (X_ref[1, :nu] - X_ref[0, :nu])
+                            for i in range(tr["cc_horizon"])]
                 u_ll = _contact_lq(S, cfg, geo, xi, xi_d, F_meas, refs, F_p, v_plan)
                 xi_d = xi_d + u_ll * tr["ctrl_dt"]
                 xd, vd, ff = xi_d, u_ll, gc + tau_ff
@@ -379,7 +395,13 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
                 xd = np.clip(xd, *P.q_lim)
                 des_port.FixValue(S["pctx"], np.r_[xd, vd])
                 act_port.FixValue(S["pctx"], np.clip(ff, -S["effort"], S["effort"]))
-                S["sim"].AdvanceTo(t + tr["ctrl_dt"])
+                if fine:
+                    for i in range(n_dt):
+                        S["sim"].AdvanceTo(t + (i + 1) * tr["dt"])
+                        fine_t.append(t + (i + 1) * tr["dt"])
+                        fine_tau.append(net_port.Eval(S["pctx"]).copy())
+                else:
+                    S["sim"].AdvanceTo(t + tr["ctrl_dt"])
             else:  # explicit operational-space torques at the plant rate
                 for i in range(n_dt):
                     xo = get_x(S)
@@ -390,6 +412,9 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
                                                 v_plan, F_p)
                     act_port.FixValue(S["pctx"], np.clip(ff, -S["effort"], S["effort"]))
                     S["sim"].AdvanceTo(t + (i + 1) * tr["dt"])
+                    if fine:
+                        fine_t.append(t + (i + 1) * tr["dt"])
+                        fine_tau.append(net_port.Eval(S["pctx"]).copy())
                 xd = xi_ref_now
             t += tr["ctrl_dt"]
             xa = get_x(S)
@@ -398,11 +423,13 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
             for key, val in (("t", t), ("x", xa), ("xi_d", xd),
                              ("F", F_meas), ("tau_obj", tau_obj), ("phi", [g["phi"] for g in geo]),
                              ("slip", slip.mean() if len(slip) else np.nan),
-                             ("qdot", np.abs(v).mean()), ("tau_cmd", ff)):
+                             ("qdot", np.abs(v).mean()), ("tau_cmd", ff), ("tau_ff", tau_ff)):
                 L[key].append(val)
     M["x"].append(get_x(S))
     out = {f"ll_{k}": np.array(v) for k, v in L.items()}
     out.update({k: np.array(v) for k, v in M.items()})
+    if fine:
+        out["fine_t"], out["fine_tau"] = np.array(fine_t), np.array(fine_tau)
     out["t"] = h * np.arange(steps + 1)
     out["yaw"] = lab.yaw(cfg, out["x"])
     out["yaw_ref"] = lab.yaw_ref(cfg, P.x0, out["t"])

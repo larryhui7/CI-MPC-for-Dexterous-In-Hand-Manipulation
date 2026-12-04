@@ -159,12 +159,46 @@ Rendered with `experiments/make_videos.py`: an oblique view and a top view, plus
 
 The same cases re-run with the free 6-DOF sphere (gravity, no hinge), using `make_videos.py --system free`. Files: `results/videos/<hand>_free_<case>.mp4`. In these videos the third panel shows object drift. Planning model = quasi-dynamic: gravity but no inertia, and smoothed contact can hold the object from a distance. Physics plant = real gravity and inertia.
 
-| Case | DG-3F-M | Allegro |
-|---|---|---|
-| `free_physics_osc` | [video](results/videos/dg3fm_free_physics_osc.mp4): **slid down onto the hand** (drift 45 mm), rotation 64%; slip 4.0 mm/s, planner failures 6/80 | [video](results/videos/allegro_free_physics_osc.mp4) (**tuned gains**): **dropped** at ≈ 5.0 s; slip 15.9 mm/s, planner failures 0/80 [untuned: dropped] |
-| `free_physics_ff_pos` | [video](results/videos/dg3fm_free_physics_ff_pos.mp4): **slid down onto the hand** (drift 48 mm), rotation 79%; slip 3.1 mm/s, planner failures 0/80 | [video](results/videos/allegro_free_physics_ff_pos.mp4) (**tuned gains**): **dropped** at ≈ 0.2 s; slip 15.8 mm/s, planner failures 0/80 [untuned: dropped] |
-| `free_physics_contact_wf1` | [video](results/videos/dg3fm_free_physics_contact_wf1.mp4): **dropped** at ≈ 1.9 s; slip 34.3 mm/s, planner failures 1/80 | [video](results/videos/allegro_free_physics_contact_wf1.mp4) (**tuned gains**): **dropped** at ≈ 1.3 s; slip 16.4 mm/s, planner failures 0/80 [untuned: dropped] |
+**DG-3F-M** (original gains):
+
+| Case | DG-3F-M |
+|---|---|
+| `free_physics_osc_no_finger_gaiting` | [video](results/videos/dg3fm_free_physics_osc.mp4): **slid down onto the hand** (drift 45 mm), rotation 64%; slip 4.0 mm/s, planner failures 6/80 |
+| `free_physics_ff_pos_no_finger_gaiting` | [video](results/videos/dg3fm_free_physics_ff_pos.mp4): **slid down onto the hand** (drift 48 mm), rotation 79%; slip 3.1 mm/s, planner failures 0/80 |
+| `free_physics_contact_wf1` | [video](results/videos/dg3fm_free_physics_contact_wf1.mp4): **dropped** at ≈ 1.9 s; slip 34.3 mm/s, planner failures 1/80 |
 
 - **DG-3F-M, FF+pos and OSC:** a 3-finger hold with tracking until about 5.2–5.7 s; at the first release the sphere slides about 45 mm onto the hand (79 % / 64 %).
 - **Contact controller with W_F = 1:** drops the object at about 2 s.
-- **Allegro, tuned gains:** OSC now holds the sphere until about 5 s (it dropped at about 1 s untuned). FF+pos still drops it almost immediately.
+
+**Allegro, every low-level controller with gains tuned on the free-rotation task** (`make_videos.py --free-tuned`, files `allegro_free_physics_<ctrl>_no_finger_gaiting.mp4`: the ball is held by rolling and sliding with no finger releases; gains from `05_planning_execution_gap/results/controller_tracking/tuned_gains_free.json`, selected by `controller_tracking.py tune`: longest hold, then best yaw tracking, over a 52-point grid):
+
+| Case | Gains | Allegro |
+|---|---|---|
+| `free_physics_pd_no_finger_gaiting` | kp ×4 (no setting holds) | [video](results/videos/allegro_free_physics_pd_no_finger_gaiting.mp4): **dropped** immediately; rotation 0% |
+| `free_physics_ff_torque_no_finger_gaiting` | kp ×0.25 | [video](results/videos/allegro_free_physics_ff_torque_no_finger_gaiting.mp4): **held for the whole 8 s**, rotation 100%, slip 9.6 mm/s, max drift 3 mm, planner failures 0/80 |
+| `free_physics_ff_pos_no_finger_gaiting` | kp ×0.25 | [video](results/videos/allegro_free_physics_ff_pos_no_finger_gaiting.mp4): **held for the whole 8 s**, rotation 101%, slip 9.5 mm/s, max drift 4 mm, planner failures 0/80 |
+| `free_physics_contact_no_finger_gaiting` | W_F 0.1, W_u 30, kp ×0.5 | [video](results/videos/allegro_free_physics_contact_no_finger_gaiting.mp4): **held for the whole 8 s**, rotation 99%, slip 9.8 mm/s, max drift 3 mm, planner failures 0/80 |
+| `free_physics_osc_no_finger_gaiting` | ω 100 rad/s, null stiffness 3 | [video](results/videos/allegro_free_physics_osc_no_finger_gaiting.mp4): **held for the whole 8 s**, rotation 99%, slip 10.1 mm/s, max drift 3 mm, planner failures 0/80 |
+
+- **With free-rotation-tuned gains every feed-forward controller holds the Allegro sphere for the whole run.** With the hinge-tuned gains above (`tuned_gains.json`) they dropped it at 0.1–4.3 s. The fix is softer: the plan's fingertip targets stop 1–3 mm short of the sphere, so the controller must be soft enough to push past them and deliver the planned force.
+- **The contact controller needs W_F = 0.1** (100× its hinge value); OSC holds only at ω = 100 (drops at 50 and 150); FF+torque / FF+pos hold at kp ×0.1–0.25 and drop at ×0.5 and stiffer.
+- **PD cannot hold at any stiffness:** it has no force feed-forward.
+- **No finger gaiting happens in these runs:** no finger's gap ever exceeds 3 mm (max 1–3.8 mm) and the measured force is almost never below 0.5 N; the rotation comes from the fingertips rolling and sliding on the sphere (≈ 10 mm/s slip). The gains are tuned and shown on the same task and plan.
+- **The planner never asks for a real release on the free sphere.** In these closed-loop runs the planned force per finger never drops below 8–16 N, even when the plan opens a gap of 3–7 mm. Even CI-MPC run in its own planning model never lets a finger's planned force fall below 0.5 N (it stays at 5–20 N during its 3–7 mm "lift-offs"). The "re-grasps" that the gap-threshold metric counts there are force-at-a-distance excursions, not releases. A controller that delivers the planned force therefore has to keep the finger touching, so real physics shows no gait.
+- The previous Allegro free videos (hinge-tuned gains; OSC dropped at ≈ 5.0 s, FF+pos at ≈ 0.2 s, contact W_F = 1 at ≈ 1.3 s) were replaced; they remain in git history.
+
+**Allegro, less planner smoothing (κ = 3000 / 10000), gains retuned at each κ** (`make_videos.py --free-tuned 3000 10000`; gains from `tuned_gains_free_kappa<K>.json`, selected by `controller_tracking.py tune --kappa K`: longest hold, then most real releases). Raising κ removes most of the force at a distance, so the plan can really release fingers. Full write-up: `05_planning_execution_gap/FINDINGS_2026-12-03.md`.
+
+| Case | Allegro |
+|---|---|
+| `free_physics_contact_kappa3000` | [video](results/videos/allegro_free_physics_contact_kappa3000.mp4): **held 8 s**, rotation 102%, drift 2 mm; 1 release (f3 at 7.9 s) |
+| `free_physics_osc_kappa3000` | [video](results/videos/allegro_free_physics_osc_kappa3000.mp4): **held 8 s**, rotation 101%, drift 5 mm; no releases |
+| `free_physics_ff_torque_kappa3000` | [video](results/videos/allegro_free_physics_ff_torque_kappa3000.mp4): dropped at 7.12 s; 3 releases (f3, f2, f4) |
+| `free_physics_osc_kappa3000_gait` (OSC ω 100) | [video](results/videos/allegro_free_physics_osc_kappa3000_gait.mp4): dropped at 6.21 s; 3 releases (f2, f3, f3) |
+| `free_physics_ff_pos_kappa3000` | [video](results/videos/allegro_free_physics_ff_pos_kappa3000.mp4): dropped at 0.32 s |
+| `free_physics_osc_kappa10000` | [video](results/videos/allegro_free_physics_osc_kappa10000.mp4): **held 8 s**, rotation 99%, drift 5 mm; 1 release (f3 at 4.9 s) |
+| `free_physics_contact_kappa10000` | [video](results/videos/allegro_free_physics_contact_kappa10000.mp4): dropped at 3.42 s; **5 releases, all four fingers in turn** (f1, f2 ×2, f3, f4) |
+| `free_physics_ff_torque_kappa10000` | [video](results/videos/allegro_free_physics_ff_torque_kappa10000.mp4): dropped at 0.75 s |
+| `free_physics_ff_pos_kappa10000` | [video](results/videos/allegro_free_physics_ff_pos_kappa10000.mp4): dropped at 0.17 s |
+
+- **Holding vs gaiting trade-off:** the whole-run holds release at most once; every run with real gaiting drops at or after a handoff.

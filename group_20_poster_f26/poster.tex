@@ -1,0 +1,316 @@
+% Unofficial University of Oxford Poster Template
+% https://github.com/andiac/gemini-cam
+% a fork of https://github.com/anishathalye/gemini
+
+\documentclass[final]{beamer}
+
+% ====================
+% Packages
+% ====================
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+% \usepackage[size=custom,width=120,height=72,scale=1.0]{beamerposter}
+% 40 x 30 in. scale = 40/36 keeps the proportions of the original 36 x 24 in layout.
+\usepackage[size=custom,width=101.6,height=76.2,scale=1.111]{beamerposter} % centimeter
+
+\usetheme{gemini}
+\usecolortheme{penn}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.14}
+\usepackage{anyfontsize}
+\usepackage{url}
+
+% ====================
+% Lengths
+% ====================
+
+% If you have N columns, choose \sepwidth and \colwidth such that
+% (N+1)*\sepwidth + N*\colwidth = \paperwidth
+\newlength{\sepwidth}
+\newlength{\colwidth}
+\setlength{\sepwidth}{0.025\paperwidth}
+\setlength{\colwidth}{0.3\paperwidth}
+
+\newcommand{\separatorcolumn}{\begin{column}{\sepwidth}\end{column}}
+
+% Body text size for the 40 x 30 in poster (22 pt on the original 36 x 24 in, enlarged to use the extra height);
+% figures are drawn at their printed size with large fonts.
+\setbeamerfont{block body}{size=\fontsize{25.8}{31.0}\selectfont
+  \setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}%
+  \setlength{\abovedisplayshortskip}{2pt}\setlength{\belowdisplayshortskip}{3pt}}
+\renewcommand{\blocktitleht}{1.9ex}
+\renewcommand{\blocktitledp}{1.0ex}
+\definecolor{PennDarkGray}{HTML}{1C2329} % darker body text (theme: 333F48)
+\setbeamerfont{footline}{size=\small}
+\setbeamerfont{caption}{size=\small}
+\setlength{\abovecaptionskip}{0.2ex}
+\setlength{\belowcaptionskip}{0pt}
+\setbeamertemplate{itemize/enumerate body begin}{\setlength{\itemsep}{0.1ex}}
+\newcommand{\key}[1]{\textbf{\color{PennRed}#1}}
+% compact version of the theme's \heading (which adds a \bigskip above)
+\newcommand{\hd}[1]{\par\vspace{0.6ex}{\usebeamerfont{heading}\usebeamercolor[fg]{heading}#1}\par\vspace{-0.4ex}}
+
+% ====================
+% Title
+% ====================
+
+\title{CI-MPC for Dexterous In-hand Manipulation}
+
+\author{Zihao Zhou \inst{1} \and Aashay Shah \inst{2} \and Larry Hui \inst{2}}
+
+\institute[shortinst]{\inst{1} Department of Mechanical Engineering and Applied Mechanics \samelineand \inst{2} GRASP Laboratory}
+
+% ====================
+% Footer (optional)
+% ====================
+
+\footercontent{
+  \href{https://github.com/larryhui7/CI-MPC-for-Dexterous-In-Hand-Manipulation}{github.com/larryhui7/CI-MPC-for-Dexterous-In-Hand-Manipulation} \hfill
+  MEAM 5170: Control and Optimization with Applications to Robotics \hfill
+\href{mailto:zihao21@engineering.upenn.edu,aashays@engineering.upenn.edu,larryhui@engineering.upenn.edu}
+{\{\,zihao21, aashays, larryhui\,\}@engineering.upenn.edu}}
+% (can be left out to remove footer)
+
+% ====================
+% Logo (optional)
+% ====================
+% Refer to https://github.com/k4rtik/uchicago-poster
+% logo: https://communications.admin.ox.ac.uk/communications-resources/visual-identity/identity-guidelines/the-oxford-logo
+% use this to include logos on the left and/or right side of the header:
+\logoright{\includegraphics[height=4.9cm]{logos/penn_engineering_white.png}}
+\logoleft{\includegraphics[height=3.9cm]{logos/grasp_lockup_white.png}} % GRASP half of grasp_white.png + its tagline (Penn Engineering is on the right)
+
+% ====================
+% Body
+% ====================
+
+\begin{document}
+
+\begin{frame}[t]
+\begin{columns}[t]
+\separatorcolumn
+
+% =====================================================================
+% Column 1: introduction, system, background
+% =====================================================================
+\begin{column}{\colwidth}
+
+  \begin{block}{Introduction \& Motivation}
+
+    Turning an object far in the hand requires \key{finger gaiting}: a combinatorial search over which fingers touch, where and when. \textbf{Contact-implicit MPC} (CI-MPC)~\cite{jiang2024cimpc} smooths contact so a gradient-based optimizer makes and breaks contacts itself.
+
+    \textbf{Our question:} does CI-MPC \emph{discover} new, distant contacts and finger gaits, or only adjust contacts it already has?
+
+    \begin{itemize}
+      \item \textbf{Why it matters:} if discovery is local,
+        non-predefined contact sequences rest on hidden choices: the initial grasp and the cost terms.
+      \item \textbf{Why it is hard:} a finger that isn't touching has \emph{zero} gradient. Smoothing creates one, but adds force at a distance that a real hand can't produce.
+    \end{itemize}
+    We re-implement it on two hands with Drake~\cite{drake} and run nine experiments on what limits discovery and when plans transfer.
+
+    \begin{figure}
+      \centering
+      \includegraphics[width=\linewidth]{figures/fig1.png}
+      \caption{Left: Tesollo DG-3F-M (3$\times$4 joints) turning a valve. Right: Allegro (4$\times$4) rotating a sphere.}
+    \end{figure}
+
+  \end{block}
+
+  \begin{block}{Background}
+
+    \hd{Quasi-dynamic contact model~\cite{pang2023global}}
+    Inertia is neglected: each step ($h=0.1$\,s) commands the joints to $q_a+u$, and the motion $v$ solves a SOCP keeping contact $i$ (gap $\phi_i$) in its friction cone.
+
+    \hd{Smoothing}
+    The contact constraints are replaced by a log barrier of weight
+    $1/\kappa$:
+    \[v^\star = \arg\min_{v}\ \tfrac12 v^\top Q v + b(u)^\top v
+      - \tfrac{1}{\kappa}\textstyle\sum_i \log \psi_i(v;\phi_i)\]
+    Each contact then pushes even across a gap ($\kappa\to\infty$: exact contact):
+    \[\lambda_i = 1\big/\big(\kappa\,\psi_i(v^\star;\phi_i)\big) > 0
+      \ \Rightarrow\ \partial f_\kappa/\partial u \neq 0 \text{ before contact.}\]
+
+    \hd{Detection cutoff}
+    The simulator only includes finger--object pairs closer than \key{25\,mm}. Beyond that, the barrier \emph{and its gradient} are exactly zero.
+
+    \hd{DDP and MPC}
+    The backward pass on linearized $f_\kappa$ gives $k_k, K_k$ for the rollout
+    \[
+      u_k = \bar u_k + k_k + K_k\,(x_k-\bar x_k), \qquad |u_k|\le u_{\max}~\text{\cite{tassa2014control}}.
+    \]
+    MPC applies $u_0$ and re-solves every step.
+
+  \end{block}
+
+  \begin{block}{References}
+
+    \footnotesize
+    \setlength{\parskip}{0pt}
+    \begin{thebibliography}{4}
+      \bibitem{jiang2024cimpc} Y.~Jiang, M.~Yu, X.~Zhu, M.~Tomizuka, X.~Li.
+        Contact-implicit model predictive control for dexterous in-hand
+        manipulation: a long-horizon and robust approach. \emph{IROS}, 2024.
+      \bibitem{pang2023global} T.~Pang, H.~J.~T.~Suh, L.~Yang, R.~Tedrake.
+        Global planning for contact-rich manipulation via local smoothing of
+        quasi-dynamic contact models. \emph{IEEE T-RO}, 2023.
+      \bibitem{tassa2014control} Y.~Tassa, N.~Mansard, E.~Todorov.
+        Control-limited differential dynamic programming. \emph{ICRA}, 2014.
+      \bibitem{drake} R.~Tedrake and the Drake team. Drake: model-based
+        design and verification for robotics. \url{drake.mit.edu}, 2019.
+    \end{thebibliography}
+
+  \end{block}
+
+\end{column}
+
+\separatorcolumn
+
+% =====================================================================
+% Column 2: methods, result 1
+% =====================================================================
+\begin{column}{\colwidth}
+
+  \begin{block}{Methods}
+
+    \begin{figure}
+      \centering
+      \resizebox{\linewidth}{!}{\input{figures/block_diagram.tex}}
+      \caption{CI-MPC of~\cite{jiang2024cimpc} (equation numbers
+        from~\cite{jiang2024cimpc}). Plant: smoothed model.}
+    \end{figure}
+
+    \hd{High level: CI-MPC planner (10\,Hz)}
+    Every 0.1\,s it plans the next 1\,s of finger motion and contact forces
+    that turn the object as commanded. Box-DDP~\cite{tassa2014control} (control-limited DDP) on the smoothed dynamics $f_\kappa$ (2)
+    ($q_o$: object, $q_a$: hand; also $q_a+u_k$ is within the joint limits):
+    \[
+      \textstyle\sum_k
+      \underbrace{\|q_{o,k}-q_{o,k}^{\mathrm{ref}}\|^2_{W_o}}_{C_o}
+      + \underbrace{\|q_{a,k}-q_a^{\mathrm{nom}}\|^2_{W_r}}_{C_r\text{: homing}}
+      + \underbrace{\|u_k\|^2_{R}}_{C_u}
+      \quad \text{s.t.}\ |u_k|\le u_{\max}.
+    \]
+
+    \hd{Low level: the paper's contact controller (100\,Hz)}
+    At 100\,Hz it turns the plan into torques using measured joints and forces.
+    \key{\mbox{$\xi$: finger joint angles}} ($\bar\xi$ planned, $\xi_d$ commanded), $F_e$: contact
+    force. Springs (6--7) make $\tilde x=[\xi;\xi_d;F_e]$ linear in $\tilde u=\dot\xi_d$
+    (15--17), so tracking is LQ:
+    \vspace{0.2ex}
+    {\small\setlength{\jot}{2pt}
+    \begin{align*}
+      F_e &= K_c\, d\boldsymbol p_{c,r},\qquad
+        {}^C\!K_c = \operatorname{diag}\!\big(\tfrac{\partial f}{\partial\phi}[\alpha\ \alpha\ 1]\big) \tag{6--7}\\
+      \min_{\tilde U}\ &\textstyle\sum_i \|\xi_i-\bar\xi_i\|^2_{W_\xi}
+        + \|F_{e,i}-\bar F_{e,i}\|^2_{W_F} + \|\tilde u_i-\bar{\tilde u}_i\|^2
+        \ \ \text{s.t.}\ \tilde x_{i+1} = A\tilde x_i + B\tilde u_i \tag{17--18}\\
+      \tau &= \tau_g + K_r(\xi_d-\xi) + D_r(\dot\xi_d-\dot\xi) + J^\top \bar F_e \tag{19}
+    \end{align*}}
+    \vspace{-3.2ex}
+
+    \hd{Low-level controllers we compare}
+    \vspace{0.3ex}
+    {\small\renewcommand{\arraystretch}{1.0}
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l l l@{}}
+      \toprule
+      \textbf{Controller} & \textbf{Torque command $\tau$} & \textbf{From} \\
+      \midrule
+      PD & (19) with $\xi_d=\bar\xi$, no $J^\top\bar F_e$ & ``w/o ctrl'' [1] \\
+      FF+torque & (19) with $\xi_d=\bar\xi$ & [1] \\
+      FF+pos & PD to $\xi_d=\bar\xi + K_r^{-1}J^\top\bar F_e$ (force as joint offset) & [1] \\
+      Contact ctrl. & (18) gives $\xi_d$, then (19) & [1] \\
+      OSC & $\tau_g + \sum_i J_i^\top\big[\Lambda_i(\omega^2 e_i + 2\omega\dot e_i) + \bar F_{e,i}\big] + N^\top\tau_0$ & ours \\[2pt]
+      \bottomrule
+    \end{tabular*}}
+    \par\vspace{0ex}{\footnotesize OSC: $e_i$ = fingertip position error, $\Lambda_i$ = task-space inertia, $N$ = null-space projector.}
+
+  \end{block}
+
+  \begin{block}{Results}
+
+    \hd{1. Discovery reaches exactly as far as the 25\,mm cutoff, for every $\kappa$}
+
+    \begin{figure}
+      \centering
+      \includegraphics[width=\linewidth]{figures/discovery.pdf}
+      \caption{(a)~No gradient past the cutoff. (b)~100\,mm cutoff: \key{6.1\,s/step vs.\ 0.27\,s}.}
+    \end{figure}
+
+  \end{block}
+
+\end{column}
+
+\separatorcolumn
+
+% =====================================================================
+% Column 3: results 2-3, lessons
+% =====================================================================
+\begin{column}{\colwidth}
+
+  \begin{block}{Results (continued)}
+
+    \hd{2. Finger gaiting is driven by the homing cost}
+
+    \begin{figure}
+      \centering
+      \includegraphics[width=\linewidth]{figures/homing.pdf}
+      \caption{Re-grasps in a 362$^\circ$ rotation vs.\ the homing weight
+        $W_r$ in $C_r$ (DG-3F-M, planning model).}
+    \end{figure}
+
+    \hd{3. The low-level controller matters as much as the planner}
+
+    \begin{figure}
+      \centering
+      \includegraphics[width=\linewidth]{figures/controllers.pdf}
+      \caption{Drake physics, \textsc{RotZ}. PD on planned joints fails (force at a
+        distance).}
+    \end{figure}
+
+    \begin{figure}
+      \centering
+      \includegraphics[width=\linewidth]{figures/robustness.pdf}
+      \caption{DG-3F-M, physics: force feedback tolerates delay and friction error.}
+    \end{figure}
+
+  \end{block}
+
+  \begin{block}{What Worked, What Didn't, What Next}
+
+    \hd{Worked}
+    \begin{itemize}
+      \item Emergent finger gaits rotate the sphere fully on both hands
+        (planning model).
+      \item Planned forces transfer (92.5\% mode agreement)
+    \end{itemize}
+
+    \hd{Didn't work}
+    \begin{itemize}
+      \item \key{No discovery past 25\,mm} at any $\kappa$: CI-MPC's
+        contact discovery is local.
+      \item \key{Free sphere:} held in planning, but falls in physics at the first re-grasp.
+      \item Allegro at $\mu=0.2$: only 18\% even with tuned gains.
+    \end{itemize}
+
+    \hd{Next}
+    \begin{itemize}
+      \item \textbf{Learned gait prior} (e.g.\ a CPG) proposes contacts beyond 25\,mm.
+      \item \textbf{Plan with gravity and inertia:} re-grasps keep the free sphere held.
+      \item \textbf{Penalize force at a distance:} planned motion, not just force, transfers.
+      \item \textbf{VLM warm starts} bring fingers within 25\,mm of new contacts.
+    \end{itemize}
+
+  \end{block}
+
+\end{column}
+
+\separatorcolumn
+\end{columns}
+\end{frame}
+
+\end{document}

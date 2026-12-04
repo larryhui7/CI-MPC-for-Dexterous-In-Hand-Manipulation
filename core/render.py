@@ -183,8 +183,9 @@ def write_video(path, P, t, X, title, caption, panels, contact_phi, fps=25, size
     for a in ax_img:
         a.axis("off")
     fig.text(0.01, 0.955, title, fontsize=17, weight="bold", color="#202124")
-    fig.text(0.01, 0.30, caption, fontsize=11.5, color="#3c4043", va="top", wrap=True,
-             linespacing=1.45)
+    import textwrap  # wrap at the left column (matplotlib's wrap=True runs into the panels)
+    caption = "\n".join(textwrap.fill(line, 135) if line else "" for line in caption.split("\n"))
+    fig.text(0.01, 0.30, caption, fontsize=11.5, color="#3c4043", va="top", linespacing=1.45)
     ims = [a.imshow(np.zeros((size[1], size[0], 3), np.uint8)) for a in ax_img]
     for a, (name, _) in zip(ax_img, R.views):
         a.set_title(f"{name} view", fontsize=10, color="#5f6368", loc="left")

@@ -16,6 +16,11 @@ A summary of all cases goes to experiments/videos_summary.csv.
   --hand H    only hand H (dg3fm or allegro)
   --tuned     apply the per-hand gains of experiment 06's tuning
               (06_low_level_controller/results/tuned_gains.json) to physics cases
+  --free-tuned  Allegro, free sphere, every low-level controller with the gains tuned on the
+              free-rotation task (05_planning_execution_gap/results/controller_tracking/
+              tuned_gains_free.json): 06_low_level_controller/results/videos/allegro_free_physics_<ctrl>_no_finger_gaiting.mp4
+  --free-tuned 3000 10000   the same at planner smoothing kappa = 3000 / 10000 with the gains retuned there
+              (tuned_gains_free_kappa<K>.json): allegro_free_physics_<ctrl>_kappa<K>.mp4
 """
 import os
 import sys
@@ -121,6 +126,61 @@ COLORS = ["#2a78d4", "#e8613c", "#1aa37a", "#f2a516"]
 TUNED_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "06_low_level_controller", "results",
                           "tuned_gains.json")
 TUNED = {}  # set by --tuned (copied into each worker through the job)
+FREE_TUNED_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "05_planning_execution_gap", "results",
+                               "controller_tracking", "tuned_gains_free.json")
+FREE_LOOK = {  # controller -> (title, what to look for)
+    "pd": ("plain PD tracking of the planned joints",
+           "No force feed-forward: the planned joints stop 1-3 mm short of the sphere, so PD alone "
+           "cannot squeeze it."),
+    "ff_torque": ("FF+torque (joint PD + gravity + J^T F_plan)",
+                  "Planned contact force added as joint torque; a soft joint PD lets the fingers push "
+                  "past the planned positions to deliver it."),
+    "ff_pos": ("FF+pos (force feed-forward folded into the PD target)",
+               "Planned contact force added as a joint-target offset tau_ff/kp; soft joints."),
+    "contact": ("paper's contact controller (LQ admittance)",
+                "Tracks the plan and the planned contact force with measured-force feedback; "
+                "force weight W_F = 0.1 (100x exp. 06's hinge value)."),
+    "osc": ("operational-space control (OSC) + force feed-forward",
+            "Fingertip task-space impedance at 1 kHz plus the planned force; bandwidth 100 rad/s."),
+}
+
+
+def free_tuned_cases(kappa=None):
+    """(case, gains) for every low-level controller on the free sphere (Allegro).
+    kappa: planner contact smoothing; uses tuned_gains_free_kappa<K>.json (controller_tracking.py tune --kappa K)."""
+    import json
+    if kappa:
+        return free_kappa_cases(kappa)
+    best = json.load(open(FREE_TUNED_FILE))
+    out = []
+    for c in ("pd", "ff_torque", "ff_pos", "contact", "osc"):
+        g = best[c]["gains"]
+        title, look = FREE_LOOK[c]
+        out.append((("06_low_level_controller", f"free_physics_{c}_no_finger_gaiting", "physics", "free", {},
+                     dict(controller=c, true=g), 80,
+                     f"[free object] Physics plant, {title}, free-rotation-tuned gains",
+                     "Free 6-DOF sphere held only by the fingers against gravity (no hinge). " + look
+                     + f" Gains tuned on this task: {g}."), "allegro"))
+    return out
+
+
+EXTRA_KAPPA = {3000.0: [("osc", dict(osc_omega=100.0, osc_k_null=3.0), "gait")]}  # gaiting runs not selected
+
+
+def free_kappa_cases(kappa):
+    import json
+    best = json.load(open(FREE_TUNED_FILE.replace(".json", f"_kappa{kappa:g}.json")))
+    sel = [(c, best[c]["gains"], "") for c in ("ff_torque", "ff_pos", "contact", "osc") if c in best]
+    out = []
+    for c, g, tag in sel + EXTRA_KAPPA.get(float(kappa), []):
+        title, look = FREE_LOOK[c]
+        out.append((("06_low_level_controller", f"free_physics_{c}_kappa{kappa:g}" + (f"_{tag}" if tag else ""),
+                     "physics", "free", dict(kappa=float(kappa)), dict(controller=c, true=g), 80,
+                     f"[free object, kappa = {kappa:g}] Physics plant, {title}",
+                     f"Less contact smoothing in the planner (kappa = {kappa:g}, default 100): less force at a "
+                     "distance, so the plan can really release fingers. " + look.split(";")[0].split(" force weight")[0].rstrip(". ")
+                     + f". Gains retuned at this kappa: {g}."), "allegro"))
+    return out
 
 
 def run_case(job):
@@ -210,6 +270,31 @@ def run_case(job):
             third]
         if kind == "physics" and gains:
             res += f" [tuned gains for this hand: {gains}]"
+        if kind == "physics" and scene.is_free(cfg):  # hold time: first sustained ball speed > 100 mm/s
+            c = np.array([np.asarray(scene.object_center(cfg, x)) for x in X])
+            v = 1e3 * np.linalg.norm(np.diff(c, axis=0), axis=1) / np.maximum(np.diff(t), 1e-9)
+            n_hold = max(1, int(round(0.05 / np.median(np.diff(t)))))
+            fast = np.convolve(v > 100.0, np.ones(n_hold), "valid") >= n_hold
+            fast[:int(np.searchsorted(t, 0.1))] = False  # skip settling into the grasp (as slip_analysis.slip_time)
+            ts = t[1 + int(np.argmax(fast))] if fast.any() else None
+            if ts is not None:  # rotation / drift up to the drop (after it they only describe the fall)
+                k = out["t"] <= ts
+                rot = (out["yaw"][k][-1] - out["yaw"][0]) / (out["yaw_ref"][k][-1] - out["yaw_ref"][0])
+                dd = 1e3 * np.linalg.norm(c[t <= ts] - c[0], axis=1).max()
+                res = (f"dropped at {ts:.2f} s; before the drop: rotation {100 * rot:.0f}% of commanded, "
+                       f"max object drift {dd:.0f} mm; planner failures {m['plan_fail']}/{steps}")
+            res = res if ts is not None else "held for the whole run, " + res
+            row.update(dropped_s=ts)
+            # real releases before the drop: gap > 3 mm and force < 0.5 N for >= 0.1 s
+            ph, Fm = np.asarray(out["ll_phi"]), np.linalg.norm(np.asarray(out["ll_F"]), axis=-1)
+            keep = out["ll_t"] <= (ts if ts is not None else np.inf)
+            off = (ph[keep] > 0.003) & (Fm[keep] < 0.5)
+            rel = []
+            for f in range(off.shape[1]):
+                e = np.flatnonzero(np.diff(np.r_[0, off[:, f].astype(int), 0]))
+                rel += [f"f{f + 1} {out['ll_t'][a]:.1f} s" for a, b in zip(e[::2], e[1::2]) if (b - a) * 0.01 >= 0.1]
+            res += f", real finger releases before any drop: {len(rel)}" + (f" ({', '.join(rel)})" if rel else "")
+            row.update(releases=len(rel))
         hand_name = {"dg3fm": "DG-3F-M (3 fingers, 12 DOF)", "allegro": "Allegro (4 fingers, 16 DOF)"}[hand]
         obj_name = {"rotz": "sphere on a hinge", "slide": "hinge + slide", "planar": "planar object",
                     "supported": "free sphere on a pedestal", "free": "free 6-DOF sphere (gravity)"}[system]
@@ -247,8 +332,16 @@ def main():
         cases = [c for c in cases if c[2] != "physics" or c[5].get("controller") != "pd"]
     jobs = [(c, hand, tuned) for c in cases for hand in hands if not only or c[0][:2] in only]
     jobs.sort(key=lambda j: -j[0][6] * (3 if j[0][2] == "physics" or j[0][3] in ("planar", "free") else 1))
+    kap = []
+    if "--free-tuned" in args:
+        kap = [float(a) for a in args[args.index("--free-tuned") + 1:] if a.replace(".", "").isdigit()]
+        jobs = [j for k in (kap or [None]) for j in free_tuned_cases(k)]
+        if "--case" in args:  # only cases whose name contains one of these strings
+            want = args[args.index("--case") + 1].split(",")
+            jobs = [j for j in jobs if any(w == j[0][1] for w in want)]
     rows = lab.pmap(run_case, jobs)
-    name = "videos_summary" + ("_free" if free else "") + ("_tuned" if tuned else "") + ".csv"
+    name = (("videos_summary_free_tuned_06" + ("_kappa" if kap else "") + ".csv") if "--free-tuned" in args else
+            "videos_summary" + ("_free" if free else "") + ("_tuned" if tuned else "") + ".csv")
     lab.save_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), name), rows)
     print(f"{sum(r['ok'] for r in rows)}/{len(rows)} videos written")
 

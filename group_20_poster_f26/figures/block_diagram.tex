@@ -1,0 +1,80 @@
+% CI-MPC architecture, redrawn in TikZ after Fig. 2 of Jiang et al. (IROS 2024).
+% Equation numbers refer to that paper. Input with \input{figures/block_diagram.tex}.
+\definecolor{bdRed}{HTML}{E0262B}
+\definecolor{bdGreen}{HTML}{4CAF50}
+\definecolor{bdYellow}{HTML}{F0B323}
+\definecolor{bdOrange}{HTML}{E07B39}
+\definecolor{bdBlue}{HTML}{4472C4}
+\definecolor{bdBlueFill}{HTML}{9DBBE3}
+\definecolor{bdGroup}{HTML}{C9C9C9}
+\begin{tikzpicture}[
+    font=\small,
+    >={Latex[length=4mm,width=3.4mm]},
+    group/.style={draw=gray!70!black, line width=1.6pt, rounded corners=10pt, fill=bdGroup},
+    gtitle/.style={font=\small\bfseries\itshape, text=bdBlue},
+    wbox/.style={draw=black, line width=1.8pt, rounded corners=8pt, fill=white,
+                 align=center, font=\small\bfseries, minimum height=1.5cm},
+    bbox/.style={draw=bdBlue, line width=1.8pt, rounded corners=8pt, fill=bdBlueFill,
+                 align=center, font=\small\bfseries, text=white, minimum height=1.9cm},
+    sig/.style={line width=2.2pt, ->},
+    lab/.style={font=\small\bfseries, inner sep=2pt},
+  ]
+  % ---- groups --------------------------------------------------------------
+  \draw[group] (3.3,5.0) rectangle (13.2,10.5);
+  \node[gtitle] at (8.25,10.05) {Contact Reference Generator};
+  \draw[group] (3.3,-0.75) rectangle (13.2,4.85);
+  \node[gtitle] at (8.25,-0.33) {Contact Controller};
+
+  % ---- blocks ----------------------------------------------------------------
+  \node[wbox, minimum width=7.2cm] (ddp) at (8.25,8.8) {DDP Solver (1, 3)};
+  \node[bbox, minimum width=7.2cm] (smooth) at (8.25,6.2) {Smoothed\\[-2pt] Contact Dynamics (2)};
+  \node[bbox, minimum width=7.2cm] (comp) at (8.25,3.75) {Compliant\\[-2pt] Contact Model (17)};
+  \node[wbox, minimum width=7.2cm] (opt) at (8.25,0.95) {Optimal Controller (18)};
+  \node[wbox, minimum width=3.9cm] (des) at (18.6,8.8) {Desired\\[-2pt] Motion};
+  \node[wbox, minimum width=3.6cm] (pd) at (18.1,0.95) {PD\\[-2pt] Controller (19)};
+  \node[draw=bdYellow, line width=1.8pt, rounded corners=8pt, fill=white, align=center,
+        font=\small\bfseries, text=bdYellow, minimum width=3.0cm, minimum height=1.9cm]
+        (ref) at (0.75,4.9) {Contact\\[-2pt] Reference};
+
+  % ---- plant (rendered DG-3F-M) ---------------------------------------------
+  \node[inner sep=0pt, draw=gray!60, line width=1pt, rounded corners=6pt] (plant) at (24.6,3.7)
+        {\includegraphics[height=6.6cm]{figures/plant_dg3fm.png}};
+  \node[font=\footnotesize\itshape, text=gray!40!black, anchor=north] at (plant.south) {hand + object};
+
+  % ---- high level (DDP) ------------------------------------------------------
+  \draw[sig, bdRed] ([xshift=-0.35cm]smooth.north) -- ([xshift=-0.35cm]ddp.south)
+        node[midway, left, lab, text=bdRed] {$f$};
+  \draw[sig, bdGreen] ([xshift=0.35cm]ddp.south) -- ([xshift=0.35cm]smooth.north)
+        node[midway, right, lab, text=bdGreen] {$f_x, f_u$};
+  \draw[sig] (des.west) -- (ddp.east) node[pos=0.33, above, lab] {$C_o, C_r, C_u$};
+  \draw[sig] ([xshift=0.6cm]plant.north) |- (des.east) node[pos=0.75, above, lab] {$q_{\mathrm{ref}}$};
+  \draw[sig] (plant.west |- smooth.east) -- (smooth.east) node[midway, above, lab] {$q$};
+
+  % ---- high-level trajectory (yellow) ----------------------------------------
+  \draw[line width=2.2pt, bdYellow] (ddp.west) -| (ref.north);
+  \node[lab, text=bdYellow, anchor=west, align=left] at (0.85,7.25) {$X^\ast\!, U^\ast\!,$\\ $\Lambda^\ast$};
+  \draw[sig, bdYellow] (ref.south) |- (opt.west);
+  \node[lab, text=bdYellow, anchor=west, align=left] at (0.85,2.45) {$\bar\xi, \bar{\tilde u},$\\ $\bar F_e$};
+
+  % ---- contact controller ----------------------------------------------------
+  \draw[sig, bdRed] ([xshift=-1.8cm]comp.south) -- ([xshift=-1.8cm]comp.south |- opt.north)
+        node[midway, right, lab, text=bdRed] {$\tilde x_{i+1} = A\tilde x_i + B\tilde u_i$};
+  \draw[sig] (plant.west |- comp.east) -- (comp.east) node[midway, above, lab] {Jacobians};
+
+  % ---- low-level trajectory (orange) and joint PD ----------------------------
+  \draw[sig, bdOrange] (opt.east) -- (pd.west) node[pos=0.65, above, lab, text=bdOrange] {$\xi_d, \dot\xi_d$};
+  \draw[sig] (plant.west |- 0,2.35) -| ([xshift=-0.8cm]pd.north)
+        node[pos=0.25, above, lab] {$\xi, \dot\xi$};
+  \draw[sig] (pd.east) -- (plant.west |- pd.east) node[midway, below, lab] {$\tau$};
+
+  % ---- legend ----------------------------------------------------------------
+  \begin{scope}[shift={(0.3,-1.85)}, font=\footnotesize\bfseries]
+    \draw[dotted, line width=1.4pt, gray, rounded corners=6pt] (-0.2,-0.5) rectangle (27.0,0.5);
+    \foreach \x/\c/\t in {0.4/bdRed/forward pass, 5.7/bdGreen/backward pass,
+                          11.3/bdYellow/high-level traj., 17.1/bdOrange/low-level traj.,
+                          22.6/gray!40!black/contact force} {
+      \fill[\c, rounded corners=2pt] (\x,-0.22) rectangle ++(0.44,0.44);
+      \node[anchor=west, text=\c] at (\x+0.55,0) {\t};
+    }
+  \end{scope}
+\end{tikzpicture}
