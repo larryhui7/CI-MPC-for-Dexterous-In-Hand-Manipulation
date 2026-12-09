@@ -1,0 +1,78 @@
+done pd {'kp_scale': 4.0} {'rotation_deg': 0.6156197110353817, 'rot_speed': 0.001343073862217935, 'slip_mm_s': 2.9535578195507037, 'joint_speed': 0.010898820893839353, 'final_err_deg': -132.3105887593156, 'ratio': 0.004631289180061845, 'max_tau': 1.613600927596083, 'plan_fail': 0, 'contact_frac': 0.001875}
+done ff_torque {'kp_scale': 0.25} {'rotation_deg': 132.57722100113128, 'rot_speed': 0.2892386274517392, 'slip_mm_s': 9.632778130790962, 'joint_speed': 0.10368128228997307, 'final_err_deg': -0.34898746921969365, 'ratio': 0.9973745774197905, 'max_tau': 3.9328891683454117, 'plan_fail': 0, 'contact_frac': 0.979375}
+done ff_pos {'kp_scale': 0.25} {'rotation_deg': 134.10540447767988, 'rot_speed': 0.2925726066067825, 'slip_mm_s': 9.47691931902837, 'joint_speed': 0.10899122842930771, 'final_err_deg': 1.179196007328893, 'ratio': 1.0088710572647674, 'max_tau': 4.172130028404592, 'plan_fail': 0, 'contact_frac': 0.98125}
+done osc {'osc_omega': 100.0, 'osc_k_null': 3.0} {'rotation_deg': 132.17593524392248, 'rot_speed': 0.28836315773865767, 'slip_mm_s': 10.060773283485611, 'joint_speed': 0.11434808373654061, 'final_err_deg': -0.7502732264285118, 'ratio': 0.9943557163401989, 'max_tau': 4.629722984578051, 'plan_fail': 0, 'contact_frac': 0.9878125}
+done contact {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5} {'rotation_deg': 132.1130959101198, 'rot_speed': 0.2882260635793306, 'slip_mm_s': 9.807489795396938, 'joint_speed': 0.07579278907629967, 'final_err_deg': -0.8131125602311867, 'ratio': 0.9938829778597608, 'max_tau': 5.334972880367664, 'plan_fail': 0, 'contact_frac': 0.998125}
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/runs_freetuned.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/detail_pd_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/detail_ff_torque_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/detail_ff_pos_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/detail_contact_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/detail_osc_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/summary_freetuned.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/comparison_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/summary_freetuned.png
+  controller       window           t0           t1 joint_err_de target_dev_d tip_err_norm fn_err_rms_N load_deliver planned_load     sat_frac plan_cone_us plan_fn_far_ plan_gap_loa   obj_err_mm planner_fail
+          pd   until slip         0.00         0.11         0.06         0.00         0.04        20.49         0.01         0.98         0.00         0.97        64.41         6.69        47.80            0
+          pd     pre-slip         0.00         0.11         0.06         0.00         0.04        20.49         0.01         0.98         0.00         0.97        64.41         6.69        47.80            0
+   ff_torque   until slip         0.00         8.00         0.89         0.00        -1.29         6.30         0.81         0.02         0.00         0.81         8.56         1.60         0.75            0
+   ff_torque         hold         0.10         8.00         0.88         0.00        -1.28         6.27         0.81         0.02         0.00         0.81         8.55         1.60         0.76            0
+      ff_pos   until slip         0.00         8.00         0.89         5.19        -1.29         6.42         0.81         0.02         0.00         0.83         9.09         1.61         0.82            0
+      ff_pos         hold         0.10         8.00         0.89         5.21        -1.28         6.39         0.81         0.02         0.00         0.83         9.08         1.61         0.83            0
+     contact   until slip         0.00         8.00         1.06         1.05        -1.52         4.41         0.99         0.00         0.00         0.83        16.73         1.97         1.25            0
+     contact         hold         0.10         8.00         1.06         1.05        -1.51         4.38         0.99         0.00         0.00         0.83        16.82         1.98         1.26            0
+         osc   until slip         0.00         8.00         1.02         0.00        -1.44         5.14         0.88         0.01         0.00         0.85        14.16         1.83         1.03            0
+         osc         hold         0.10         8.00         1.02         0.00        -1.43         5.11         0.88         0.01         0.00         0.85        14.21         1.83         1.03            0
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/torque_error_ball_freetuned.csv
+ball task, t = 0 .. slip: planned_rms applied_rms  applied-vs-planned %  (f1..f4)  contact_rms  contact-vs-planned-contact %
+         pd [0-0.11 s] 0.967 0.177    99.0%  (99 98 99 99)  0.257   101.4%
+  ff_torque [0-8.00 s] 1.213 1.041    21.4%  (16 28 20 28)  1.035    26.1%
+     ff_pos [0-8.00 s] 1.221 1.048    21.6%  (16 29 20 27)  1.042    26.5%
+    contact [0-8.00 s] 1.416 1.470    12.5%  (12 13 11 15)  1.461    19.2%
+        osc [0-8.00 s] 1.335 1.232    13.3%  (8 17 12 19)  1.222    20.1%
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/controller_tracking/torque_ball_freetuned.png
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:230: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:230: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done pd ff contact share 0.0
+done pd motion contact share 0.0
+done ff_torque ff contact share 0.0
+done ff_torque motion contact share 0.0
+done ff_pos motion contact share 0.0
+done ff_pos ff contact share 0.0
+done osc ff contact share 0.0
+done osc motion contact share 0.0
+done contact ff contact share 0.0
+done contact motion contact share 0.0
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/summary_freetuned.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/tracking_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/zoom_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/summary_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/torque_error_freetuned.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/torque_error_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/torques_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/torque_joint_freetuned.png
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/free_space_tracking/torque_summary_freetuned.png
+torque error (applied = 10 ms average of the 1 kHz torque): controller variant planned_rms applied_rms error_rms error_% (f1..f4) %_of_limit [end-of-period sample error_%]
+          pd  motion 0.0149 0.0142 0.0033    22.5%  (27 15 26 24)  0.03%  [138%]
+   ff_torque  motion 0.0149 0.0150 0.0008     5.7%  (6 5 6 6)  0.01%  [65%]
+      ff_pos  motion 0.0149 0.0150 0.0008     5.7%  (6 5 6 6)  0.01%  [65%]
+     contact  motion 0.0149 0.0154 0.0048    32.4%  (38 22 38 34)  0.05%  [99%]
+         osc  motion 0.0149 0.0149 0.0007     4.9%  (5 5 5 5)  0.01%  [20%]
+          pd      ff 0.9977 0.0142 0.9920    99.4%  (100 98 100 99)  9.92%  [100%]
+   ff_torque      ff 0.9977 0.0407 0.9937    99.6%  (100 99 100 99)  9.94%  [100%]
+      ff_pos      ff 0.9977 0.0407 0.9937    99.6%  (100 99 100 99)  9.94%  [100%]
+     contact      ff 0.9977 0.0299 0.9928    99.5%  (100 99 100 99)  9.93%  [100%]
+         osc      ff 0.9977 0.0496 0.9948    99.7%  (100 99 100 99)  9.95%  [100%]
+    controller        variant joint_err_rms_ tip_err_rms_mm tip_err_max_mm     tau_rms_Nm     tau_max_Nm tau_minus_grav  tau_ff_rms_Nm   max_tau_frac
+            pd         motion          0.042          0.060          0.131          0.014          0.060          0.003          0.000          0.015
+     ff_torque         motion          0.055          0.077          0.206          0.015          0.093          0.005          0.000          0.006
+        ff_pos         motion          0.055          0.077          0.206          0.015          0.093          0.005          0.000          0.006
+       contact         motion          0.088          0.120          0.412          0.015          0.093          0.006          0.000          0.010
+           osc         motion          0.040          0.021          0.151          0.015          0.083          0.005          0.000          0.005
+            pd             ff          0.042          0.060          0.131          0.014          0.060          0.003          0.000          0.015
+     ff_torque             ff          4.545          7.404         13.879          0.041          0.730          0.038          0.992          0.027
+        ff_pos             ff          4.545          7.404         13.879          0.041          0.730          0.038          0.992          0.027
+       contact             ff          2.097          3.425          6.360          0.030          0.467          0.027          0.996          0.029
+           osc             ff          8.202         12.848         23.249          0.050          0.981          0.048          0.967          0.021
