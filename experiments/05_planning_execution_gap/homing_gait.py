@@ -38,7 +38,7 @@ W_R = SWEEP[PARAM]
 KEY = {"w_posture": "wr", "kappa": "kappa"}[PARAM]
 LABEL = {"w_posture": "homing weight W_r (w_posture)", "kappa": "contact smoothing kappa (larger = less smoothing)"}[PARAM]
 SHORT = {"w_posture": "W_r", "kappa": "kappa"}[PARAM]
-PHYS_CTRL = ["contact", "osc", "ff_torque"]
+PHYS_CTRL = ["pd", "ff_torque", "ff_pos", "contact", "osc"]  # all five low-level controllers
 GAP, F_OFF, MIN_S = 0.003, 0.5, 0.1
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results", "homing_gait")
 os.makedirs(OUT, exist_ok=True)
@@ -127,6 +127,7 @@ def phys_rows():
             c = np.array([scene.object_center(P.cfg, x) for x in o["ll_x"]])
             v = 1e3 * np.linalg.norm(np.diff(c, axis=0), axis=1) / 0.01
             fast = np.convolve(v > 100.0, np.ones(5), "valid") >= 5
+            fast[:int(0.1 / 0.01)] = False  # skip settling into the grasp (as slip_analysis / make_videos)
             ts = float(o["ll_t"][1 + int(np.argmax(fast))]) if fast.any() else None
             m = o["ll_t"] <= (ts if ts else np.inf)
             k = o["t"] <= (ts if ts else np.inf)
@@ -166,7 +167,9 @@ def model():
 
 def physics():
     ws = [float(a) for a in sys.argv[2:] if not a.startswith("--")] or W_R
-    lab.pmap(phys_one, [(w, c) for w in ws for c in PHYS_CTRL if not os.path.exists(path("phys", w, c))])
+    todo = [(w, c) for w in ws for c in PHYS_CTRL if not os.path.exists(path("phys", w, c))]
+    if todo:
+        lab.pmap(phys_one, todo)
     rows = phys_rows()
     lab.save_csv(os.path.join(OUT, "physics.csv" if PARAM == "w_posture" else f"physics_{KEY}.csv"), [{k: str(v) for k, v in r.items()} for r in rows])
     report(rows)
@@ -182,7 +185,7 @@ def plot():
     ax[0].plot(ws, [np.mean(r["releases"]) for r in mr], "o-k", label="planning model: real releases")
     ax[0].plot(ws, [np.mean(r["gap_liftoffs"]) for r in mr], "o--", color="#9aa0a6",
                label="planning model: gap-only lift-offs")
-    col = {"contact": "#e8613c", "osc": "#8e44ad", "ff_torque": "#2a78d4"}
+    col = {"contact": "#e8613c", "osc": "#8e44ad", "ff_torque": "#2a78d4", "ff_pos": "#1aa37a", "pd": "#7f8c8d"}
     for c in PHYS_CTRL:
         rr = [r for r in pr if r["ctrl"] == c]
         if rr:

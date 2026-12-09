@@ -1,0 +1,92 @@
+36 runs to do
+done ('model', 10000.0, 0.3, 0.79, None)
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done ('phys', 3000.0, 1.0, 0.79, 'contact')
+done ('phys', 3000.0, 1.0, 0.79, 'osc')
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done ('model', 3000.0, 0.1, 0.29, None)
+done ('phys', 3000.0, 0.3, 0.29, 'contact')
+done ('model', 3000.0, 0.3, 0.29, None)
+done ('phys', 3000.0, 1.0, 0.29, 'contact')
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done ('phys', 3000.0, 1.0, 0.29, 'osc')
+done ('model', 3000.0, 0.3, 0.79, None)
+done ('phys', 3000.0, 0.3, 0.79, 'contact')
+done ('model', 3000.0, 1.0, 0.29, None)
+done ('phys', 3000.0, 0.3, 0.79, 'osc')
+done ('phys', 3000.0, 0.1, 0.29, 'contact')
+done ('model', 10000.0, 1.0, 0.29, None)
+done ('phys', 3000.0, 0.1, 0.79, 'osc')
+done ('phys', 3000.0, 0.3, 0.29, 'osc')
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done ('phys', 10000.0, 1.0, 0.79, 'osc')
+done ('phys', 10000.0, 0.3, 0.29, 'contact')
+done ('phys', 3000.0, 0.1, 0.79, 'contact')
+done ('phys', 3000.0, 0.1, 0.29, 'osc')
+done ('model', 10000.0, 1.0, 0.79, None)
+done ('model', 10000.0, 0.1, 0.29, None)
+done ('phys', 10000.0, 0.3, 0.79, 'contact')
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done ('phys', 10000.0, 1.0, 0.29, 'contact')
+done ('model', 10000.0, 0.3, 0.29, None)
+done ('phys', 10000.0, 0.1, 0.29, 'osc')
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done ('phys', 10000.0, 0.1, 0.29, 'contact')
+done ('phys', 10000.0, 0.3, 0.79, 'osc')
+done ('phys', 10000.0, 1.0, 0.79, 'contact')
+done ('model', 3000.0, 0.1, 0.79, None)
+done ('phys', 10000.0, 0.3, 0.29, 'osc')
+done ('phys', 10000.0, 0.1, 0.79, 'osc')
+done ('phys', 10000.0, 0.1, 0.79, 'contact')
+done ('model', 3000.0, 1.0, 0.79, None)
+done ('model', 10000.0, 0.1, 0.79, None)
+done ('phys', 10000.0, 1.0, 0.29, 'osc')
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/gait_sweep.csv
+model   k=3000   m=1    w=0.29        -  rot  100% drift    0.3 mm | releases [0, 0, 0, 1] (1 fingers) at [7.5]
+physics k=3000   m=1    w=0.29  contact held 8 s    rot  102% drift    2.6 mm | releases [0, 0, 1, 0] (1 fingers) at [7.89] | plan rel [0, 0, 0, 0] fails 0 | drop None s after last release
+physics k=3000   m=1    w=0.29      osc held 8 s    rot  101% drift    4.8 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [0, 0, 0, 0] fails 0 | drop None s after last release
+model   k=3000   m=1    w=0.79        -  rot   99% drift   15.0 mm | releases [2, 0, 2, 3] (3 fingers) at [0.8, 3.0, 3.5, 5.0, 5.5, 5.5, 6.6]
+physics k=3000   m=1    w=0.79  contact drop 1.17 s rot  104% drift    7.5 mm | releases [0, 0, 1, 0] (1 fingers) at [1.01] | plan rel [0, 0, 0, 0] fails 0 | drop 0.16 s after last release
+physics k=3000   m=1    w=0.79      osc drop 1.68 s rot  102% drift    7.1 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [0, 0, 0, 0] fails 0 | drop None s after last release
+model   k=3000   m=0.3  w=0.29        -  rot  100% drift    0.5 mm | releases [1, 1, 0, 0] (2 fingers) at [4.3, 6.9]
+physics k=3000   m=0.3  w=0.29  contact drop 1.78 s rot   97% drift    6.8 mm | releases [0, 1, 1, 0] (2 fingers) at [0.44, 1.64] | plan rel [0, 1, 1, 0] fails 0 | drop 0.14 s after last release
+physics k=3000   m=0.3  w=0.29      osc drop 7.35 s rot  104% drift    4.8 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [0, 0, 0, 0] fails 0 | drop None s after last release
+model   k=3000   m=0.3  w=0.79        - ERROR Back stepping Line search exceeded iteration limit. Gradient norm: 0.000232646. Current ka
+physics k=3000   m=0.3  w=0.79  contact drop 1.66 s rot  102% drift    5.8 mm | releases [0, 0, 0, 1] (1 fingers) at [1.23] | plan rel [0, 1, 0, 1] fails 0 | drop 0.43 s after last release
+physics k=3000   m=0.3  w=0.79      osc drop 1.77 s rot  100% drift    7.5 mm | releases [1, 1, 0, 0] (2 fingers) at [1.37, 1.61] | plan rel [0, 1, 0, 0] fails 0 | drop 0.16 s after last release
+model   k=3000   m=0.1  w=0.29        -  rot  100% drift    0.4 mm | releases [0, 3, 0, 0] (1 fingers) at [2.6, 5.9, 7.9]
+physics k=3000   m=0.1  w=0.29  contact drop 0.21 s rot -150% drift   30.4 mm | releases [0, 1, 0, 0] (1 fingers) at [0.09] | plan rel [1, 0, 0, 0] fails 0 | drop 0.12 s after last release
+physics k=3000   m=0.1  w=0.29      osc drop 5.24 s rot  103% drift    2.7 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [0, 0, 0, 0] fails 1 | drop None s after last release
+model   k=3000   m=0.1  w=0.79        -  rot   98% drift   43.4 mm | releases [4, 2, 2, 6] (4 fingers) at [0.8, 1.9, 2.4, 2.7, 3.3, 4.0, 4.0, 4.3, 5.4, 5.6, 5.7, 5.8, 6.3, 6.6]
+physics k=3000   m=0.1  w=0.79  contact drop 1.11 s rot   98% drift    5.2 mm | releases [1, 1, 0, 0] (2 fingers) at [0.96, 0.97] | plan rel [0, 0, 0, 0] fails 0 | drop 0.14 s after last release
+physics k=3000   m=0.1  w=0.79      osc drop 0.54 s rot  132% drift    3.8 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [0, 0, 0, 0] fails 0 | drop None s after last release
+model   k=10000  m=1    w=0.29        -  rot  100% drift    0.8 mm | releases [0, 2, 0, 1] (2 fingers) at [2.2, 3.9, 7.1]
+physics k=10000  m=1    w=0.29  contact drop 3.42 s rot  105% drift   29.7 mm | releases [1, 2, 1, 1] (4 fingers) at [0.06, 1.18, 1.43, 2.24, 2.54] | plan rel [2, 2, 1, 1] fails 18 | drop 0.88 s after last release
+physics k=10000  m=1    w=0.29      osc held 8 s    rot   99% drift    4.4 mm | releases [0, 0, 1, 0] (1 fingers) at [4.91] | plan rel [0, 0, 1, 0] fails 0 | drop None s after last release
+model   k=10000  m=1    w=0.79        - ERROR Back stepping Line search exceeded iteration limit. Gradient norm: 0.00290031. Current kap
+physics k=10000  m=1    w=0.79  contact drop 1.91 s rot   98% drift   11.7 mm | releases [1, 0, 1, 0] (2 fingers) at [0.51, 0.67] | plan rel [0, 0, 1, 0] fails 8 | drop 1.24 s after last release
+physics k=10000  m=1    w=0.79      osc drop 0.58 s rot  168% drift   13.4 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [0, 0, 0, 0] fails 2 | drop None s after last release
+model   k=10000  m=0.3  w=0.29        -  rot  100% drift    1.8 mm | releases [0, 0, 1, 1] (2 fingers) at [3.6, 6.5]
+physics k=10000  m=0.3  w=0.29  contact drop 0.11 s rot  118% drift   26.4 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [1, 0, 0, 0] fails 0 | drop None s after last release
+physics k=10000  m=0.3  w=0.29      osc drop 2.67 s rot  105% drift    4.8 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [1, 0, 0, 0] fails 0 | drop None s after last release
+model   k=10000  m=0.3  w=0.79        - ERROR Back stepping Line search exceeded iteration limit. Gradient norm: 0.00212269. Current kap
+physics k=10000  m=0.3  w=0.79  contact drop 0.28 s rot  461% drift   34.5 mm | releases [1, 0, 1, 0] (2 fingers) at [0.06, 0.07] | plan rel [0, 0, 0, 0] fails 1 | drop 0.21 s after last release
+physics k=10000  m=0.3  w=0.79      osc drop 1.03 s rot  115% drift    6.6 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [0, 0, 0, 0] fails 1 | drop None s after last release
+model   k=10000  m=0.1  w=0.29        -  rot  100% drift    0.7 mm | releases [0, 1, 1, 0] (2 fingers) at [3.2, 7.7]
+physics k=10000  m=0.1  w=0.29  contact drop 0.30 s rot 1452% drift   33.9 mm | releases [1, 0, 1, 0] (2 fingers) at [0.06, 0.06] | plan rel [1, 0, 2, 0] fails 0 | drop 0.24 s after last release
+physics k=10000  m=0.1  w=0.29      osc drop 0.67 s rot  106% drift    2.7 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [0, 0, 0, 0] fails 0 | drop None s after last release
+model   k=10000  m=0.1  w=0.79        -  rot   93% drift   87.8 mm | releases [2, 2, 4, 2] (4 fingers) at [0.2, 0.4, 1.0, 1.4, 1.6, 2.7, 2.9, 3.3, 3.7, 3.7]
+physics k=10000  m=0.1  w=0.79  contact drop 0.31 s rot  131% drift   31.5 mm | releases [1, 0, 1, 0] (2 fingers) at [0.06, 0.07] | plan rel [1, 0, 1, 0] fails 0 | drop 0.24 s after last release
+physics k=10000  m=0.1  w=0.79      osc drop 1.06 s rot   85% drift    7.1 mm | releases [0, 0, 0, 0] (0 fingers) at [] | plan rel [1, 0, 0, 1] fails 0 | drop None s after last release

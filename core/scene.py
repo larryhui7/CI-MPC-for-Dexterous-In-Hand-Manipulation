@@ -134,6 +134,17 @@ def is_valve(cfg):
     return cfg.get("object", "sphere") == "valve"
 
 
+def is_rod(cfg):
+    """Object shape: a solid cylinder (rod_radius, rod_length) whose axis is the body axis
+    rod_axis ("x", "y" or "z"), instead of the default sphere."""
+    return cfg.get("object", "sphere") == "rod"
+
+
+ROD_FRAME = {"x": ((1, 0, 0), (0, 1, 0), (0, 0, 1)),  # rod axis e, then the (u, v) basis of
+             "y": ((0, 1, 0), (1, 0, 0), (0, 0, 1)),  # the plane across it: a finger at
+             "z": ((0, 0, 1), (1, 0, 0), (0, 1, 0))}  # azimuth a aims along cos(a) u + sin(a) v
+
+
 def n_q_object(cfg):
     return 7 if is_free(cfg) else len(OBJECT_JOINTS[cfg.get("system", "rotz")])
 
@@ -252,6 +263,11 @@ def _write_hand_urdf(cfg, path, keep_visuals):
 def _write_object_sdf(cfg, path):
     r, (cx, cy, cz), m = cfg["obj_radius"], cfg["obj_center"], cfg["obj_mass"]
     inertia = 0.4 * m * r * r
+    I_diag = [inertia] * 3
+    if is_rod(cfg):  # solid cylinder: m r^2 / 2 about its axis, m (3 r^2 + L^2) / 12 across
+        rr, L = cfg["rod_radius"], cfg["rod_length"]
+        I_diag = [m * (3 * rr * rr + L * L) / 12] * 3
+        I_diag["xyz".index(cfg["rod_axis"])] = 0.5 * m * rr * rr
     # Object joints (OBJECT_JOINTS), a chain world -> [object_x] -> [object_y]
     # -> object through massless-ish dummy links. Unactuated: effort 0 => Drake
     # attaches no actuator. Free/supported: no joint, Drake makes a floating body.
@@ -337,6 +353,59 @@ def _write_object_sdf(cfg, path):
       <drake:member>valve_base</drake:member>
       <drake:ignored_collision_filter_group>valve</drake:ignored_collision_filter_group>
     </drake:collision_filter_group>"""
+    elif is_rod(cfg):
+        # Rod: one cylinder (SDF cylinders run along their z axis; rotated onto rod_axis),
+        # drawn in two colours so its spin about its own axis is visible. qsim differentiates
+        # the sphere (fingertip) - cylinder pair through Drake's AutoDiff signed distance.
+        rr, L = cfg["rod_radius"], cfg["rod_length"]
+        rot = {"x": f"0 {np.pi / 2} 0", "y": f"{np.pi / 2} 0 0", "z": "0 0 0"}[cfg["rod_axis"]]
+        # Collision geometry, rod_shape:
+        #   "spheres" (default, planner): a row of radius-rr spheres along the axis, centres
+        #     rod_sphere_spacing apart from -(L/2 - rr) to +(L/2 - rr): exactly round across the
+        #     axis, ridges rr - sqrt(rr^2 - (spacing/2)^2) deep along it, rounded ends. Drake has
+        #     no AutoDiff sphere-cylinder (or sphere-capsule) distance, so qsim cannot
+        #     differentiate a true cylinder; sphere-sphere it can.
+        #   "cylinder" (physics plant, core/sim.py): the true cylinder (flat ends).
+        rod_geom = f"<cylinder><radius>{rr}</radius><length>{L}</length></cylinder>"
+        e = np.array(ROD_FRAME[cfg["rod_axis"]][0], float)
+        u = np.array(ROD_FRAME[cfg["rod_axis"]][1], float)
+        if cfg.get("rod_shape", "spheres") == "cylinder":
+            shape = f"""
+      <collision name="object_rod">
+        <pose>0 0 0 {rot}</pose>
+        <geometry>{rod_geom}</geometry>
+        {friction}
+      </collision>"""
+        else:
+            half = L / 2 - rr
+            n = int(np.ceil(2 * half / cfg.get("rod_sphere_spacing", 0.005))) + 1
+            shape = ""
+            for i, a_ in enumerate(np.linspace(-half, half, n)):
+                p = a_ * e
+                shape += f"""
+      <collision name="object_rod_{i}">
+        <pose>{p[0]} {p[1]} {p[2]} 0 0 0</pose>
+        <geometry><sphere><radius>{rr}</radius></sphere></geometry>
+        {friction}
+      </collision>"""
+        for i, sgn in enumerate((1, -1)):  # two half-rods, different colours
+            p = sgn * L / 4 * e
+            shape += f"""
+      <visual name="rod_half_{i}">
+        <pose>{p[0]} {p[1]} {p[2]} {rot}</pose>
+        <geometry><cylinder><radius>{rr}</radius><length>{L / 2}</length></cylinder></geometry>
+        <material><diffuse>{"0.85 0.55 0.2" if i == 0 else "0.2 0.4 0.9"} 1</diffuse></material>
+      </visual>"""
+        # a stripe along the rod (visual only) so rolling about the rod axis is visible
+        p, size = 0.98 * rr * u, [0.004] * 3
+        size["xyz".index(cfg["rod_axis"])] = 0.98 * L
+        shape += f"""
+      <visual name="rod_stripe">
+        <pose>{p[0]} {p[1]} {p[2]} 0 0 0</pose>
+        <geometry><box><size>{size[0]} {size[1]} {size[2]}</size></box></geometry>
+        <material><diffuse>0.1 0.1 0.1 1</diffuse></material>
+      </visual>"""
+        r = 1.6 * rr  # size of the body-frame marker below
     else:
         shape = f"""
       <collision name="object_sphere">
@@ -369,7 +438,7 @@ def _write_object_sdf(cfg, path):
       <pose>{cx} {cy} {cz} 0 0 0</pose>
       <inertial>
         <mass>{m}</mass>
-        <inertia><ixx>{inertia}</ixx><iyy>{inertia}</iyy><izz>{inertia}</izz>
+        <inertia><ixx>{I_diag[0]}</ixx><iyy>{I_diag[1]}</iyy><izz>{I_diag[2]}</izz>
           <ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia>
       </inertial>{shape}{marker}
     </link>{joint}{extra}
@@ -463,9 +532,9 @@ def tip_sphere_center(s, finger, cfg):
 def tip_contacts(s, cfg, x):
     """Per fingertip: signed distance tip sphere <-> object [m] and the closest
     point on the object surface (world frame). Sphere-sphere geometry, the same
-    pair qsim uses (valve: closest pair between the tip link and any spoke)."""
+    pair qsim uses (valve / rod: Drake's closest pair between the tip link and the object)."""
     set_x(s, x)
-    if is_valve(cfg):
+    if is_valve(cfg) or is_rod(cfg):
         phi, points = np.full(len(FINGERS), np.inf), np.zeros((len(FINGERS), 3))
         qo = s["sg"].get_query_output_port().Eval(s["sg"].GetMyContextFromRoot(s["ctx"]))
         insp, plant = qo.inspector(), s["plant"]
@@ -521,7 +590,8 @@ def initial_grasp(s, cfg):
     to the guess."""
     # grasp_gap: one value or one per finger
     gaps = np.broadcast_to(np.asarray(cfg["grasp_gap"], float), (len(FINGERS),))
-    r_targets = cfg["obj_radius"] + cfg["hand_spheres"]["tip"][0][-1] + gaps
+    r_obj = cfg["rod_radius"] if is_rod(cfg) else cfg["obj_radius"]
+    r_targets = r_obj + cfg["hand_spheres"]["tip"][0][-1] + gaps
     if "grasp_radius" in cfg:  # tip-sphere center distance from obj_center, given directly
         r_targets = np.full(len(FINGERS), cfg["grasp_radius"])
     c = np.asarray(cfg["obj_center"], float)
@@ -533,8 +603,12 @@ def initial_grasp(s, cfg):
     c = c + np.asarray(cfg.get("grasp_center_offset", np.zeros(3)))  # fingers aim off-center
     for f in FINGERS:
         azim, el, r_target = cfg["finger_azimuth"][f], cfg["grasp_elevation"][f], r_targets[f]
-        target = c + r_target * np.array(
-            [np.cos(azim) * np.cos(el), np.sin(azim) * np.cos(el), np.sin(el)])
+        if is_rod(cfg):  # rod: azimuth around the rod axis, rod_grasp_s[f] along it
+            e, u, v = (np.array(a, float) for a in ROD_FRAME[cfg["rod_axis"]])
+            target = c + cfg["rod_grasp_s"][f] * e + r_target * (np.cos(azim) * u + np.sin(azim) * v)
+        else:
+            target = c + r_target * np.array(
+                [np.cos(azim) * np.cos(el), np.sin(azim) * np.cos(el), np.sin(el)])
         q = np.array(cfg["grasp_ik_guess"][f], float)
         fixed = cfg["grasp_fixed"][f]
         q[list(fixed)] = list(fixed.values())
@@ -568,7 +642,7 @@ def mesh_clearance(s, cfg, x):
     set_x(s, x)
     c, r = np.asarray(cfg["obj_center"]), cfg["obj_radius"]
     out = {}
-    if is_valve(cfg):
+    if is_valve(cfg) or is_rod(cfg):
         return out
     for link, stl in HAND["clearance_meshes"]:
         v = _load_stl(os.path.join(HAND["mesh_dir"], stl))

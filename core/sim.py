@@ -70,6 +70,8 @@ def build(P, true=None):
     cfg = P.cfg
     if "obj_radius" in tr or "mu" in tr:  # different geometry / friction: own model files
         cfg = lab.make_cfg(**{**cfg, **{k: tr[k] for k in ("obj_radius", "mu") if k in tr}})
+    if scene.is_rod(cfg):  # the physics rod is a true cylinder (the planner's is a row of spheres)
+        cfg = lab.make_cfg(**{**cfg, "rod_shape": tr.get("rod_shape", "cylinder")})
     files = lab._write_models(cfg)
     builder = DiagramBuilder()
     plant, sg = AddMultibodyPlant(MultibodyPlantConfig(
@@ -132,7 +134,7 @@ def build(P, true=None):
     G = M0.CalcRotationalInertia().CopyToFullMatrix3() / M0.get_mass() * tr.get("inertia_scale", 1.0)
     body.SetSpatialInertiaInBodyFrame(pctx, SpatialInertia(m_true, np.zeros(3), UnitInertia(
         G[0, 0], G[1, 1], G[2, 2])))
-    S = dict(plant=plant, sg=sg, diagram=diagram, sim=sim, ctx=ctx, pctx=pctx, hand=hand, obj=obj,
+    S = dict(plant=plant, sg=sg, diagram=diagram, sim=sim, ctx=ctx, pctx=pctx, hand=hand, obj=obj, s_insp=P.s,
              x_to_q=scene.x_to_q(plant, hand, obj), kp=kp, kd=kd, pd=use_pd, tr=tr,
              v_hand=np.array([plant.GetJointByName(j, hand).velocity_start() for j in scene.HAND_JOINTS]),
              tips=[plant.GetFrameByName(n, hand) for n in scene.TIP_FRAMES],
@@ -182,20 +184,31 @@ def tip_geometry(S, cfg, x):
     its signed distance (nominal geometry), the normal n (object -> tip) and the
     3 x n_r translational Jacobian of that point."""
     plant, ctx = S["plant"], S["pctx"]
-    c0, r = scene.object_center(cfg, x), cfg["obj_radius"]
     r_tip = cfg["hand_spheres"]["tip"][0][-1]
+    sphere = not (scene.is_rod(cfg) or scene.is_valve(cfg))
+    if sphere:
+        c0, r = scene.object_center(cfg, x), cfg["obj_radius"]
+    else:  # any other shape: closest object point from Drake's query (as qsim), nominal geometry
+        phis, pts = scene.tip_contacts(S["s_insp"], cfg, x)
     out = []
     for f, frame in enumerate(S["tips"]):
         centre, _ = scene.sphere_position(f, cfg["hand_spheres"]["tip"][0])
         p_W = plant.CalcPointsPositions(ctx, frame, centre, plant.world_frame()).ravel()
-        d = p_W - c0
-        n = d / np.linalg.norm(d)
+        if sphere:
+            d = p_W - c0
+            n = d / np.linalg.norm(d)
+            phi = np.linalg.norm(d) - r - r_tip
+        else:
+            d = p_W - pts[f]
+            phi = phis[f]
+            # object -> tip; flip when the sphere centre is inside the object (phi < -r_tip)
+            n = d / max(np.linalg.norm(d), 1e-9) * (1.0 if phi > -r_tip else -1.0)
         p_c = p_W - r_tip * n
         X_WB = plant.CalcRelativeTransform(ctx, plant.world_frame(), frame)
         J = plant.CalcJacobianTranslationalVelocity(ctx, JacobianWrtVariable.kV, frame,
                                                     X_WB.inverse() @ p_c, plant.world_frame(),
                                                     plant.world_frame())[:, S["v_hand"]]
-        out.append(dict(p=p_c, phi=np.linalg.norm(d) - r - r_tip, n=n, J=J, frame=frame,
+        out.append(dict(p=p_c, phi=phi, n=n, J=J, frame=frame,
                         p_B=X_WB.inverse() @ p_c))
     return out
 

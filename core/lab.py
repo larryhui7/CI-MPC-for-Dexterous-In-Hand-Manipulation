@@ -33,7 +33,8 @@ ROOT = scene.ROOT
 _GEOMETRY_KEYS = ("system", "hand", "obj_radius", "obj_mass", "mu", "obj_center", "hand_spheres",
                   "object", "valve_spokes", "valve_spoke_length", "valve_spoke_width",
                   "valve_height", "valve_spoke_offset", "valve_base_radius", "valve_base_bottom",
-                  "support_half_width", "support_bottom", "support_mu")
+                  "support_half_width", "support_bottom", "support_mu",
+                  "rod_radius", "rod_length", "rod_axis", "rod_shape", "rod_sphere_spacing")
 
 
 # ------------------------------ setup ----------------------------------------

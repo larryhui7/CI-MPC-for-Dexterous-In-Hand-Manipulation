@@ -1,0 +1,1025 @@
+388 tuning runs to do
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+done (3000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 1.0, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.3, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (3000.0, 0.1, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+done (3000.0, 0.1, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (3000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+done (10000.0, 1.0, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.3, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.3, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 0.3, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.29, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.001, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.29, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5})
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/../../core/sim.py:217: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 3.0})
+done (10000.0, 0.1, 0.79, 'contact', {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 3.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 10.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 25.0, 'osc_k_null': 30.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 30.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 100.0, 'osc_k_null': 10.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 10.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 3.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 3.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 30.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 30.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 250.0, 'osc_k_null': 10.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 10.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 50.0, 'osc_k_null': 30.0})
+done (10000.0, 0.1, 0.79, 'osc', {'osc_omega': 150.0, 'osc_k_null': 3.0})
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/tuning.csv
+k=3000   m=1    w=0.79  contact best {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0}           drop 2.71 s gait releases 2 [1, 0, 1, 0] yaw err 2.3 deg | 0/24 settings hold 8 s | most releases: 2 ({'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0}, drop 2.71 s)
+k=3000   m=1    w=0.79      osc best {'osc_omega': 100.0, 'osc_k_null': 30.0}                   drop 2.34 s gait releases 2 [0, 0, 2, 0] yaw err 2.2 deg | 0/15 settings hold 8 s | most releases: 2 ({'osc_omega': 100.0, 'osc_k_null': 30.0}, drop 2.34 s)
+k=3000   m=0.3  w=0.29  contact best {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5}           held 8 s   gait releases 1 [0, 0, 1, 0] yaw err 0.5 deg | 3/24 settings hold 8 s | most releases: 2 ({'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 1.0}, drop 1.78 s)
+k=3000   m=0.3  w=0.29      osc best {'osc_omega': 50.0, 'osc_k_null': 10.0}                    held 8 s   gait releases 0 [0, 0, 0, 0] yaw err 1.1 deg | 1/15 settings hold 8 s | most releases: 1 ({'osc_omega': 100.0, 'osc_k_null': 10.0}, drop 1.13 s)
+k=3000   m=0.3  w=0.79  contact best {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 0.5}           drop 2.63 s gait releases 1 [0, 0, 1, 0] yaw err 1.3 deg | 0/24 settings hold 8 s | most releases: 2 ({'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0}, drop 2.21 s)
+k=3000   m=0.3  w=0.79      osc best {'osc_omega': 50.0, 'osc_k_null': 30.0}                    drop 1.77 s gait releases 2 [1, 1, 0, 0] yaw err 2.4 deg | 0/15 settings hold 8 s | most releases: 2 ({'osc_omega': 50.0, 'osc_k_null': 30.0}, drop 1.77 s)
+k=3000   m=0.1  w=0.29  contact best {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5}            drop 2.77 s gait releases 3 [1, 1, 1, 0] yaw err 1.9 deg | 0/24 settings hold 8 s | most releases: 3 ({'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5}, drop 2.77 s)
+k=3000   m=0.1  w=0.29      osc best {'osc_omega': 50.0, 'osc_k_null': 3.0}                     held 8 s   gait releases 0 [0, 0, 0, 0] yaw err 1.1 deg | 1/15 settings hold 8 s | most releases: 0 ({'osc_omega': 50.0, 'osc_k_null': 3.0}, held)
+k=3000   m=0.1  w=0.79  contact best {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5}            drop 1.95 s gait releases 3 [0, 0, 2, 1] yaw err 1.8 deg | 0/24 settings hold 8 s | most releases: 3 ({'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5}, drop 1.95 s)
+k=3000   m=0.1  w=0.79      osc best {'osc_omega': 50.0, 'osc_k_null': 10.0}                    drop 1.83 s gait releases 0 [0, 0, 0, 0] yaw err 4.3 deg | 0/15 settings hold 8 s | most releases: 0 ({'osc_omega': 50.0, 'osc_k_null': 10.0}, drop 1.83 s)
+k=10000  m=1    w=0.79  contact best {'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 1.0}           drop 1.91 s gait releases 2 [1, 0, 1, 0] yaw err 2.3 deg | 0/24 settings hold 8 s | most releases: 3 ({'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.5}, drop 0.97 s)
+k=10000  m=1    w=0.79      osc best {'osc_omega': 50.0, 'osc_k_null': 30.0}                    drop 1.12 s gait releases 1 [0, 0, 1, 0] yaw err 2.4 deg | 0/15 settings hold 8 s | most releases: 3 ({'osc_omega': 100.0, 'osc_k_null': 3.0}, drop 0.94 s)
+k=10000  m=0.3  w=0.29  contact best {'cc_w_f': 0.3, 'cc_w_u': 30.0, 'kp_scale': 1.0}           held 8 s   gait releases 0 [0, 0, 0, 0] yaw err 0.6 deg | 1/24 settings hold 8 s | most releases: 4 ({'cc_w_f': 0.01, 'cc_w_u': 30.0, 'kp_scale': 0.25}, drop 1.21 s)
+k=10000  m=0.3  w=0.29      osc best {'osc_omega': 50.0, 'osc_k_null': 30.0}                    drop 5.93 s gait releases 3 [2, 0, 1, 0] yaw err 1.5 deg | 0/15 settings hold 8 s | most releases: 3 ({'osc_omega': 50.0, 'osc_k_null': 30.0}, drop 5.93 s)
+k=10000  m=0.3  w=0.79  contact best {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5}            drop 2.65 s gait releases 2 [1, 1, 0, 0] yaw err 1.4 deg | 0/24 settings hold 8 s | most releases: 2 ({'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.5}, drop 2.65 s)
+k=10000  m=0.3  w=0.79      osc best {'osc_omega': 50.0, 'osc_k_null': 30.0}                    drop 1.15 s gait releases 1 [1, 0, 0, 0] yaw err 4.2 deg | 0/15 settings hold 8 s | most releases: 1 ({'osc_omega': 50.0, 'osc_k_null': 30.0}, drop 1.15 s)
+k=10000  m=0.1  w=0.29  contact best {'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25}           drop 2.71 s gait releases 1 [0, 1, 0, 0] yaw err 1.1 deg | 0/24 settings hold 8 s | most releases: 1 ({'cc_w_f': 0.1, 'cc_w_u': 3.0, 'kp_scale': 0.25}, drop 2.71 s)
+k=10000  m=0.1  w=0.29      osc best {'osc_omega': 25.0, 'osc_k_null': 10.0}                    held 8 s   gait releases 0 [0, 0, 0, 0] yaw err 1.6 deg | 1/15 settings hold 8 s | most releases: 0 ({'osc_omega': 25.0, 'osc_k_null': 10.0}, held)
+k=10000  m=0.1  w=0.79  contact best {'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25}           drop 1.62 s gait releases 1 [0, 0, 1, 0] yaw err 2.4 deg | 0/24 settings hold 8 s | most releases: 1 ({'cc_w_f': 0.3, 'cc_w_u': 3.0, 'kp_scale': 0.25}, drop 1.62 s)
+k=10000  m=0.1  w=0.79      osc best {'osc_omega': 25.0, 'osc_k_null': 10.0}                    drop 0.98 s gait releases 0 [0, 0, 0, 0] yaw err 2.3 deg | 0/15 settings hold 8 s | most releases: 1 ({'osc_omega': 50.0, 'osc_k_null': 3.0}, drop 0.75 s)
+14 selected settings gait: rendering videos
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k3000_m0.3_w0.29_contact_retuned.mp4 | held for the whole 8 s; before any drop: rotation 100% of commanded, max drift 8 mm, planner failures 0; 1 real finger releases (f3 0.3-1.1 s); releases in the plans: [0, 0, 1, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k3000_m0.3_w0.79_contact_retuned.mp4 | dropped at 2.63 s (0.12 s after the last release began); before any drop: rotation 104% of commanded, max drift 5 mm, planner failures 1; 1 real finger releases (f3 2.5-2.6 s); releases in the plans: [0, 0, 1, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k10000_m1_w0.79_osc_retuned.mp4 | dropped at 1.12 s (0.18 s after the last release began); before any drop: rotation 95% of commanded, max drift 6 mm, planner failures 1; 1 real finger releases (f3 0.9-1.1 s); releases in the plans: [0, 0, 1, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k10000_m0.1_w0.29_contact_retuned.mp4 | dropped at 2.71 s (0.20 s after the last release began); before any drop: rotation 96% of commanded, max drift 8 mm, planner failures 0; 1 real finger releases (f2 2.5-2.7 s); releases in the plans: [1, 1, 0, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k10000_m0.3_w0.79_osc_retuned.mp4 | dropped at 1.15 s (0.13 s after the last release began); before any drop: rotation 131% of commanded, max drift 9 mm, planner failures 0; 1 real finger releases (f1 1.0-1.2 s); releases in the plans: [0, 0, 0, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k10000_m0.1_w0.79_contact_retuned.mp4 | dropped at 1.62 s (1.14 s after the last release began); before any drop: rotation 88% of commanded, max drift 9 mm, planner failures 2; 1 real finger releases (f3 0.5-0.7 s); releases in the plans: [1, 1, 0, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k3000_m1_w0.79_osc_retuned.mp4 | dropped at 2.34 s (1.36 s after the last release began); before any drop: rotation 98% of commanded, max drift 8 mm, planner failures 2; 2 real finger releases (f3 0.7-0.8 s, f3 1.0-2.3 s); releases in the plans: [0, 0, 1, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k3000_m1_w0.79_contact_retuned.mp4 | dropped at 2.71 s (0.16 s after the last release began); before any drop: rotation 91% of commanded, max drift 12 mm, planner failures 4; 2 real finger releases (f3 1.3-2.7 s, f1 2.6-2.7 s); releases in the plans: [1, 0, 1, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k3000_m0.3_w0.79_osc_retuned.mp4 | dropped at 1.77 s (0.16 s after the last release began); before any drop: rotation 100% of commanded, max drift 8 mm, planner failures 0; 2 real finger releases (f1 1.4-1.6 s, f2 1.6-1.8 s); releases in the plans: [0, 1, 0, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k10000_m0.3_w0.79_contact_retuned.mp4 | dropped at 2.65 s (1.69 s after the last release began); before any drop: rotation 91% of commanded, max drift 11 mm, planner failures 7; 2 real finger releases (f1 0.2-0.4 s, f2 1.0-1.9 s); releases in the plans: [0, 3, 0, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k10000_m0.3_w0.29_osc_retuned.mp4 | dropped at 5.93 s (0.20 s after the last release began); before any drop: rotation 101% of commanded, max drift 8 mm, planner failures 0; 3 real finger releases (f1 5.3-5.4 s, f3 5.4-5.5 s, f1 5.7-5.9 s); releases in the plans: [1, 0, 0, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k10000_m1_w0.79_contact_retuned.mp4 | dropped at 1.91 s (1.24 s after the last release began); before any drop: rotation 98% of commanded, max drift 12 mm, planner failures 8; 2 real finger releases (f1 0.5-0.7 s, f3 0.7-1.9 s); releases in the plans: [0, 0, 1, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k3000_m0.1_w0.79_contact_retuned.mp4 | dropped at 1.95 s (0.14 s after the last release began); before any drop: rotation 105% of commanded, max drift 8 mm, planner failures 0; 3 real finger releases (f4 0.6-0.7 s, f3 1.3-1.5 s, f3 1.8-1.9 s); releases in the plans: [0, 0, 0, 0] per finger.
+video /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/05_planning_execution_gap/results/gait_sweep/videos/allegro_free_k3000_m0.1_w0.29_contact_retuned.mp4 | dropped at 2.77 s (0.22 s after the last release began); before any drop: rotation 103% of commanded, max drift 10 mm, planner failures 0; 3 real finger releases (f2 1.2-1.8 s, f3 2.3-2.8 s, f1 2.6-2.8 s); releases in the plans: [3, 1, 2, 0] per finger.

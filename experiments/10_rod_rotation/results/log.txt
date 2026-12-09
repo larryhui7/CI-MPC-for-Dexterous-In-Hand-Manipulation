@@ -1,0 +1,39 @@
+16 runs to do
+done ('free', 'horizontal', 'osc')
+done ('free', 'vertical', 'osc')
+done ('rotz', 'vertical', 'contact')
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/10_rod_rotation/../../core/sim.py:230: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/10_rod_rotation/../../core/sim.py:230: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+done ('free', 'horizontal', 'contact')
+done ('free', 'vertical', 'contact')
+done ('rotz', 'horizontal', 'contact')
+done ('rotz', 'vertical', 'model')
+done ('rotz', 'vertical', 'osc')
+done ('rotz', 'vertical', 'exact')
+done ('rotz', 'horizontal', 'osc')
+done ('rotz', 'horizontal', 'model')
+done ('free', 'horizontal', 'exact')
+done ('rotz', 'horizontal', 'exact')
+done ('free', 'vertical', 'exact')
+done ('free', 'horizontal', 'model')
+done ('free', 'vertical', 'model')
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/10_rod_rotation/results/rod.csv
+rotz horizontal model   rot   362.0/362 deg (100%) err   0.1 deg drift   0.0 mm | real releases [0, 0, 2, 1] | gap lift-offs [2, 3, 2, 1] | min F 0.0 N | far torque 0.693
+rotz horizontal exact   rot   361.4/362 deg (100%) err   1.3 deg drift   0.0 mm | real releases [5, 2, 4, 5] | gap lift-offs [3, 2, 2, 4] | min F 0.0 N | far torque 0.293
+rotz horizontal contact rot   162.9/362 deg (45%) err  57.0 deg drift   0.0 mm | real releases [3, 3, 0, 1] | gap lift-offs [2, 3, 1, 1] | min F 0.0 N | planner fails 11
+rotz horizontal osc     rot   104.4/362 deg (29%) err  93.1 deg drift   0.0 mm | real releases [1, 0, 0, 1] | gap lift-offs [2, 0, 1, 1] | min F 0.0 N | planner fails 6
+rotz vertical   model   rot   198.4/362 deg (55%) err  40.8 deg drift   0.0 mm | real releases [1, 0, 0, 2] | gap lift-offs [4, 3, 2, 6] | min F 0.0 N | far torque 0.361
+rotz vertical   exact   rot   362.2/362 deg (100%) err   0.8 deg drift   0.0 mm | real releases [5, 1, 2, 6] | gap lift-offs [6, 6, 3, 6] | min F 0.0 N | far torque 0.091
+rotz vertical   contact rot   212.2/362 deg (59%) err  38.1 deg drift   0.0 mm | real releases [0, 0, 1, 3] | gap lift-offs [0, 0, 3, 3] | min F 0.0 N | planner fails 53
+rotz vertical   osc     rot   349.9/362 deg (97%) err  13.0 deg drift   0.0 mm | real releases [1, 0, 1, 1] | gap lift-offs [1, 1, 1, 1] | min F 0.0 N | planner fails 28
+free horizontal model   drop  5.60 s  rot    92.9/133 deg (100%) err   0.4 deg drift  30.5 mm | real releases [0, 2, 1, 1] | gap lift-offs [3, 1, 3, 1] | min F 0.0 N | far torque 0.244
+free horizontal exact   ERROR RuntimeError: Phase 1 cannot find a feasible solution. s = 0.10219
+
+free horizontal contact drop  0.22 s  rot     3.1/133 deg (92%) err   0.8 deg drift   4.3 mm | real releases [0, 0, 0, 0] | gap lift-offs [0, 0, 0, 0] | min F 0.0 N | planner fails 0
+free horizontal osc     drop  0.16 s  rot     1.7/133 deg (100%) err   0.0 deg drift  10.9 mm | real releases [0, 0, 0, 0] | gap lift-offs [0, 0, 0, 0] | min F 0.0 N | planner fails 0
+free vertical   model   held 8 s    rot   132.9/133 deg (100%) err   0.0 deg drift   1.2 mm | real releases [0, 0, 0, 0] | gap lift-offs [4, 1, 2, 3] | min F 4.37 N | far torque 0.23
+free vertical   exact   held 8 s    rot   137.7/133 deg (104%) err   2.3 deg drift  11.6 mm | real releases [6, 3, 4, 4] | gap lift-offs [6, 6, 3, 5] | min F 0.0 N | far torque 0.068
+free vertical   contact drop  0.31 s  rot   -23.0/133 deg (-462%) err   9.4 deg drift   5.4 mm | real releases [0, 0, 0, 0] | gap lift-offs [0, 0, 0, 0] | min F 0.0 N | planner fails 0
+free vertical   osc     drop  0.21 s  rot     2.2/133 deg (65%) err   1.2 deg drift   3.1 mm | real releases [0, 0, 0, 0] | gap lift-offs [0, 0, 0, 0] | min F 0.0 N | planner fails 0
