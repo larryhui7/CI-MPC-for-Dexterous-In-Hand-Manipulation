@@ -1,0 +1,497 @@
+[
+ {
+  "run": "kappa100000_contact",
+  "kappa": 100000.0,
+  "w_r": 0.1,
+  "ctrl": "contact",
+  "dropped_s": 0.45000000000000023,
+  "plan_total_F": 22.221777942416796,
+  "disp_mm": 36.167623216773045,
+  "cause": "released",
+  "loss": {
+   "t": 0.45000000000000023,
+   "finger": 1,
+   "plan_F": 0.40502000381839454,
+   "plan_gap": 1.6370510084770493,
+   "touching": 2
+  }
+ },
+ {
+  "run": "kappa100000_ff_torque",
+  "kappa": 100000.0,
+  "w_r": 0.1,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.4100000000000002,
+  "plan_total_F": 27.528163832402505,
+  "disp_mm": 45.73989110089372,
+  "cause": "none",
+  "loss": null
+ },
+ {
+  "run": "kappa100000_osc",
+  "kappa": 100000.0,
+  "w_r": 0.1,
+  "ctrl": "osc",
+  "dropped_s": 0.4300000000000002,
+  "plan_total_F": 20.08402376543483,
+  "disp_mm": 29.793468790148076,
+  "cause": "none",
+  "loss": null
+ },
+ {
+  "run": "kappa10000_contact",
+  "kappa": 10000.0,
+  "w_r": 0.1,
+  "ctrl": "contact",
+  "dropped_s": 0.9500000000000006,
+  "plan_total_F": 55.005866839988556,
+  "disp_mm": 82.74524054130845,
+  "cause": "loaded",
+  "loss": {
+   "t": 0.8200000000000005,
+   "finger": 2,
+   "plan_F": 6.674906576411162,
+   "plan_gap": 7.595932246985817,
+   "touching": 2
+  }
+ },
+ {
+  "run": "kappa10000_ff_torque",
+  "kappa": 10000.0,
+  "w_r": 0.1,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.11999999999999998,
+  "cause": "early"
+ },
+ {
+  "run": "kappa10000_osc",
+  "kappa": 10000.0,
+  "w_r": 0.1,
+  "ctrl": "osc",
+  "dropped_s": 0.7900000000000005,
+  "plan_total_F": 42.37642354713845,
+  "disp_mm": 38.08771618764053,
+  "cause": "loaded",
+  "loss": {
+   "t": 0.5900000000000003,
+   "finger": 3,
+   "plan_F": 3.073986437815218,
+   "plan_gap": 3.311104600280553,
+   "touching": 3
+  }
+ },
+ {
+  "run": "kappa1000_contact",
+  "kappa": 1000.0,
+  "w_r": 0.1,
+  "ctrl": "contact",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "kappa1000_ff_torque",
+  "kappa": 1000.0,
+  "w_r": 0.1,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.36000000000000015,
+  "plan_total_F": 70.18327686537175,
+  "disp_mm": 38.01390999626893,
+  "cause": "loaded",
+  "loss": {
+   "t": 0.25000000000000006,
+   "finger": 1,
+   "plan_F": 6.6897233118680415,
+   "plan_gap": 6.300304826935489,
+   "touching": 2
+  }
+ },
+ {
+  "run": "kappa1000_osc",
+  "kappa": 1000.0,
+  "w_r": 0.1,
+  "ctrl": "osc",
+  "dropped_s": 4.4499999999999496,
+  "plan_total_F": 70.17647007293864,
+  "disp_mm": 4.163034927569427,
+  "cause": "squeeze",
+  "loss": null
+ },
+ {
+  "run": "kappa100_contact",
+  "kappa": 100.0,
+  "w_r": 0.1,
+  "ctrl": "contact",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "kappa100_ff_torque",
+  "kappa": 100.0,
+  "w_r": 0.1,
+  "ctrl": "ff_torque",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "kappa100_osc",
+  "kappa": 100.0,
+  "w_r": 0.1,
+  "ctrl": "osc",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "kappa30000_contact",
+  "kappa": 30000.0,
+  "w_r": 0.1,
+  "ctrl": "contact",
+  "dropped_s": 0.47000000000000025,
+  "plan_total_F": 25.45678921775748,
+  "disp_mm": 39.386299989163454,
+  "cause": "released",
+  "loss": {
+   "t": 0.46000000000000024,
+   "finger": 1,
+   "plan_F": 0.8418216712184234,
+   "plan_gap": 1.9727396327077866,
+   "touching": 2
+  }
+ },
+ {
+  "run": "kappa30000_ff_torque",
+  "kappa": 30000.0,
+  "w_r": 0.1,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.4000000000000002,
+  "plan_total_F": 38.70465055041053,
+  "disp_mm": 40.78961137993993,
+  "cause": "released",
+  "loss": {
+   "t": 0.35000000000000014,
+   "finger": 1,
+   "plan_F": 0.7089119531846927,
+   "plan_gap": 1.7363851642884336,
+   "touching": 2
+  }
+ },
+ {
+  "run": "kappa30000_osc",
+  "kappa": 30000.0,
+  "w_r": 0.1,
+  "ctrl": "osc",
+  "dropped_s": 0.8300000000000005,
+  "plan_total_F": 27.498014103433476,
+  "disp_mm": 60.6465344312219,
+  "cause": "released",
+  "loss": {
+   "t": 0.37000000000000016,
+   "finger": 1,
+   "plan_F": 0.7302654444035581,
+   "plan_gap": 1.4356600646521327,
+   "touching": 3
+  }
+ },
+ {
+  "run": "kappa3000_contact",
+  "kappa": 3000.0,
+  "w_r": 0.1,
+  "ctrl": "contact",
+  "dropped_s": 0.8700000000000006,
+  "plan_total_F": 53.0835886881014,
+  "disp_mm": 24.12292464560238,
+  "cause": "loaded",
+  "loss": {
+   "t": 0.5100000000000002,
+   "finger": 3,
+   "plan_F": 2.675306159187588,
+   "plan_gap": 1.6502260673825522,
+   "touching": 3
+  }
+ },
+ {
+  "run": "kappa3000_ff_torque",
+  "kappa": 3000.0,
+  "w_r": 0.1,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.25000000000000006,
+  "cause": "early"
+ },
+ {
+  "run": "kappa3000_osc",
+  "kappa": 3000.0,
+  "w_r": 0.1,
+  "ctrl": "osc",
+  "dropped_s": 6.209999999999912,
+  "plan_total_F": 95.5766029106442,
+  "disp_mm": 22.53279805737786,
+  "cause": "loaded",
+  "loss": {
+   "t": 5.879999999999919,
+   "finger": 3,
+   "plan_F": 2.409791113052526,
+   "plan_gap": 3.498309103077326,
+   "touching": 3
+  }
+ },
+ {
+  "run": "kappa300_contact",
+  "kappa": 300.0,
+  "w_r": 0.1,
+  "ctrl": "contact",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "kappa300_ff_torque",
+  "kappa": 300.0,
+  "w_r": 0.1,
+  "ctrl": "ff_torque",
+  "dropped_s": 7.519999999999884,
+  "plan_total_F": 101.79003775800874,
+  "disp_mm": 1.8681290121557776,
+  "cause": "loaded",
+  "loss": {
+   "t": 7.389999999999887,
+   "finger": 3,
+   "plan_F": 11.75788393490273,
+   "plan_gap": 4.256399342201987,
+   "touching": 3
+  }
+ },
+ {
+  "run": "kappa300_osc",
+  "kappa": 300.0,
+  "w_r": 0.1,
+  "ctrl": "osc",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "wr0.1_contact",
+  "kappa": 100.0,
+  "w_r": 0.1,
+  "ctrl": "contact",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "wr0.1_ff_pos",
+  "kappa": 100.0,
+  "w_r": 0.1,
+  "ctrl": "ff_pos",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "wr0.1_ff_torque",
+  "kappa": 100.0,
+  "w_r": 0.1,
+  "ctrl": "ff_torque",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "wr0.1_osc",
+  "kappa": 100.0,
+  "w_r": 0.1,
+  "ctrl": "osc",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "wr0.3_contact",
+  "kappa": 100.0,
+  "w_r": 0.3,
+  "ctrl": "contact",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "wr0.3_ff_pos",
+  "kappa": 100.0,
+  "w_r": 0.3,
+  "ctrl": "ff_pos",
+  "dropped_s": 4.719999999999944,
+  "plan_total_F": 147.0963933528365,
+  "disp_mm": 2.874177960044089,
+  "cause": "loaded",
+  "loss": {
+   "t": 4.689999999999944,
+   "finger": 3,
+   "plan_F": 17.311683664984322,
+   "plan_gap": 6.958274145891032,
+   "touching": 3
+  }
+ },
+ {
+  "run": "wr0.3_ff_torque",
+  "kappa": 100.0,
+  "w_r": 0.3,
+  "ctrl": "ff_torque",
+  "dropped_s": 4.719999999999944,
+  "plan_total_F": 152.7084773660236,
+  "disp_mm": 5.320252677302405,
+  "cause": "loaded",
+  "loss": {
+   "t": 4.689999999999944,
+   "finger": 3,
+   "plan_F": 15.49212036531711,
+   "plan_gap": 7.272024920928839,
+   "touching": 3
+  }
+ },
+ {
+  "run": "wr0.3_osc",
+  "kappa": 100.0,
+  "w_r": 0.3,
+  "ctrl": "osc",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "wr10_contact",
+  "kappa": 100.0,
+  "w_r": 10.0,
+  "ctrl": "contact",
+  "dropped_s": 0.5300000000000002,
+  "plan_total_F": 193.26359074159586,
+  "disp_mm": 4.446822772040932,
+  "cause": "squeeze",
+  "loss": null
+ },
+ {
+  "run": "wr10_ff_pos",
+  "kappa": 100.0,
+  "w_r": 10.0,
+  "ctrl": "ff_pos",
+  "dropped_s": 0.13999999999999999,
+  "cause": "early"
+ },
+ {
+  "run": "wr10_ff_torque",
+  "kappa": 100.0,
+  "w_r": 10.0,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.13999999999999999,
+  "cause": "early"
+ },
+ {
+  "run": "wr10_osc",
+  "kappa": 100.0,
+  "w_r": 10.0,
+  "ctrl": "osc",
+  "dropped_s": 0.26000000000000006,
+  "cause": "early"
+ },
+ {
+  "run": "wr1_contact",
+  "kappa": 100.0,
+  "w_r": 1.0,
+  "ctrl": "contact",
+  "dropped_s": null,
+  "cause": "held"
+ },
+ {
+  "run": "wr1_ff_pos",
+  "kappa": 100.0,
+  "w_r": 1.0,
+  "ctrl": "ff_pos",
+  "dropped_s": 0.3200000000000001,
+  "plan_total_F": 180.99826265895138,
+  "disp_mm": 8.740303591700437,
+  "cause": "squeeze",
+  "loss": null
+ },
+ {
+  "run": "wr1_ff_torque",
+  "kappa": 100.0,
+  "w_r": 1.0,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.3200000000000001,
+  "plan_total_F": 180.9982736726595,
+  "disp_mm": 8.7408664395598,
+  "cause": "squeeze",
+  "loss": null
+ },
+ {
+  "run": "wr1_osc",
+  "kappa": 100.0,
+  "w_r": 1.0,
+  "ctrl": "osc",
+  "dropped_s": 3.429999999999971,
+  "plan_total_F": 161.39427902617047,
+  "disp_mm": 30.83110066316007,
+  "cause": "squeeze",
+  "loss": null
+ },
+ {
+  "run": "wr30_contact",
+  "kappa": 100.0,
+  "w_r": 30.0,
+  "ctrl": "contact",
+  "dropped_s": 0.22000000000000006,
+  "cause": "early"
+ },
+ {
+  "run": "wr30_ff_pos",
+  "kappa": 100.0,
+  "w_r": 30.0,
+  "ctrl": "ff_pos",
+  "dropped_s": 0.11999999999999998,
+  "cause": "early"
+ },
+ {
+  "run": "wr30_ff_torque",
+  "kappa": 100.0,
+  "w_r": 30.0,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.11999999999999998,
+  "cause": "early"
+ },
+ {
+  "run": "wr30_osc",
+  "kappa": 100.0,
+  "w_r": 30.0,
+  "ctrl": "osc",
+  "dropped_s": 0.12999999999999998,
+  "cause": "early"
+ },
+ {
+  "run": "wr3_contact",
+  "kappa": 100.0,
+  "w_r": 3.0,
+  "ctrl": "contact",
+  "dropped_s": 0.4400000000000002,
+  "plan_total_F": 180.52211704187974,
+  "disp_mm": 25.59931567212277,
+  "cause": "squeeze",
+  "loss": null
+ },
+ {
+  "run": "wr3_ff_pos",
+  "kappa": 100.0,
+  "w_r": 3.0,
+  "ctrl": "ff_pos",
+  "dropped_s": 0.24000000000000007,
+  "cause": "early"
+ },
+ {
+  "run": "wr3_ff_torque",
+  "kappa": 100.0,
+  "w_r": 3.0,
+  "ctrl": "ff_torque",
+  "dropped_s": 0.24000000000000007,
+  "cause": "early"
+ },
+ {
+  "run": "wr3_osc",
+  "kappa": 100.0,
+  "w_r": 3.0,
+  "ctrl": "osc",
+  "dropped_s": 0.37000000000000016,
+  "plan_total_F": 173.09359890306843,
+  "disp_mm": 39.861162794518606,
+  "cause": "squeeze",
+  "loss": null
+ }
+]
