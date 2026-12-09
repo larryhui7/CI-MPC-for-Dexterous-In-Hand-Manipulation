@@ -92,3 +92,13 @@ The same cases re-run with the free 6-DOF sphere (gravity, no hinge), using `mak
 - **Allegro, tuned contact controller:** no longer drops the sphere outright. It slides about 80 mm onto the hand while rotating only 28 %, with 58 planner failures.
 - **PD:** drops the object with both hands.
 - Rotation percentages after a drop are meaningless (a tumbling sphere), so they are omitted.
+
+## Why the ball doesn't fall in the plan, and why the fingers stay on it in physics (2026-12-09)
+
+Script: `why_no_gait.py` (uses the saved W_r = 0.1 runs of `homing_gait.py`; free Allegro sphere, κ = 100). Figure: `results/homing_gait/why_no_gait.png`.
+
+- **[math] The planning model has no momentum.** qsim's quasi-dynamic step solves `Q v − τ_h = Σ J_iᵀ λ_i` for the end-of-step configuration, so the ball only stays up if the contact impulses balance gravity at every step. With our mass scaling (`unactuated_mass_scale = Kp h / hinge_damping = 20`) an unsupported ball would move about 20 m in one step, so the plan does need support.
+- **[math] Smoothed contact supports it from a distance.** The log-barrier impulse for a fingertip at rest at gap φ is λ = 2/(κ w0), w0 = φ/(hμ), i.e. F ≈ 2μ/(κφ): 20 / 6.7 / 4 / 2 N at 1 / 3 / 5 / 10 mm for κ = 100, μ = 1, and 0 beyond the 25 mm cutoff. A finger moving toward the ball pushes more.
+- **[obs] The plan's lift-offs carry load.** In the planning model, 43 % of finger-steps have a fingertip more than 3 mm away (max 7.1 mm), with planned force ≥ 4.8 N there (median 10.8 N); 0 finger-steps have force < 0.5 N.
+- **[obs] In Drake the same fingertips stay pressed on the ball.** In the closed-loop runs (contact, OSC, FF+pos, FF+torque), the plan's next-step gap exceeds 3 mm in 17–30 % of finger-steps, but the measured fingertip gap has a median of −0.7 to −0.9 mm (compliant penetration). Contact controller and OSC: never above 0.2 mm. FF+pos / FF+torque: above 3 mm in 0.03 % of finger-time (max 3.1 / 3.8 mm).
+- **[obs] Conclusion.** The controllers deliver the planned force, and a real fingertip only pushes when it touches, so the planned 3–7 mm lift-offs shrink to nothing and there is no gait: the ball turns by rolling and sliding. At κ = 3000 a finger at rest pushes < 0.5 N beyond about 1.3 mm, so the plan must really let go, and the ball drops at the handoff (see the κ sweep above).
