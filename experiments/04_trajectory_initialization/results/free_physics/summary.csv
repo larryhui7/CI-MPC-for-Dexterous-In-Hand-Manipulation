@@ -1,0 +1,49 @@
+experiment,case,controller,label,held,dropped_s,rotation_deg,ratio,mean_abs_err_deg,max_drift_mm,releases,releases_per_finger,release_list,gap_liftoffs,fingers_touched,first_touch_s,plan_failures,mean_solve_ms,gains
+04,grasp_shift,contact,"start grasp, warm start shift",True,None,132.1,0.994,1.06,2.9,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1689.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,grasp_shift,osc,"start grasp, warm start shift",True,None,132.2,0.994,0.92,3.0,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1564.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,grasp_shift,ff_pos,"start grasp, warm start shift",True,None,134.1,1.009,1.04,3.7,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1410.0,{'kp_scale': 0.25}
+04,grasp_zero,contact,"start grasp, warm start zero",True,None,132.1,0.994,0.95,3.2,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1694.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,grasp_zero,osc,"start grasp, warm start zero",True,None,131.5,0.99,1.01,3.6,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1692.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,grasp_zero,ff_pos,"start grasp, warm start zero",True,None,134.8,1.014,1.11,3.2,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1617.0,{'kp_scale': 0.25}
+04,grasp_homing,contact,"start grasp, warm start homing",True,None,132.9,1.0,0.95,3.3,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1643.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,grasp_homing,osc,"start grasp, warm start homing",True,None,131.9,0.992,1.03,3.7,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1645.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,grasp_homing,ff_pos,"start grasp, warm start homing",True,None,133.0,1.001,1.0,2.8,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1659.0,{'kp_scale': 0.25}
+04,grasp_random_seed0,contact,"start grasp, warm start random (seed 0)",True,None,132.8,0.999,1.39,5.4,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1845.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,grasp_random_seed0,osc,"start grasp, warm start random (seed 0)",True,None,132.4,0.996,0.99,4.8,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1819.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,grasp_random_seed0,ff_pos,"start grasp, warm start random (seed 0)",False,2.36,37.5,0.982,0.79,4.6,0,"[0, 0, 0, 0]",[],0,4,0.02,0,2182.0,{'kp_scale': 0.25}
+04,grasp_random_seed1,contact,"start grasp, warm start random (seed 1)",True,None,133.3,1.003,1.1,3.0,1,"[1, 0, 0, 0]",['f1 5.0-5.1 s'],1,4,0.02,0,1793.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,grasp_random_seed1,osc,"start grasp, warm start random (seed 1)",False,1.72,27.0,0.954,0.75,2.3,0,"[0, 0, 0, 0]",[],0,4,0.02,0,2208.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,grasp_random_seed1,ff_pos,"start grasp, warm start random (seed 1)",False,3.24,52.6,0.989,1.37,3.9,1,"[0, 0, 1, 0]",['f3 1.8-2.0 s'],1,4,0.02,0,1904.0,{'kp_scale': 0.25}
+04,grasp_random_seed2,contact,"start grasp, warm start random (seed 2)",False,6.24,104.5,1.014,0.98,4.2,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1837.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,grasp_random_seed2,osc,"start grasp, warm start random (seed 2)",False,0.85,10.6,0.798,1.51,4.2,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1940.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,grasp_random_seed2,ff_pos,"start grasp, warm start random (seed 2)",False,0.16,1.4,0.863,0.11,4.4,0,"[0, 0, 0, 0]",[],0,4,0.02,0,3099.0,{'kp_scale': 0.25}
+04,grasp_multistart,contact,"start grasp, warm start multistart",True,None,129.9,0.977,1.32,3.1,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1904.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,grasp_multistart,osc,"start grasp, warm start multistart",True,None,132.6,0.997,1.03,3.1,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1973.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,grasp_multistart,ff_pos,"start grasp, warm start multistart",False,3.15,44.9,0.872,1.48,3.8,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1861.0,{'kp_scale': 0.25}
+04,grasp_contact,contact,"start grasp, warm start contact",True,None,125.2,0.942,1.16,3.4,0,"[0, 0, 0, 0]",[],0,4,0.02,0,1925.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,grasp_contact,osc,"start grasp, warm start contact",False,2.35,36.7,0.961,1.36,7.5,0,"[0, 0, 0, 0]",[],0,4,0.02,0,2264.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,grasp_contact,ff_pos,"start grasp, warm start contact",False,0.49,6.6,0.996,0.27,4.6,0,"[0, 0, 0, 0]",[],0,4,0.02,0,2601.0,{'kp_scale': 0.25}
+04,gap10_shift,contact,"start gap10, warm start shift",False,0.21,7.2,2.167,1.85,35.7,0,"[0, 0, 0, 0]",[],4,2,0.08,0,3651.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,gap10_shift,osc,"start gap10, warm start shift",False,0.12,7.6,4.55,2.95,27.1,0,"[0, 0, 0, 0]",[],2,3,0.04,0,5243.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,gap10_shift,ff_pos,"start gap10, warm start shift",False,0.23,10.4,3.136,2.95,33.2,0,"[0, 0, 0, 0]",[],4,2,0.09,0,2796.0,{'kp_scale': 0.25}
+04,gap10_zero,contact,"start gap10, warm start zero",False,0.41,34.2,5.146,14.89,34.7,0,"[0, 0, 0, 0]",[],4,2,0.08,0,3106.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,gap10_zero,osc,"start gap10, warm start zero",False,0.15,7.6,4.55,2.95,31.3,0,"[0, 0, 0, 0]",[],2,3,0.04,0,4173.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,gap10_zero,ff_pos,"start gap10, warm start zero",False,0.22,9.0,2.721,2.49,33.2,0,"[0, 0, 0, 0]",[],4,2,0.09,0,2899.0,{'kp_scale': 0.25}
+04,gap10_homing,contact,"start gap10, warm start homing",False,0.17,0.0,0.013,0.82,28.7,0,"[0, 0, 0, 0]",[],3,2,0.08,0,2320.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,gap10_homing,osc,"start gap10, warm start homing",False,0.15,0.7,0.401,0.5,28.3,0,"[0, 0, 0, 0]",[],2,2,0.08,0,2866.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,gap10_homing,ff_pos,"start gap10, warm start homing",False,0.17,0.3,0.161,0.7,28.5,0,"[0, 0, 0, 0]",[],3,2,0.08,0,2191.0,{'kp_scale': 0.25}
+04,gap10_random_seed0,contact,"start gap10, warm start random (seed 0)",False,0.22,-0.5,-0.149,1.81,31.1,0,"[0, 0, 0, 0]",[],4,3,0.08,0,3405.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,gap10_random_seed0,osc,"start gap10, warm start random (seed 0)",False,0.12,0.1,0.064,0.78,34.8,0,"[0, 0, 0, 0]",[],2,1,0.08,0,5718.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,gap10_random_seed0,ff_pos,"start gap10, warm start random (seed 0)",False,0.18,0.1,0.053,0.79,28.6,0,"[0, 0, 0, 0]",[],3,2,0.08,0,3015.0,{'kp_scale': 0.25}
+04,gap10_random_seed1,contact,"start gap10, warm start random (seed 1)",False,0.51,-11.5,-1.384,8.22,29.0,0,"[0, 0, 0, 0]",[],4,2,0.08,0,3078.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,gap10_random_seed1,osc,"start gap10, warm start random (seed 1)",False,0.18,0.3,0.169,0.69,28.6,0,"[0, 0, 0, 0]",[],2,2,0.08,1,3017.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,gap10_random_seed1,ff_pos,"start gap10, warm start random (seed 1)",False,0.41,18.7,2.81,5.8,29.0,0,"[0, 0, 0, 0]",[],3,3,0.08,0,3094.0,{'kp_scale': 0.25}
+04,gap10_random_seed2,contact,"start gap10, warm start random (seed 2)",False,0.23,53.6,16.127,17.3,34.3,0,"[0, 0, 0, 0]",[],3,2,0.08,0,3908.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,gap10_random_seed2,osc,"start gap10, warm start random (seed 2)",False,0.12,0.7,0.401,0.5,28.9,0,"[0, 0, 0, 0]",[],2,2,0.08,0,3886.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,gap10_random_seed2,ff_pos,"start gap10, warm start random (seed 2)",False,0.12,0.3,0.16,0.7,33.1,0,"[0, 0, 0, 0]",[],3,2,0.08,0,3857.0,{'kp_scale': 0.25}
+04,gap10_multistart,contact,"start gap10, warm start multistart",False,0.13,0.0,0.026,0.81,29.6,0,"[0, 0, 0, 0]",[],4,2,0.08,0,4842.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,gap10_multistart,osc,"start gap10, warm start multistart",False,0.22,10.9,3.282,3.02,29.2,0,"[0, 0, 0, 0]",[],2,2,0.08,0,5482.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,gap10_multistart,ff_pos,"start gap10, warm start multistart",False,0.27,57.1,17.182,18.46,37.2,0,"[0, 0, 0, 0]",[],3,2,0.08,0,4995.0,{'kp_scale': 0.25}
+04,gap10_contact,contact,"start gap10, warm start contact",False,0.21,6.5,1.97,1.61,29.3,0,"[0, 0, 0, 0]",[],4,2,0.08,0,3077.0,"{'cc_w_f': 0.1, 'cc_w_u': 30.0, 'kp_scale': 0.5}"
+04,gap10_contact,osc,"start gap10, warm start contact",False,0.18,0.1,0.086,0.76,28.7,0,"[0, 0, 0, 0]",[],2,2,0.08,0,2934.0,"{'osc_omega': 100.0, 'osc_k_null': 3.0}"
+04,gap10_contact,ff_pos,"start gap10, warm start contact",False,0.18,0.1,0.062,0.78,28.9,0,"[0, 0, 0, 0]",[],4,2,0.08,0,2930.0,{'kp_scale': 0.25}

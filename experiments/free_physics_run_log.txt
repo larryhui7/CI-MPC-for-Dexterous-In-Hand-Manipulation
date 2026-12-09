@@ -1,0 +1,710 @@
+768 runs to do
+done 03 gap10_N30 contact dropped 0.12
+done 03 gap10_N30 ff_pos dropped 0.12
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+done 03 gap10_N30 osc dropped 0.12
+done 03 gap20_N30 ff_pos dropped 0.21
+done 03 gap20_N30 contact dropped 0.12
+done 03 gap20_N30 osc dropped 0.22
+done 04 gap10_multistart contact dropped 0.13
+done 04 gap10_multistart osc dropped 0.22
+done 04 gap10_multistart ff_pos dropped 0.27
+done 04 grasp_multistart contact held
+done 04 grasp_multistart ff_pos dropped 3.15
+done 04 grasp_multistart osc held
+done 03 gap10_N20 contact dropped 0.21
+done 03 gap10_N20 osc dropped 0.12
+done 03 gap10_N20 ff_pos dropped 0.12
+done 03 T0.5_h0.05 contact held
+done 03 N20 contact held
+done 03 gap20_N20 osc dropped 0.18
+done 03 N20 osc held
+done 03 T0.5_h0.05 osc held
+done 03 N20 ff_pos held
+done 03 T0.5_h0.05 ff_pos held
+done 03 N30 ff_pos dropped 0.83
+done 03 N30 osc held
+done 03 gap20_N20 ff_pos dropped 0.14
+done 03 N30 contact held
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+done 03 gap20_N20 contact dropped 0.42
+done 03 T1_h0.05 ff_pos held
+done 03 T1_h0.05 contact held
+done 03 T1_h0.05 osc held
+done 01 N15 ff_pos held
+done 01 baseline ff_pos held
+done 01 N15 contact held
+done 01 baseline osc held
+done 01 N15 osc held
+done 01 baseline contact held
+done 03 N15 contact held
+done 03 N15 osc held
+done 01 w_posture0 osc dropped 6.81
+done 01 w_posture0 contact dropped 6.91
+done 03 N15 ff_pos held
+done 01 w_posture0 ff_pos dropped 6.89
+done 01 w_posture0.003 ff_pos dropped 5.14
+done 01 w_posture0.003 osc dropped 5.86
+done 01 w_posture0.003 contact dropped 6.52
+done 01 w_posture0.03 ff_pos dropped 3.54
+done 01 w_posture0.03 contact dropped 5.24
+done 01 w_posture0.01 ff_pos held
+done 01 w_posture3 contact dropped 0.44
+done 01 w_posture0.01 osc held
+done 01 w_posture3 osc dropped 0.37
+done 01 w_posture0.01 contact held
+done 01 w_posture1 ff_pos dropped 0.32
+done 01 w_posture3 ff_pos dropped 0.24
+done 01 w_posture0.03 osc dropped 6.84
+done 01 kappa10 osc dropped 0.84
+done 01 w_posture0.3 ff_pos dropped 4.72
+done 01 w_posture1 osc dropped 3.43
+done 01 kappa10 ff_pos dropped 0.75
+done 01 kappa30 osc dropped 4.83
+done 01 w_posture0.3 contact held
+done 01 w_posture0.3 osc held
+done 01 kappa1000 ff_pos dropped 0.35
+done 01 kappa30 ff_pos held
+done 01 w_posture1 contact held
+done 01 kappa3000 ff_pos dropped 0.32
+done 01 kappa30 contact dropped 4.93
+done 01 kappa3000 contact dropped 0.87
+done 01 kappa10 contact dropped 0.32
+done 01 kappa300 ff_pos dropped 6.13
+done 01 kappa300 contact held
+done 01 kappa1000 osc dropped 4.45
+done 01 kappa300 osc held
+done 01 omega_ref1.2 osc dropped 0.12
+done 01 omega_ref0.2 contact held
+done 01 omega_ref0.2 osc held
+done 01 omega_ref1.2 contact dropped 1.05
+done 01 kappa1000 contact held
+done 01 omega_ref0.2 ff_pos held
+done 01 omega_ref0.79 osc dropped 0.14
+done 01 omega_ref1.2 ff_pos dropped 0.12
+done 01 omega_ref1.6 osc dropped 0.53
+done 01 omega_ref1.6 ff_pos dropped 0.56
+done 01 kappa3000 osc dropped 6.21
+done 01 omega_ref1.6 contact dropped 1.12
+done 01 omega_ref0.79 ff_pos dropped 0.84
+done 01 omega_ref0.4 osc held
+done 01 omega_ref0.4 ff_pos dropped 4.93
+done 01 omega_ref0.4 contact held
+done 01 omega_ref0.79 contact dropped 2.12
+done 01 w_posture_terminal_scale30 osc dropped 2.76
+done 01 w_posture_terminal_scale0 ff_pos held
+done 01 w_posture_terminal_scale0 osc held
+done 01 w_posture_terminal_scale0 contact held
+done 01 w_posture_terminal_scale30 ff_pos dropped 3.83
+done 01 u_max0.05 contact held
+done 01 u_max0.05 ff_pos held
+done 01 u_max0.05 osc held
+done 01 w_posture_terminal_scale10 ff_pos dropped 3.24
+done 01 w_posture_terminal_scale10 osc held
+done 01 w_posture_terminal_scale10 contact held
+done 01 w_posture_terminal_scale30 contact held
+done 03 T2_h0.05 contact held
+done 01 u_max0.1 contact held
+done 03 T2_h0.05 osc held
+done 03 T2_h0.05 ff_pos held
+done 01 u_max0.1 ff_pos held
+done 01 u_max0.1 osc held
+done 03 gap10_N10 contact dropped 0.31
+done 01 u_max0.4 ff_pos held
+done 03 gap10_N10 osc dropped 0.21
+done 01 u_max0.4 contact held
+done 01 u_max0.4 osc held
+done 03 gap20_N10 osc dropped 0.27
+done 01 joint_limits_relaxed_w_posture0 osc dropped 5.84
+done 03 gap10_N10 ff_pos dropped 0.12
+done 01 joint_limits_relaxed ff_pos held
+done 01 joint_limits_relaxed osc held
+done 01 joint_limits_relaxed_w_posture0 ff_pos held
+done 03 gap20_N10 ff_pos dropped 0.63
+done 01 joint_limits_relaxed contact held
+done 03 gap20_N10 contact dropped 0.21
+done 01 joint_limits_relaxed_w_posture0 contact held
+done 03 N10 ff_pos held
+done 03 N10 contact held
+done 03 N10 osc held
+done 04 grasp_shift ff_pos held
+done 04 grasp_random_seed1 osc dropped 1.72
+done 04 grasp_shift osc held
+done 04 grasp_random_seed0 ff_pos dropped 2.36
+done 04 grasp_shift contact held
+done 04 grasp_random_seed2 ff_pos dropped 0.16
+done 04 grasp_zero contact held
+done 04 grasp_random_seed1 ff_pos dropped 3.24
+done 04 gap10_shift osc dropped 0.12
+done 04 grasp_zero ff_pos held
+done 04 grasp_contact ff_pos dropped 0.49
+done 04 grasp_zero osc held
+done 04 gap10_shift ff_pos dropped 0.23
+done 04 gap10_shift contact dropped 0.21
+done 04 grasp_homing contact held
+done 04 grasp_homing ff_pos held
+done 04 gap10_zero osc dropped 0.15
+done 04 grasp_homing osc held
+done 04 gap10_zero contact dropped 0.41
+done 04 gap10_homing contact dropped 0.17
+done 04 gap10_homing ff_pos dropped 0.17
+done 04 gap10_zero ff_pos dropped 0.22
+done 04 gap10_random_seed0 osc dropped 0.12
+done 04 grasp_random_seed2 osc dropped 0.85
+done 04 gap10_homing osc dropped 0.15
+done 04 grasp_random_seed0 contact held
+done 04 gap10_random_seed1 ff_pos dropped 0.41
+done 04 gap10_random_seed2 ff_pos dropped 0.12
+done 04 grasp_random_seed0 osc held
+done 04 gap10_random_seed1 osc dropped 0.18
+done 04 gap10_random_seed2 contact dropped 0.23
+done 04 gap10_random_seed2 osc dropped 0.12
+done 04 gap10_random_seed0 ff_pos dropped 0.18
+done 04 grasp_random_seed1 contact held
+done 04 gap10_random_seed1 contact dropped 0.51
+done 04 gap10_contact osc dropped 0.18
+done 04 gap10_random_seed0 contact dropped 0.22
+done 04 gap10_contact ff_pos dropped 0.18
+done 04 gap10_contact contact dropped 0.21
+done 04 grasp_random_seed2 contact dropped 6.24
+done 04 grasp_contact osc dropped 2.35
+done 02 B_gap1_kappa30 ff_pos held
+done 02 B_gap1_kappa1000 ff_pos dropped 0.35
+done 02 B_gap1_kappa30 osc dropped 4.83
+done 02 B_gap1_kappa30 contact dropped 4.93
+done 03 N8 ff_pos held
+done 04 grasp_contact contact held
+done 02 B_gap1_kappa100 ff_pos held
+done 02 B_gap1_kappa100 osc held
+done 03 N8 osc held
+done 02 B_gap1_kappa100 contact held
+done 03 N8 contact held
+done 02 B_gap1_kappa300 osc held
+done 02 B_gap1_kappa300 ff_pos held
+done 02 B_gap1_kappa300 contact held
+done 02 B_gap1_tol10mm contact held
+done 02 B_gap1_kappa1000 contact held
+done 02 B_gap1_tol10mm osc held
+done 02 B_gap1_tol10mm ff_pos held
+done 02 B_gap1_posture_grasp ff_pos held
+done 02 B_gap1_posture_grasp osc held
+done 02 B_gap1_kappa1000 osc dropped 4.45
+done 02 B_gap1_posture_grasp contact held
+done 02 B_gap1_posture_none ff_pos held
+done 02 B_gap1_posture_none contact held
+done 02 B_gap1_posture_none osc held
+done 02 B_gap2_kappa30 ff_pos held
+done 02 B_gap2_kappa30 osc held
+done 02 B_gap2_kappa30 contact held
+done 02 B_gap2_kappa1000 contact dropped 0.12
+done 02 B_gap2_kappa1000 ff_pos dropped 0.18
+done 02 B_gap2_kappa100 contact held
+done 02 B_gap2_kappa100 ff_pos held
+done 02 B_gap2_kappa1000 osc dropped 0.27
+done 02 B_gap2_kappa100 osc held
+done 02 B_gap2_kappa300 osc dropped 4.54
+done 02 B_gap2_kappa300 ff_pos dropped 4.47
+done 02 B_gap2_kappa300 contact held
+done 02 B_gap1_tol50mm osc held
+done 02 B_gap1_tol50mm contact held
+done 02 B_gap1_tol50mm ff_pos held
+done 02 B_gap2_tol10mm contact held
+done 02 B_gap2_posture_grasp osc held
+done 02 B_gap2_posture_grasp contact held
+done 02 B_gap2_tol10mm ff_pos held
+done 02 B_gap2_tol10mm osc held
+done 02 B_gap2_posture_none ff_pos held
+done 02 B_gap2_posture_grasp ff_pos dropped 2.84
+done 02 B_gap2_posture_none contact held
+done 02 B_gap2_posture_none osc held
+done 02 B_gap3_kappa300 contact dropped 0.12
+done 02 B_gap3_kappa30 ff_pos held
+done 02 B_gap3_kappa30 osc held
+done 02 B_gap3_kappa30 contact dropped 3.73
+done 02 B_gap3_kappa100 ff_pos held
+done 02 B_gap3_kappa100 contact held
+done 02 B_gap3_kappa100 osc held
+done 02 B_gap3_posture_grasp contact dropped 0.13
+done 02 B_gap3_kappa1000 osc dropped 0.21
+done 02 B_gap3_kappa1000 ff_pos dropped 0.19
+done 02 B_gap3_posture_grasp ff_pos dropped 0.12
+done 02 B_gap2_tol50mm contact held
+done 02 B_gap3_kappa300 osc held
+done 02 B_gap3_kappa300 ff_pos dropped 0.46
+done 02 B_gap2_tol50mm osc held
+done 02 B_gap3_posture_none contact dropped 0.18
+done 02 B_gap2_tol50mm ff_pos held
+done 02 B_gap3_posture_none ff_pos dropped 0.15
+done 02 B_gap3_kappa1000 contact dropped 0.21
+done 02 B_gap3_tol10mm contact dropped 0.14
+done 02 B_gap3_tol50mm ff_pos dropped 0.32
+done 02 B_gap3_tol10mm ff_pos held
+done 02 B_gap3_posture_grasp osc held
+done 02 B_gap3_tol10mm osc held
+done 02 B_gap1_tol100mm osc held
+done 02 B_gap1_tol100mm contact held
+done 02 B_gap5_kappa100 contact dropped 0.17
+done 02 B_gap3_posture_none osc held
+done 02 B_gap1_tol100mm ff_pos held
+done 02 B_gap3_tol100mm ff_pos dropped 0.12
+done 02 B_gap5_kappa30 contact dropped 0.21
+done 02 B_gap5_kappa300 contact dropped 0.12
+done 02 B_gap5_kappa100 osc dropped 0.24
+done 02 B_gap5_kappa100 ff_pos dropped 0.17
+done 02 B_gap5_kappa300 osc dropped 0.12
+done 02 B_gap5_kappa300 ff_pos dropped 0.12
+done 02 B_gap5_kappa1000 osc dropped 0.26
+done 02 B_gap5_kappa1000 contact dropped 0.16
+done 02 B_gap5_posture_grasp ff_pos dropped 0.12
+done 02 B_gap5_posture_none osc dropped 0.31
+done 02 B_gap5_posture_none ff_pos dropped 0.12
+done 02 B_gap5_kappa30 ff_pos held
+done 02 B_gap5_posture_none contact dropped 0.12
+done 02 B_gap5_posture_grasp contact dropped 0.12
+done 02 B_gap5_kappa30 osc dropped 4.83
+done 02 B_gap5_tol10mm osc dropped 0.24
+done 02 B_gap5_tol10mm ff_pos dropped 0.12
+done 02 B_gap5_kappa1000 ff_pos dropped 0.18
+done 02 B_gap5_tol50mm osc dropped 0.14
+done 02 B_gap7.5_kappa30 contact dropped 0.18
+done 02 B_gap5_tol50mm ff_pos dropped 0.17
+done 02 B_gap5_tol10mm contact dropped 0.21
+done 02 B_gap5_tol100mm osc dropped 0.12
+done 02 B_gap5_posture_grasp osc held
+done 02 B_gap5_tol100mm ff_pos dropped 0.16
+done 02 B_gap7.5_kappa30 ff_pos dropped 0.17
+done 02 B_gap7.5_kappa30 osc dropped 0.21
+done 02 B_gap7.5_kappa100 osc dropped 0.12
+done 02 B_gap7.5_kappa100 contact dropped 0.26
+done 02 B_gap7.5_kappa300 contact dropped 0.31
+done 02 B_gap7.5_kappa300 osc dropped 0.12
+done 02 B_gap3_tol50mm osc held
+done 02 B_gap7.5_kappa300 ff_pos dropped 0.14
+done 02 B_gap7.5_kappa100 ff_pos dropped 0.28
+done 02 B_gap3_tol50mm contact held
+done 02 B_gap5_tol50mm contact dropped 0.18
+done 02 B_gap7.5_kappa1000 osc dropped 0.33
+done 02 B_gap7.5_posture_none osc dropped 0.12
+done 02 B_gap7.5_posture_grasp osc dropped 0.22
+done 02 B_gap7.5_posture_grasp contact dropped 0.17
+done 02 B_gap7.5_tol10mm contact dropped 0.12
+done 02 B_gap7.5_kappa1000 contact dropped 0.17
+done 02 B_gap7.5_posture_none contact dropped 0.12
+done 02 B_gap7.5_posture_grasp ff_pos dropped 0.28
+done 02 B_gap7.5_posture_none ff_pos dropped 0.17
+done 02 B_gap5_tol100mm contact dropped 0.12
+done 02 B_gap7.5_tol10mm ff_pos dropped 0.16
+done 02 B_gap7.5_tol50mm ff_pos dropped 0.24
+done 02 B_gap2_tol100mm ff_pos held
+done 02 B_gap2_tol100mm contact held
+done 02 B_gap10_kappa30 osc dropped 0.14
+done 02 B_gap2_tol100mm osc held
+done 02 B_gap10_kappa30 ff_pos dropped 0.36
+done 02 B_gap10_kappa100 contact dropped 0.31
+done 02 B_gap10_kappa300 osc dropped 0.12
+done 02 B_gap7.5_kappa1000 ff_pos dropped 0.18
+done 02 B_gap10_kappa100 osc dropped 0.21
+done 02 B_gap7.5_tol100mm ff_pos dropped 0.24
+done 02 B_gap10_kappa1000 ff_pos dropped 0.12
+done 02 B_gap10_kappa1000 contact dropped 0.12
+done 02 B_gap10_kappa1000 osc dropped 0.12
+done 02 B_gap10_kappa300 contact dropped 0.44
+done 02 B_gap7.5_tol50mm contact dropped 1.21
+done 02 B_gap7.5_tol100mm osc dropped 0.26
+done 02 B_gap10_tol10mm contact dropped 0.12
+done 02 B_gap10_tol10mm osc dropped 0.12
+done 02 B_gap7.5_tol10mm osc dropped 0.21
+done 02 B_gap10_kappa30 contact dropped 0.31
+done 02 B_gap10_tol10mm ff_pos dropped 0.12
+done 02 B_gap10_kappa300 ff_pos dropped 0.21
+done 02 B_gap10_posture_grasp osc dropped 0.12
+done 02 B_gap10_posture_grasp ff_pos dropped 0.23
+done 02 B_gap10_posture_none osc dropped 0.21
+done 02 B_gap7.5_tol50mm osc dropped 0.18
+done 02 B_gap10_posture_none ff_pos dropped 0.17
+done 02 B_gap10_posture_grasp contact dropped 0.21
+done 02 B_gap10_kappa100 ff_pos dropped 0.12
+done 02 B_gap15_kappa30 ff_pos dropped 0.18
+done 02 B_gap15_kappa30 osc dropped 0.14
+done 02 B_gap10_tol50mm osc dropped 0.17
+done 02 B_gap15_kappa100 ff_pos dropped 0.15
+done 02 B_gap10_tol50mm ff_pos dropped 0.19
+done 02 B_gap15_kappa100 osc dropped 0.18
+done 02 B_gap10_posture_none contact dropped 0.2
+done 02 B_gap15_kappa300 osc dropped 0.23
+done 02 B_gap15_kappa300 ff_pos dropped 0.21
+done 02 B_gap15_kappa300 contact dropped 0.12
+done 02 B_gap15_posture_grasp contact dropped 0.12
+done 02 B_gap10_tol100mm ff_pos dropped 0.17
+done 02 B_gap3_tol100mm contact dropped 3.73
+done 02 B_gap15_tol10mm contact dropped 0.12
+done 02 B_gap15_tol10mm osc dropped 0.12
+done 02 B_gap15_kappa1000 contact dropped 0.12
+done 02 B_gap15_tol10mm ff_pos dropped 0.12
+done 02 B_gap15_posture_grasp ff_pos dropped 0.12
+done 02 B_gap10_tol100mm contact dropped 0.41
+done 02 B_gap15_posture_grasp osc dropped 0.12
+done 02 B_gap10_tol100mm osc dropped 0.22
+done 02 B_gap15_posture_none osc dropped 0.18
+done 02 B_gap15_posture_none contact dropped 0.13
+done 02 B_gap15_kappa1000 osc dropped 0.12
+done 02 B_gap10_tol50mm contact dropped 0.31
+done 02 B_gap15_tol50mm osc dropped 0.12
+done 02 B_gap15_posture_none ff_pos dropped 0.12
+done 02 B_gap15_kappa1000 ff_pos dropped 0.12
+done 02 B_gap20_kappa30 contact dropped 0.22
+done 02 B_gap7.5_tol100mm contact dropped 0.31
+done 02 B_gap20_kappa30 ff_pos dropped 0.18
+done 02 B_gap20_kappa100 osc dropped 0.27
+done 02 B_gap15_kappa30 contact dropped 0.31
+done 02 B_gap15_tol100mm osc dropped 0.22
+done 02 B_gap15_tol50mm ff_pos dropped 0.18
+done 02 B_gap15_kappa100 contact dropped 1.91
+done 02 B_gap20_kappa30 osc dropped 0.2
+done 02 B_gap20_kappa300 contact dropped 0.22
+done 02 B_gap20_kappa1000 ff_pos dropped 0.12
+done 02 B_gap20_kappa300 osc dropped 0.41
+done 02 B_gap20_kappa1000 osc dropped 0.12
+done 02 B_gap20_tol10mm contact dropped 0.12
+done 02 B_gap20_tol10mm osc dropped 0.12
+done 02 B_gap15_tol100mm contact dropped 0.31
+done 02 B_gap20_tol10mm ff_pos dropped 0.12
+done 02 B_gap20_posture_none contact dropped 0.12
+done 02 B_gap20_posture_grasp contact dropped 0.16
+done 02 B_gap20_kappa1000 contact dropped 0.12
+done 02 B_gap20_posture_grasp ff_pos dropped 0.2
+done 02 B_gap20_posture_none osc dropped 0.12
+done 02 B_gap20_kappa100 ff_pos dropped 0.63
+done 02 B_gap3_tol100mm osc held
+done 02 B_gap20_posture_none ff_pos dropped 0.18
+done 02 B_gap25_kappa30 osc dropped 0.18
+done 02 B_gap15_tol50mm contact dropped 0.31
+done 02 B_gap20_posture_grasp osc dropped 0.2
+done 02 B_gap20_tol50mm osc dropped 0.12
+done 02 B_gap20_kappa300 ff_pos dropped 0.29
+done 02 B_gap20_kappa100 contact dropped 0.21
+done 02 B_gap25_kappa100 osc dropped 0.21
+done 02 B_gap25_kappa300 ff_pos dropped 0.12
+done 02 B_gap20_tol50mm ff_pos dropped 0.31
+done 02 B_gap25_kappa100 ff_pos dropped 0.12
+done 02 B_gap25_kappa100 contact dropped 0.13
+done 02 B_gap25_kappa1000 contact dropped 0.12
+done 02 B_gap20_tol100mm osc dropped 0.12
+done 02 B_gap25_kappa30 contact dropped 0.12
+done 02 B_gap25_tol10mm contact dropped 0.12
+done 02 B_gap25_tol10mm osc dropped 0.12
+done 02 B_gap25_kappa1000 osc dropped 0.12
+done 02 B_gap25_tol10mm ff_pos dropped 0.12
+done 02 B_gap25_kappa300 osc dropped 0.12
+done 02 B_gap25_posture_grasp contact dropped 0.16
+done 02 B_gap20_tol100mm contact dropped 0.12
+done 02 B_gap25_posture_grasp osc dropped 0.22
+done 02 B_gap25_kappa300 contact dropped 0.15
+done 02 B_gap25_kappa1000 ff_pos dropped 0.12
+done 02 B_gap25_posture_none contact dropped 0.14
+done 02 B_gap25_posture_none ff_pos dropped 0.21
+done 02 B_gap20_tol100mm ff_pos dropped 0.18
+done 02 B_gap25_posture_none osc dropped 0.21
+done 02 B_gap25_posture_grasp ff_pos dropped 0.21
+done 02 B_gap25_tol50mm ff_pos dropped 0.12
+done 02 B_gap25_tol50mm osc dropped 0.32
+done 02 B_gap25_tol50mm contact dropped 0.14
+done 02 B_gap20_tol50mm contact dropped 0.12
+done 02 B_gap25_tol100mm osc dropped 0.12
+done 02 B_gap25_tol100mm ff_pos dropped 0.12
+done 02 B_gap25_kappa30 ff_pos dropped 0.18
+done 02 B_gap15_tol100mm ff_pos dropped 0.15
+done 02 B_gap25_tol100mm contact dropped 0.21
+done 02 C_finger3_gap5_posture_start ff_pos held
+done 02 C_finger3_gap10_posture_start ff_pos dropped 2.28
+done 02 C_finger3_gap5_posture_grasp ff_pos held
+done 02 C_finger3_gap5_posture_start contact held
+done 02 C_finger3_gap10_posture_grasp ff_pos held
+done 02 C_finger3_gap5_posture_start osc held
+done 02 C_finger3_gap5_posture_grasp osc dropped 4.86
+done 02 C_finger3_gap5_posture_grasp contact held
+done 02 C_finger3_gap10_posture_grasp osc held
+done 02 C_finger3_gap10_posture_grasp contact held
+done 02 C_finger3_gap10_posture_start contact held
+done 02 C_finger3_gap10_posture_start osc held
+done 02 C_finger3_gap20_posture_grasp contact held
+done 02 C_finger3_gap20_posture_grasp ff_pos held
+done 02 C_finger3_gap20_posture_grasp osc held
+done 02 C_finger3_gap20_posture_start contact dropped 3.52
+done 02 C_finger3_gap20_posture_start ff_pos dropped 3.52
+done 02 C_finger3_gap30_posture_grasp ff_pos held
+done 02 C_finger3_gap20_posture_start osc dropped 3.71
+done 02 C_finger3_gap30_posture_grasp contact held
+done 02 C_finger3_gap30_posture_start contact dropped 3.32
+done 02 C_finger3_gap30_posture_start osc dropped 3.71
+done 02 C_finger3_gap40_posture_grasp ff_pos held
+done 02 C_finger3_gap30_posture_grasp osc held
+done 02 C_finger3_gap30_posture_start ff_pos dropped 3.32
+done 02 C_finger3_gap40_posture_grasp contact held
+done 02 C_finger3_gap40_posture_grasp osc held
+done 02 C_finger3_gap40_posture_start osc dropped 3.52
+done 02 C_finger3_gap40_posture_start contact dropped 3.62
+done 02 C_finger3_gap40_posture_start ff_pos dropped 3.33
+done 02 D_azimuth0_posture_grasp contact held
+done 02 D_azimuth30_posture_grasp ff_pos dropped 0.53
+done 02 D_azimuth0_posture_grasp ff_pos held
+done 02 D_azimuth0_posture_start ff_pos held
+done 02 D_azimuth0_posture_grasp osc held
+done 02 D_azimuth0_posture_start osc held
+done 02 D_azimuth15_posture_grasp contact held
+done 02 D_azimuth15_posture_grasp osc held
+done 02 D_azimuth15_posture_grasp ff_pos dropped 0.44
+done 02 D_azimuth0_posture_start contact held
+done 02 D_azimuth15_posture_start ff_pos held
+done 02 D_azimuth30_posture_grasp contact held
+done 02 D_azimuth15_posture_start contact held
+done 02 D_azimuth15_posture_start osc held
+done 02 D_azimuth30_posture_grasp osc dropped 0.45
+done 02 E_gap1_offset-10 contact dropped 0.12
+done 02 D_azimuth30_posture_start contact held
+done 02 D_azimuth30_posture_start ff_pos held
+done 02 E_gap1_offset-10 ff_pos held
+done 02 D_azimuth30_posture_start osc held
+done 02 E_gap1_offset-10 osc held
+done 02 E_gap1_offset-5 ff_pos dropped 4.46
+done 02 E_gap1_offset-5 contact held
+done 02 E_gap5_offset-10 contact dropped 0.12
+done 02 E_gap1_offset0 ff_pos held
+done 02 E_gap1_offset5 contact held
+done 02 E_gap1_offset-5 osc held
+done 02 E_gap1_offset5 osc held
+done 02 E_gap1_offset0 osc held
+done 02 E_gap5_offset-10 ff_pos dropped 0.12
+done 02 E_gap5_offset0 contact dropped 0.17
+done 02 E_gap5_offset-10 osc dropped 0.12
+done 02 E_gap1_offset5 ff_pos held
+done 02 E_gap1_offset0 contact held
+done 02 E_gap5_offset-5 contact dropped 0.51
+done 02 E_gap5_offset-5 ff_pos dropped 0.21
+done 02 E_gap5_offset0 osc dropped 0.24
+done 02 E_gap5_offset-5 osc dropped 0.12
+done 02 E_gap1_offset10 contact dropped 4.01
+done 02 E_gap1_offset10 osc dropped 1.63
+done 02 E_gap5_offset0 ff_pos dropped 0.17
+done 02 E_gap10_offset-5 contact dropped 0.16
+done 02 E_gap10_offset-5 ff_pos dropped 0.16
+done 02 E_gap10_offset-10 osc dropped 0.12
+done 02 E_gap1_offset10 ff_pos dropped 2.36
+done 02 E_gap10_offset5 contact dropped 0.12
+done 02 E_gap10_offset0 contact dropped 0.31
+done 02 E_gap10_offset-10 ff_pos dropped 0.12
+done 02 E_gap10_offset-10 contact dropped 0.12
+done 02 E_gap10_offset5 osc dropped 0.12
+done 02 E_gap10_offset10 contact dropped 0.12
+done 02 E_gap10_offset5 ff_pos dropped 0.12
+done 02 E_gap10_offset0 osc dropped 0.21
+done 02 E_gap10_offset10 ff_pos dropped 0.12
+done 02 E_gap15_offset-10 osc dropped 0.26
+done 02 E_gap10_offset10 osc dropped 0.14
+done 02 E_gap15_offset-5 ff_pos dropped 0.21
+done 02 E_gap5_offset5 ff_pos held
+done 02 E_gap5_offset5 osc held
+done 02 E_gap15_offset5 contact dropped 0.22
+done 02 E_gap15_offset-5 osc dropped 0.12
+done 02 E_gap5_offset5 contact held
+done 02 E_gap15_offset0 ff_pos dropped 0.15
+done 02 E_gap5_offset10 ff_pos dropped 4.11
+done 02 E_gap15_offset-10 ff_pos dropped 0.21
+done 02 E_gap10_offset0 ff_pos dropped 0.12
+done 02 E_gap15_offset10 contact dropped 0.12
+done 02 E_gap15_offset10 ff_pos dropped 0.12
+done 02 E_gap15_offset10 osc dropped None
+done 02 E_gap15_offset0 osc dropped 0.18
+done 02 E_gap5_offset10 osc dropped 1.34
+done 02 E_gap5_offset10 contact held
+done 02 E_gap15_offset-10 contact dropped 0.12
+done 02 E_gap20_offset0 osc dropped 0.27
+done 02 E_gap20_offset-5 ff_pos dropped 0.12
+done 02 E_gap15_offset5 ff_pos dropped 0.21
+done 02 E_gap20_offset10 contact dropped 0.12
+done 02 E_gap20_offset-5 contact dropped 0.12
+done 02 E_gap20_offset-5 osc dropped 0.12
+done 02 E_gap20_offset10 osc dropped 0.12
+done 02 E_gap20_offset5 osc dropped 0.21
+done 02 E_gap20_offset10 ff_pos dropped 0.12
+done 02 E_gap10_offset-5 osc dropped 0.21
+done 02 E_gap25_offset10 contact dropped 0.12
+done 02 E_gap25_offset0 ff_pos dropped 0.12
+done 02 E_gap25_offset10 osc dropped 0.12
+done 02 E_gap20_offset5 ff_pos dropped 0.21
+done 02 E_gap25_offset0 osc dropped 0.21
+done 02 E_gap20_offset5 contact dropped 0.26
+done 02 E_gap25_offset10 ff_pos dropped 0.12
+done 02 I_gap5_sigma0_seed0 contact dropped 0.17
+done 02 E_gap20_offset0 ff_pos dropped 0.63
+done 02 E_gap25_offset0 contact dropped 0.13
+done 02 E_gap25_offset5 ff_pos dropped 0.3
+done 02 I_gap5_sigma0.01_seed0 osc dropped 0.12
+done 02 E_gap25_offset5 osc dropped 0.32
+done 02 I_gap5_sigma0_seed0 osc dropped 0.24
+done 02 I_gap5_sigma0.01_seed1 contact dropped 0.12
+done 02 I_gap5_sigma0.01_seed2 contact dropped 0.17
+done 02 I_gap5_sigma0.01_seed0 ff_pos dropped 0.12
+done 02 I_gap5_sigma0.01_seed2 osc dropped 0.19
+done 02 I_gap5_sigma0_seed0 ff_pos dropped 0.17
+done 02 I_gap5_sigma0.01_seed1 ff_pos dropped 0.12
+done 02 I_gap5_sigma0.01_seed3 contact dropped 0.17
+done 02 E_gap15_offset0 contact dropped 1.91
+done 02 E_gap15_offset5 osc dropped 0.31
+done 02 I_gap5_sigma0.01_seed3 ff_pos dropped 0.17
+done 02 I_gap5_sigma0.01_seed0 contact dropped 0.12
+done 02 I_gap5_sigma0.03_seed0 osc dropped 0.12
+done 02 E_gap20_offset0 contact dropped 0.21
+done 02 I_gap5_sigma0.03_seed0 contact dropped 0.12
+done 02 I_gap5_sigma0.01_seed2 ff_pos dropped 0.26
+done 02 E_gap25_offset5 contact dropped 0.36
+done 02 I_gap5_sigma0.01_seed1 osc dropped 0.12
+done 02 I_gap5_sigma0.01_seed4 osc dropped 0.19
+done 02 I_gap5_sigma0.03_seed2 ff_pos dropped 0.17
+done 02 I_gap5_sigma0.03_seed0 ff_pos dropped 0.12
+done 02 I_gap5_sigma0.03_seed1 ff_pos dropped 0.18
+done 02 I_gap5_sigma0.03_seed3 contact dropped 0.31
+done 02 I_gap5_sigma0.03_seed3 osc dropped 0.31
+done 02 E_gap15_offset-5 contact dropped 0.18
+done 02 I_gap5_sigma0.03_seed1 osc dropped 0.31
+done 02 I_gap5_sigma0.03_seed4 osc dropped 0.15
+done 02 I_gap5_sigma0.01_seed4 ff_pos dropped 0.2
+done 02 I_gap5_sigma0.03_seed2 osc dropped 0.2
+done 02 I_gap5_sigma0.03_seed1 contact dropped 0.18
+done 02 I_gap5_sigma0.03_seed3 ff_pos dropped 0.22
+done 02 I_gap5_sigma0.03_seed4 ff_pos dropped 0.17
+done 02 I_gap5_sigma0.01_seed3 osc dropped 0.18
+done 02 I_gap15_sigma0.01_seed0 osc dropped 0.12
+done 02 I_gap15_sigma0_seed0 ff_pos dropped 0.15
+done 02 I_gap15_sigma0.01_seed1 osc dropped 0.21
+done 02 I_gap15_sigma0.01_seed0 ff_pos dropped 0.12
+done 02 I_gap5_sigma0.01_seed4 contact dropped 0.18
+done 02 I_gap15_sigma0_seed0 osc dropped 0.18
+done 02 I_gap15_sigma0.01_seed3 ff_pos dropped 0.15
+done 02 I_gap15_sigma0.01_seed3 osc dropped 0.12
+done 02 I_gap15_sigma0.01_seed1 ff_pos dropped 0.26
+done 02 I_gap15_sigma0.01_seed4 osc dropped 0.12
+done 02 I_gap15_sigma0.01_seed1 contact dropped 0.22
+done 02 I_gap15_sigma0.01_seed4 contact dropped 0.12
+done 02 I_gap15_sigma0.01_seed4 ff_pos dropped 0.22
+done 02 I_gap15_sigma0.03_seed1 contact dropped 0.12
+done 02 I_gap15_sigma0.03_seed0 osc dropped 0.18
+done 02 I_gap15_sigma0.03_seed1 osc dropped 0.12
+done 02 I_gap15_sigma0.03_seed0 contact dropped 0.31
+done 02 I_gap15_sigma0.01_seed2 osc dropped 0.12
+done 02 I_gap15_sigma0.01_seed3 contact dropped 0.69
+done 02 I_gap15_sigma0.03_seed2 osc dropped 0.12
+done 02 I_gap15_sigma0.03_seed2 ff_pos dropped 0.15
+done 02 I_gap15_sigma0.03_seed2 contact dropped 0.41
+done 02 I_gap15_sigma0.01_seed0 contact dropped 0.32
+done 02 I_gap15_sigma0.03_seed3 osc dropped 0.19
+done 02 I_gap15_sigma0.01_seed2 ff_pos dropped 0.15
+done 02 I_gap15_sigma0.03_seed1 ff_pos dropped 0.25
+done 02 I_gap15_sigma0.01_seed2 contact dropped 0.12
+done 02 I_gap5_sigma0.03_seed4 contact dropped 0.21
+done 02 I_gap15_sigma0.03_seed4 ff_pos dropped 0.21
+done 02 I_gap25_sigma0_seed0 ff_pos dropped 0.12
+done 02 I_gap25_sigma0.01_seed0 osc dropped 0.12
+done 02 I_gap15_sigma0.03_seed4 osc dropped 0.12
+done 02 I_gap25_sigma0.01_seed0 contact dropped 0.12
+done 02 I_gap25_sigma0_seed0 osc dropped 0.21
+done 02 I_gap25_sigma0.01_seed0 ff_pos dropped 0.12
+done 02 I_gap25_sigma0_seed0 contact dropped 0.13
+done 02 I_gap25_sigma0.01_seed1 ff_pos dropped 0.21
+done 02 I_gap25_sigma0.01_seed2 ff_pos dropped 0.21
+done 02 I_gap25_sigma0.01_seed3 ff_pos dropped 0.12
+done 02 I_gap25_sigma0.01_seed1 contact dropped 0.14
+done 02 I_gap25_sigma0.01_seed2 osc dropped 0.12
+done 02 I_gap25_sigma0.01_seed1 osc dropped 0.12
+done 02 I_gap25_sigma0.01_seed3 contact dropped 0.13
+done 02 I_gap25_sigma0.01_seed3 osc dropped 0.12
+done 02 I_gap15_sigma0_seed0 contact dropped 1.91
+done 02 I_gap15_sigma0.03_seed0 ff_pos dropped 0.21
+done 02 I_gap25_sigma0.01_seed2 contact dropped 0.14
+done 02 I_gap25_sigma0.01_seed4 osc dropped 0.12
+done 02 I_gap5_sigma0.03_seed2 contact dropped 1.01
+done 02 I_gap15_sigma0.03_seed3 ff_pos dropped 0.16
+done 02 I_gap15_sigma0.03_seed3 contact dropped 0.32
+done 02 I_gap25_sigma0.03_seed0 osc dropped 0.12
+done 02 I_gap25_sigma0.03_seed2 osc dropped 0.26
+done 02 I_gap25_sigma0.01_seed4 ff_pos dropped 0.21
+done 02 I_gap25_sigma0.03_seed2 contact dropped 0.13
+done 02 I_gap25_sigma0.03_seed2 ff_pos dropped 0.12
+done 02 I_gap25_sigma0.03_seed0 ff_pos dropped 0.12
+done 02 I_gap25_sigma0.01_seed4 contact dropped 0.14
+done 02 I_gap25_sigma0.03_seed0 contact dropped 0.12
+done 02 I_gap25_sigma0.03_seed1 ff_pos dropped 0.12
+done 02 I_gap25_sigma0.03_seed1 contact dropped 0.14
+done 02 I_gap25_sigma0.03_seed3 osc dropped 0.12
+done 02 I_gap25_sigma0.03_seed3 contact dropped 0.21
+done 02 I_gap25_sigma0.03_seed1 osc dropped 0.27
+done 02 I_gap25_sigma0.03_seed4 osc dropped 0.23
+done 02 I_gap25_sigma0.03_seed3 ff_pos dropped 0.12
+done 02 I_gap25_sigma0.03_seed4 contact dropped 0.14
+done 02 I_gap25_sigma0.03_seed4 ff_pos dropped 0.21
+done 03 gap10_N5 osc dropped 0.12
+done 03 gap10_N5 contact dropped 0.22
+done 03 gap10_N5 ff_pos dropped 0.22
+done 02 I_gap15_sigma0.03_seed4 contact dropped 0.31
+done 03 gap20_N5 osc dropped 0.28
+done 03 gap20_N5 ff_pos dropped 0.18
+done 03 gap20_N5 contact dropped 0.12
+done 03 T0.5_h0.1 ff_pos dropped 5.83
+done 03 T2_h0.2 osc dropped 3.72
+done 03 T0.5_h0.1 osc held
+done 01 N6 ff_pos held
+done 03 T0.5_h0.1 contact held
+done 03 N6 ff_pos held
+done 01 N6 osc dropped 7.83
+done 01 N4 contact held
+done 03 N6 osc dropped 7.83
+done 01 N4 ff_pos held
+done 01 N4 osc dropped 6.53
+done 01 N6 contact held
+done 03 N6 contact held
+done 03 N4 contact held
+done 03 N3 contact dropped 6.92
+done 01 N2 osc dropped 6.54
+done 03 N3 ff_pos dropped 6.45
+done 03 N3 osc dropped 6.44
+done 01 N2 ff_pos held
+done 03 gap10_N2 ff_pos dropped 0.17
+done 03 gap10_N2 contact dropped 0.13
+done 03 gap10_N2 osc dropped 0.18
+done 03 N4 ff_pos held
+done 03 gap20_N2 contact dropped 0.13
+done 01 N2 contact dropped 7.62
+done 03 N4 osc dropped 6.53
+done 03 gap20_N2 osc dropped 0.22
+done 03 T2_h0.2 contact held
+done 03 T1_h0.2 ff_pos dropped 5.17
+done 03 gap20_N2 ff_pos dropped 0.26
+done 03 N2 osc dropped 6.54
+done 03 N2 contact dropped 7.62
+done 03 N2 ff_pos held
+done 03 T2_h0.2 ff_pos dropped 7.36
+done 01 N1 ff_pos dropped 7.08
+done 03 N1 ff_pos dropped 7.08
+done 03 T0.5_h0.2 ff_pos dropped 3.65
+done 01 N1 contact dropped 6.61
+done 03 T1_h0.2 contact held
+done 01 N1 osc dropped 5.63
+done 03 N1 contact dropped 6.61
+done 03 N1 osc dropped 5.63
+done 03 T1_h0.2 osc dropped 6.72
+done 03 T0.5_h0.2 osc dropped 6.49
+done 03 T0.5_h0.2 contact held
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/01_finger_gaiting/results/free_physics/summary.csv
+== 01: 93 runs, 46 held the whole run, 14 with a real release, 0 errors
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/02_contact_mode_discovery/results/free_physics/summary.csv
+== 02: 546 runs, 107 held the whole run, 21 with a real release, 75 errors
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/03_prediction_horizon/results/free_physics/summary.csv
+== 03: 81 runs, 33 held the whole run, 7 with a real release, 0 errors
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/04_trajectory_initialization/results/free_physics/summary.csv
+== 04: 48 runs, 15 held the whole run, 2 with a real release, 0 errors

@@ -297,7 +297,8 @@ def _plan_point(X_ref, s, nu):
 
 # ------------------------------ closed loop ----------------------------------
 def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, noise=None,
-        delay=0.0, disturbance=None, seed=0, q_r_ref=None, fine=False):
+        delay=0.0, disturbance=None, seed=0, q_r_ref=None, fine=False, U0=None, solver=None,
+        stop=None):
     """Execute CI-MPC in the physics plant.
 
     replan=True: closed-loop MPC (solve at every h from the measured state).
@@ -307,7 +308,10 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
     state; delay [s]: the planner sees the state of `delay` seconds ago;
     disturbance = (t_start, t_end, torque [N m]) on the object hinge.
     fine=True also logs the applied joint torque at the plant rate (fine_t, fine_tau);
-    the physics is unchanged (inputs are held over each controller period)."""
+    the physics is unchanged (inputs are held over each controller period).
+    U0: initial control guess for the first solve (default zeros).
+    solver(P, x, U_init, cost, max_iter) -> (X, U, info): replaces box DDP (as lab.closed_loop).
+    stop(t, x) -> True ends the run after the current MPC step (e.g. once the object is lost)."""
     cfg = P.cfg
     S = build(P, {**(true or {}), "pd": controller != "osc"})  # osc: explicit torques only
     plant, tr = S["plant"], S["tr"]
@@ -318,8 +322,9 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
     rng = np.random.default_rng(seed)
     set_x(S, P.x0)
     q_r_ref = P.x0[:nu] if q_r_ref is None else q_r_ref
-    U = np.zeros((cfg["N"], nu))
+    U = np.zeros((cfg["N"], nu)) if U0 is None else np.array(U0, float)
     xi_d = P.x0[:nu].copy()
+    solve = solver or (lambda P_, x_, U_, cost_, it: mpc.mpc_solve(P_.m, x_, U_, cost_, P_.cfg, P_.q_lim, it))
     hist = []          # (t, x) for the observation delay
     fine_t, fine_tau = [], []
     net_port = plant.get_net_actuation_output_port()
@@ -346,8 +351,8 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
         if replan:
             cost = lab.make_cost(cfg, P.x0, k, q_r_ref)
             try:
-                X, U, info = mpc.mpc_solve(P.m, x_obs, U, cost, cfg, P.q_lim,
-                                           cfg["max_iter_first"] if k == 0 else cfg["max_iter_mpc"])
+                X, U, info = solve(P, x_obs, U, cost,
+                                   cfg["max_iter_first"] if k == 0 else cfg["max_iter_mpc"])
                 # planned contact forces Lambda*: contacts of the planned first step
                 _, cl = ccp.step(P.m, X[0], U[0], contacts=True)
                 phi_p, F_p, tau_p = lab.finger_contacts(cfg, X[0], cl)
@@ -438,6 +443,9 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
                              ("slip", slip.mean() if len(slip) else np.nan),
                              ("qdot", np.abs(v).mean()), ("tau_cmd", ff), ("tau_ff", tau_ff)):
                 L[key].append(val)
+        if stop is not None and stop(t, get_x(S)):
+            steps = k + 1
+            break
     M["x"].append(get_x(S))
     out = {f"ll_{k}": np.array(v) for k, v in L.items()}
     out.update({k: np.array(v) for k, v in M.items()})
