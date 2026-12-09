@@ -196,6 +196,8 @@ def write_video(path, P, t, X, title, caption, panels, contact_phi, fps=25, size
         for lab_, y, c, ls in p["series"]:
             a.plot(p["t"], y, ls, color=c, lw=1.6, label=lab_)
         for yv, lab_ in p.get("hlines", []):
+            if p.get("ylim") and not p["ylim"][0] <= yv <= p["ylim"][1]:
+                continue  # off-scale reference line (its label would float outside the panel)
             a.axhline(yv, color="#9aa0a6", ls=":", lw=1)
             a.text(p["t"][-1], yv, f" {lab_}", fontsize=7, color="#80868b", va="bottom", ha="right")
         a.set_title(p["title"], fontsize=10, loc="left")

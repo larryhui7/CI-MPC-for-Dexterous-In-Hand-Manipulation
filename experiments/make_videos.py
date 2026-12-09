@@ -193,7 +193,7 @@ def run_case(job):
     (exp, case, kind, system, over, extra, steps, title, look), hand = job
     out_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), exp, "results", "videos",
                             f"{hand}_{case}.mp4")
-    row = dict(experiment=exp, case=case, hand=hand, kind=kind, video=os.path.relpath(out_path))
+    row = dict(experiment=exp, case=case, hand=hand, kind=kind, video=os.path.relpath(out_path, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
     try:
         cfg = lab.make_cfg(system, hand, **over)
         P = lab.setup(cfg)
@@ -270,6 +270,7 @@ def run_case(job):
             third]
         if kind == "physics" and gains:
             res += f" [tuned gains for this hand: {gains}]"
+        ts = None
         if kind == "physics" and scene.is_free(cfg):  # hold time: first sustained ball speed > 100 mm/s
             c = np.array([np.asarray(scene.object_center(cfg, x)) for x in X])
             v = 1e3 * np.linalg.norm(np.diff(c, axis=0), axis=1) / np.maximum(np.diff(t), 1e-9)
@@ -295,6 +296,13 @@ def run_case(job):
                 rel += [f"f{f + 1} {out['ll_t'][a]:.1f} s" for a, b in zip(e[::2], e[1::2]) if (b - a) * 0.01 >= 0.1]
             res += f", real finger releases before any drop: {len(rel)}" + (f" ({', '.join(rel)})" if rel else "")
             row.update(releases=len(rel))
+        if kind == "physics" and exp[:2] in ZOOM_GAP:  # measured gaps are mm-scale: zoom so re-grasps show
+            g = phi[np.asarray(tp) <= (ts if ts is not None else np.inf)]
+            gmax = float(np.nanmax(g)) if g.size else 0.0
+            top = min(GAP_CAP_MM, max(5.0, 1.15 * gmax))
+            panels[1]["ylim"] = (-0.5, top)
+            panels[1]["title"] = ("fingertip gap to object [mm], zoomed" + (" to pre-drop gaps" if ts is not None else "")
+                                  + (f", > {GAP_CAP_MM:.0f} clipped" if 1.15 * gmax > GAP_CAP_MM else ""))
         hand_name = {"dg3fm": "DG-3F-M (3 fingers, 12 DOF)", "allegro": "Allegro (4 fingers, 16 DOF)"}[hand]
         obj_name = {"rotz": "sphere on a hinge", "slide": "hinge + slide", "planar": "planar object",
                     "supported": "free sphere on a pedestal", "free": "free 6-DOF sphere (gravity)"}[system]
@@ -308,6 +316,22 @@ def run_case(job):
         print("FAILED", hand, exp, case, row["error"], flush=True)
         traceback.print_exc()
     return row
+
+
+ZOOM_GAP = ("06",)  # experiments whose physics videos use a data-scaled gap axis instead of 0-30 mm
+GAP_CAP_MM = 20.0   # zoomed gap axis never exceeds this (re-grasps are mm-scale; larger excursions are clipped)
+
+
+def merge_csv(path, rows):
+    """Update rows of an existing summary (same experiment, case, hand) instead of overwriting the file."""
+    key = lambda r: (r.get("experiment"), r.get("case"), r.get("hand"))
+    old = []
+    if os.path.exists(path):
+        import csv
+        old = list(csv.DictReader(open(path)))
+    new = {key(r): r for r in rows}
+    merged = [new.pop(key(r), r) for r in old] + list(new.values())
+    lab.save_csv(path, merged)
 
 
 def as_free(c):
@@ -342,7 +366,7 @@ def main():
     rows = lab.pmap(run_case, jobs)
     name = (("videos_summary_free_tuned_06" + ("_kappa" if kap else "") + ".csv") if "--free-tuned" in args else
             "videos_summary" + ("_free" if free else "") + ("_tuned" if tuned else "") + ".csv")
-    lab.save_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), name), rows)
+    merge_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), name), rows)
     print(f"{sum(r['ok'] for r in rows)}/{len(rows)} videos written")
 
 

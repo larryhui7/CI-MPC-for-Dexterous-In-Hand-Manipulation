@@ -157,18 +157,20 @@ Rendered with `experiments/make_videos.py`: an oblique view and a top view, plus
 
 ## Videos: free object
 
+Physics videos (hinge and free) were re-rendered on 2026-12-09 with the fingertip-gap panel zoomed to the measured gaps (before any drop, capped at 20 mm; larger gaps are clipped and the panel title says so) instead of a fixed 0–30 mm axis, so millimetre-scale releases are visible. Results are unchanged except where noted.
+
 The same cases re-run with the free 6-DOF sphere (gravity, no hinge), using `make_videos.py --system free`. Files: `results/videos/<hand>_free_<case>.mp4`. In these videos the third panel shows object drift. Planning model = quasi-dynamic: gravity but no inertia, and smoothed contact can hold the object from a distance. Physics plant = real gravity and inertia.
 
 **DG-3F-M** (original gains):
 
 | Case | DG-3F-M |
 |---|---|
-| `free_physics_osc_no_finger_gaiting` | [video](results/videos/dg3fm_free_physics_osc.mp4): **slid down onto the hand** (drift 45 mm), rotation 64%; slip 4.0 mm/s, planner failures 6/80 |
-| `free_physics_ff_pos_no_finger_gaiting` | [video](results/videos/dg3fm_free_physics_ff_pos.mp4): **slid down onto the hand** (drift 48 mm), rotation 79%; slip 3.1 mm/s, planner failures 0/80 |
-| `free_physics_contact_wf1` | [video](results/videos/dg3fm_free_physics_contact_wf1.mp4): **dropped** at ≈ 1.9 s; slip 34.3 mm/s, planner failures 1/80 |
+| `free_physics_osc_no_finger_gaiting` | [video](results/videos/dg3fm_free_physics_osc.mp4): **dropped** at 5.52 s, then slid down onto the hand (drift 45 mm by the end); before the drop rotation 101%, drift 9 mm; 0 real releases; planner failures 6/80 |
+| `free_physics_ff_pos_no_finger_gaiting` | [video](results/videos/dg3fm_free_physics_ff_pos.mp4): **dropped** at 5.17 s, then slid down onto the hand (drift 48 mm by the end); before the drop rotation 100%, drift 4 mm; 0 real releases; planner failures 0/80 |
+| `free_physics_contact_wf1` | [video](results/videos/dg3fm_free_physics_contact_wf1.mp4): **dropped** at 1.15 s; before the drop rotation 107%, drift 7 mm; planner failures 1/80 |
 
-- **DG-3F-M, FF+pos and OSC:** a 3-finger hold with tracking until about 5.2–5.7 s; at the first release the sphere slides about 45 mm onto the hand (79 % / 64 %).
-- **Contact controller with W_F = 1:** drops the object at about 2 s.
+- **DG-3F-M, FF+pos and OSC:** a 3-finger hold with full tracking (100–101 %) until the drop at 5.2–5.5 s, after which the sphere slides about 45 mm onto the hand. No finger makes a real release (gap > 3 mm and force < 0.5 N for ≥ 0.1 s) before the drop. Drop times and releases come from the 2026-12-09 re-render, which uses the speed-based drop detector; earlier captions gave whole-run rotation (79 % / 64 %).
+- **Contact controller with W_F = 1:** drops the object at 1.15 s.
 
 **Allegro, every low-level controller with gains tuned on the free-rotation task** (`make_videos.py --free-tuned`, files `allegro_free_physics_<ctrl>_no_finger_gaiting.mp4`: the ball is held by rolling and sliding with no finger releases; gains from `05_planning_execution_gap/results/controller_tracking/tuned_gains_free.json`, selected by `controller_tracking.py tune`: longest hold, then best yaw tracking, over a 52-point grid):
 
