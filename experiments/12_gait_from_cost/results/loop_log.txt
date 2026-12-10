@@ -1,0 +1,9 @@
+8 closed-loop runs
+done hinge_slow model
+done hinge_slow exact
+done hinge_fast model
+done free_slow exact
+done hinge_fast exact
+done free_slow model
+done free_fast model
+done free_fast exact

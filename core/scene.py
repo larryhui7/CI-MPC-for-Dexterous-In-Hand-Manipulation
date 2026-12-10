@@ -239,6 +239,8 @@ def _write_hand_urdf(cfg, path, keep_visuals):
             mesh.set("filename", "file://" + os.path.join(
                 mesh_dir, os.path.basename(mesh.get("filename"))))
         finger, part = LINK_INFO.get(name, (None, None))
+        if finger in cfg.get("ghost_fingers", ()):  # counterfactual: this finger has no contact geometry
+            continue
         for i, spec in enumerate(sphere_specs.get(part, [])):
             center, radius = sphere_position(finger, spec)
             col = ET.SubElement(link, "collision", name=f"{name}_sphere{i}")

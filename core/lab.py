@@ -57,7 +57,7 @@ def make_cfg(system="rotz", hand="dg3fm", **over):
     cfg.update(system=system, hand=hand)
     cfg.update(over)
     key = repr([(k, np.asarray(cfg[k]).tolist() if isinstance(cfg.get(k), np.ndarray) else cfg.get(k))
-                for k in _GEOMETRY_KEYS])
+                for k in _GEOMETRY_KEYS + (("ghost_fingers",) if cfg.get("ghost_fingers") else ())])
     cfg["build_dir"] = os.path.join("build", "lab", hashlib.md5(key.encode()).hexdigest()[:12])
     return cfg
 
