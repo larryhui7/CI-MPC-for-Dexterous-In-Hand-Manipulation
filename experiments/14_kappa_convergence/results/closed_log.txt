@@ -1,0 +1,20 @@
+[closed] kappa50 rep 0: ok, dropped None, fell None, rotation 99%, solves 80, median solve 430 ms, wall 40 s
+[closed] kappa100 rep 0: ok, dropped None, fell None, rotation 99%, solves 80, median solve 743 ms, wall 67 s
+[closed] kappa500 rep 0: ok, dropped None, fell None, rotation 100%, solves 80, median solve 691 ms, wall 65 s
+[closed] kappa1000 rep 0: ok, dropped None, fell None, rotation 99%, solves 80, median solve 898 ms, wall 82 s
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py:260: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+[closed] kappa2000 rep 0: ok, dropped 1.5600000000000012, fell 4.999999999999938, rotation 65%, solves 80, median solve 880 ms, wall 55 s
+[closed] kappa5000 rep 0: ok, dropped 1.6800000000000013, fell 1.9200000000000015, rotation 33%, solves 80, median solve 190 ms, wall 37 s
+[closed] kappa50 rep 1: ok, dropped None, fell None, rotation 99%, solves 80, median solve 513 ms, wall 45 s
+[closed] kappa100 rep 1: ok, dropped None, fell None, rotation 99%, solves 80, median solve 511 ms, wall 44 s
+[closed] kappa500 rep 1: ok, dropped None, fell None, rotation 100%, solves 80, median solve 621 ms, wall 50 s
+[closed] kappa1000 rep 1: ok, dropped None, fell None, rotation 99%, solves 80, median solve 642 ms, wall 54 s
+[closed] kappa2000 rep 1: ok, dropped 1.5600000000000012, fell 4.999999999999938, rotation 65%, solves 80, median solve 657 ms, wall 41 s
+[closed] kappa5000 rep 1: ok, dropped 1.6800000000000013, fell 1.9200000000000015, rotation 33%, solves 80, median solve 129 ms, wall 28 s
+[closed] kappa50 rep 2: ok, dropped None, fell None, rotation 99%, solves 80, median solve 416 ms, wall 38 s
+[closed] kappa100 rep 2: ok, dropped None, fell None, rotation 99%, solves 80, median solve 506 ms, wall 44 s
+[closed] kappa500 rep 2: ok, dropped None, fell None, rotation 100%, solves 80, median solve 603 ms, wall 49 s
+[closed] kappa1000 rep 2: ok, dropped None, fell None, rotation 99%, solves 80, median solve 634 ms, wall 54 s
+[closed] kappa2000 rep 2: ok, dropped 1.5600000000000012, fell 4.999999999999938, rotation 65%, solves 80, median solve 645 ms, wall 41 s
+[closed] kappa5000 rep 2: ok, dropped 1.6800000000000013, fell 1.9200000000000015, rotation 33%, solves 80, median solve 126 ms, wall 28 s

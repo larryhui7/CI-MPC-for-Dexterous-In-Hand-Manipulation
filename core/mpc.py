@@ -161,8 +161,14 @@ def box_ddp(m, x0, U0, cost, cfg, q_lim, max_iter):
     # Tassa Sec. II-D
     mu, mu_min, mu_max, mu_factor = cfg["mu_init"], 1e-6, 1e10, 2.0
     alphas = 10.0 ** np.linspace(0, -3, 11)  # line-search alphas, Tassa Sec. II-C: 1, then reduced
+    t0 = time.perf_counter()
     X, U, J = rollout(m, x0, U0, cost, cfg, q_lim)  # nominal trajectory, Tassa Eq. (1)
     costs, reason, n_iter = [J], "max_iter", 0
+    # per-iteration log (diagnostics only, does not affect the solve): elapsed time since the
+    # solve started, cost after the iteration, whether a step was accepted, the accepted alpha,
+    # mu after the iteration, forward rollouts tried and how many raised in qsim
+    log = [dict(it=0, t=time.perf_counter() - t0, J=J, accepted=None, alpha=None, mu=mu, tries=0,
+                fails=0)]
     for n_iter in range(1, max_iter + 1):
         # Linearize f along the nominal trajectory (f_x, f_u in Tassa Eq. (4))
         f_x, f_u = [], []
@@ -176,17 +182,24 @@ def box_ddp(m, x0, U0, cost, cfg, q_lim, max_iter):
                 break
             mu = max(mu * mu_factor, mu_min) * 10
             if mu > mu_max:
-                return X, U, dict(costs=costs, iters=n_iter, reason="mu_max (backward)")
+                log.append(dict(it=n_iter, t=time.perf_counter() - t0, J=J, accepted=False, alpha=None,
+                                mu=mu, tries=0, fails=0))
+                return X, U, dict(costs=costs, iters=n_iter, reason="mu_max (backward)", log=log)
         k_ff, K, dV = bp
         if np.max(np.abs(k_ff)) < cfg["tol_step"]:  # converged
             reason = "small step"
+            log.append(dict(it=n_iter, t=time.perf_counter() - t0, J=J, accepted=False, alpha=None,
+                            mu=mu, tries=0, fails=0))
             break
         accepted = False
+        tries = fails = 0
         for alpha in alphas:  # forward pass with line search, Tassa Eq. (7)
+            tries += 1
             try:
                 Xn, Un, Jn = rollout(m, x0, U, cost, cfg, q_lim,
                                      X_ref=X, K=K, k_ff=k_ff, alpha=alpha)
             except RuntimeError:  # qsim solver failure -> reject this step size
+                fails += 1
                 continue
             # Expected reduction from Tassa Eq. (6a), general form:
             expected = -alpha * (dV[0] + alpha * dV[1])
@@ -195,6 +208,8 @@ def box_ddp(m, x0, U0, cost, cfg, q_lim, max_iter):
                 break
         if not accepted:  # no alpha worked: increase mu, retry from the same trajectory
             mu = max(mu * mu_factor, mu_min) * 10
+            log.append(dict(it=n_iter, t=time.perf_counter() - t0, J=J, accepted=False, alpha=None,
+                            mu=mu, tries=tries, fails=fails))
             if mu > mu_max:
                 reason = "mu_max (line search)"
                 break
@@ -204,10 +219,12 @@ def box_ddp(m, x0, U0, cost, cfg, q_lim, max_iter):
         rel = (J - Jn) / max(abs(J), 1e-12)
         X, U, J = Xn, Un, Jn  # new nominal trajectory
         costs.append(J)
+        log.append(dict(it=n_iter, t=time.perf_counter() - t0, J=J, accepted=True, alpha=float(alpha),
+                        mu=mu, tries=tries, fails=fails))
         if rel < cfg["tol_rel_cost"]:  # converged: relative cost decrease small
             reason = "small cost decrease"
             break
-    return X, U, dict(costs=costs, iters=n_iter, reason=reason)
+    return X, U, dict(costs=costs, iters=n_iter, reason=reason, log=log)
 
 
 def mpc_solve(m, x, U_warm, cost, cfg, q_lim, max_iter):
