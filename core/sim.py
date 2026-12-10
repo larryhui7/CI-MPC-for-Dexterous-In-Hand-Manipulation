@@ -23,9 +23,10 @@ stiff gains); osc applies explicit torques and has no actuator PD.
 import numpy as np
 from scipy.linalg import expm
 from pydrake.all import (
-    AddMultibodyPlant, CoulombFriction, DiagramBuilder, JacobianWrtVariable,
+    AbstractValue, AddMultibodyPlant, CoulombFriction, DiagramBuilder, ExternallyAppliedSpatialForce,
+    JacobianWrtVariable, LeafSystem, SpatialForce,
     MultibodyPlantConfig, Parser, PdControllerGains, ProximityProperties, RigidTransform,
-    Role, RoleAssign, RollPitchYaw, Simulator, SpatialInertia, UnitInertia,
+    Role, RoleAssign, RollPitchYaw, Simulator, SpatialInertia, SpatialVelocity, UnitInertia,
 )
 
 import ccp
@@ -62,10 +63,34 @@ SIM = dict(
 
 
 # ------------------------------ plant ----------------------------------------
+class _ObjectDamping(LeafSystem):
+    """Linear viscous wrench on a free body: torque -b_rot w_WB, force -b_trans v_WBo (world)."""
+
+    def __init__(self, plant, body, b_rot, b_trans):
+        LeafSystem.__init__(self)
+        self._b, self._idx = (float(b_rot), float(b_trans)), body.index()
+        self._nq, s = plant.num_positions(), body.floating_velocities_start_in_v()
+        self._w, self._v = slice(s, s + 3), slice(s + 3, s + 6)
+        self.DeclareVectorInputPort("state", plant.num_multibody_states())
+        self.DeclareAbstractOutputPort("forces", lambda: AbstractValue.Make([ExternallyAppliedSpatialForce()]),
+                                       self._calc)
+
+    def _calc(self, ctx, out):
+        v = self.get_input_port(0).Eval(ctx)[self._nq:]
+        f = ExternallyAppliedSpatialForce()
+        f.body_index = self._idx
+        f.p_BoBq_B = np.zeros(3)
+        f.F_Bq_W = SpatialForce(-self._b[0] * v[self._w], -self._b[1] * v[self._v])
+        out.set_value([f])
+
+
 def build(P, true=None):
     """Drake plant of P's scene with true parameters `true` (keys: obj_radius,
     obj_mass_scale, inertia_scale, mu, contact_stiffness, dissipation,
-    hinge_damping, effort_limit, kp_scale, armature, pd)."""
+    hinge_damping, effort_limit, kp_scale, armature, pd, object_damping).
+    object_damping = (b_rot [N m s/rad], b_trans [N s/m]): a physical linear viscous wrench
+    -b_rot w, -b_trans v on a free object (world frame, about its centre), applied explicitly
+    at every plant step (stable for dt b_rot / I < 2). Default None: no such wrench."""
     tr = dict(SIM, **(true or {}))
     cfg = P.cfg
     if "obj_radius" in tr or "mu" in tr:  # different geometry / friction: own model files
@@ -124,6 +149,11 @@ def build(P, true=None):
             fr = CoulombFriction(mu, mu)
         props.UpdateProperty("material", "coulomb_friction", fr)
         sg.AssignRole(plant.get_source_id(), g, props, RoleAssign.kReplace)
+    damp = tr.get("object_damping")
+    if damp is not None and plant.GetBodyByName("object", obj).is_floating_base_body():
+        dsys = builder.AddSystem(_ObjectDamping(plant, plant.GetBodyByName("object", obj), *damp))
+        builder.Connect(plant.get_state_output_port(), dsys.get_input_port(0))
+        builder.Connect(dsys.get_output_port(0), plant.get_applied_spatial_force_input_port())
     diagram = builder.Build()
     sim = Simulator(diagram)
     ctx = sim.get_mutable_context()
@@ -298,7 +328,7 @@ def _plan_point(X_ref, s, nu):
 # ------------------------------ closed loop ----------------------------------
 def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, noise=None,
         delay=0.0, disturbance=None, seed=0, q_r_ref=None, fine=False, U0=None, solver=None,
-        stop=None):
+        stop=None, v0_object=None):
     """Execute CI-MPC in the physics plant.
 
     replan=True: closed-loop MPC (solve at every h from the measured state).
@@ -311,7 +341,9 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
     the physics is unchanged (inputs are held over each controller period).
     U0: initial control guess for the first solve (default zeros).
     solver(P, x, U_init, cost, max_iter) -> (X, U, info): replaces box DDP (as lab.closed_loop).
-    stop(t, x) -> True ends the run after the current MPC step (e.g. once the object is lost)."""
+    stop(t, x) -> True ends the run after the current MPC step (e.g. once the object is lost).
+    v0_object: initial spatial velocity of a free object [w_x, w_y, w_z (rad/s), v_x, v_y, v_z (m/s)]
+    in the world frame (default: at rest; the planner never sees velocities)."""
     cfg = P.cfg
     S = build(P, {**(true or {}), "pd": controller != "osc"})  # osc: explicit torques only
     plant, tr = S["plant"], S["tr"]
@@ -321,6 +353,10 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
     n_dt = int(round(tr["ctrl_dt"] / tr["dt"]))
     rng = np.random.default_rng(seed)
     set_x(S, P.x0)
+    if v0_object is not None:  # free body only: set after set_x (which zeroes all velocities)
+        plant.SetFreeBodySpatialVelocity(S["pctx"], plant.GetBodyByName("object", S["obj"]),
+                                         SpatialVelocity(np.asarray(v0_object[:3], float),
+                                                         np.asarray(v0_object[3:], float)))
     q_r_ref = P.x0[:nu] if q_r_ref is None else q_r_ref
     U = np.zeros((cfg["N"], nu)) if U0 is None else np.array(U0, float)
     xi_d = P.x0[:nu].copy()
