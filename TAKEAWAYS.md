@@ -85,7 +85,16 @@ fixes and the 08 delay fix have been rerun; per-hand gain tuning is done
       torque coming from fingers more than 3 mm away.
     - The Allegro, even with tuned gains, drops the sphere or lets it slide onto the
       hand (OSC holds it until about 5 s).
-11. **Implication for Posa's hypothesis:**
+11. **[obs] Where the gait comes from in the cost (experiment 12, Allegro).** The cost has
+    no contact term. C_o carries a finger away from q_r,ref, C_r pulls it back, and returning
+    in contact would drag the object, so the finger lifts off. That happens on both systems.
+    A ghost-finger test (re-solve with finger j unable to touch) shows the difference. On the
+    hinge, removing a finger *lowers* the optimal cost (median −42 %), so idle fingers park far
+    away, and Drake shows a real gait (9 releases at 0.79 rad/s, held). On the free sphere it
+    *raises* the cost (+5 to +74 %, and the thumb loses the ball), so every finger stays
+    loaded across a 3–7 mm gap and physics shows no release. Task speed and the controller's
+    force weight also contribute. [12](experiments/12_gait_from_cost/TAKEAWAYS.md)
+12. **Implication for Posa's hypothesis:**
    - He is right that discovery is local. DDP gets no gradient beyond the detection
      tolerance, and κ doesn't change the radius.
    - The radius is an explicit cutoff that can be widened, and inside it the smoothed
@@ -111,6 +120,7 @@ fixes and the 08 delay fix have been rerun; per-hand gain tuning is done
 - [07_unconstrained_object](experiments/07_unconstrained_object/TAKEAWAYS.md)
 - [08_model_mismatch](experiments/08_model_mismatch/TAKEAWAYS.md)
 - [09_computational_profiling](experiments/09_computational_profiling/TAKEAWAYS.md)
+- [12_gait_from_cost](experiments/12_gait_from_cost/TAKEAWAYS.md)
 
 Known issues and videos (`results/videos/`, made by `experiments/make_videos.py`)
 are listed in each experiment's file.

@@ -1,0 +1,9 @@
+8 physics runs
+physics hinge_slow osc True 0
+physics hinge_slow contact True 3
+physics free_fast contact False 1
+physics hinge_fast osc True 2
+physics hinge_fast contact True 9
+physics free_slow osc True 0
+physics free_slow contact True 0
+physics free_fast osc False 1
