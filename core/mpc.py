@@ -1,6 +1,3 @@
-"""High-level CI-MPC and control-limited DDP
-with joint limits (Jiang et. al did not have joint limits)
-"""
 import time
 import numpy as np
 from scipy.linalg import cho_factor, cho_solve
@@ -44,78 +41,114 @@ def make_costs(cfg, q_r_ref, q_o_ref):
 
 
 def input_bounds(cfg, x, q_lo, q_hi):
-    q_r = x[:scene.NU]
-    min_u = np.maximum(-cfg["u_max"], q_lo - q_r)
-    max_u = np.minimum(cfg["u_max"], q_hi - q_r)
-    return np.minimum(min_u, max_u), max_u
+    """box [min_u, max_u] on the joint increments u at state x, per joint:
+    |u| <= u_max (jiang's step limit) and q_r + u inside the joint limits [q_lo, q_hi] (ours).
+    used by box-DDP's QP (backward pass) and to clip u in rollouts"""
+    q_r = x[:scene.NU]  # current hand joint angles
+    min_u = np.maximum(-cfg["u_max"], q_lo - q_r)  # can't step more than u_max down, or below q_lo
+    max_u = np.minimum(cfg["u_max"], q_hi - q_r)  # can't step more than u_max up, or above q_hi
+    return np.minimum(min_u, max_u), max_u  # cap min_u at max_u so the box is never empty (joint already far outside its limits)
 
 
 def rollout(m, x0, U, cost, cfg=None, q_lim=None, X_ref=None, K=None,
             k_ff=None, alpha=1.0):
-    N = len(U)
+    """simulate the planning model forward over the horizon from x0 with inputs U and add up the cost.
+    two uses: 1) first rollout (K=None): just apply U.
+    2) forward pass (K given): DDP's line search Tassa Eq. (7b)
+    if q_lim is given, each u_i is clipped into input_bounds (step limit + joint limits) before it's applied.
+
+    inputs:
+      m        model handle from ccp.make_model
+      x0       start state [hand joints, obj]
+      U        (N, NU) input sequence (joint increments)
+      cost     stage cost
+      cfg, q_lim     config (u_max) and joint limits (q_lo, q_hi); both needed for clipping
+      X_ref    (N+1, n_x) previous trajectory the feedback K acts around
+      K        (N, NU, n_x) feedback gains from the backward pass
+      k_ff     (N, NU) feedforward update from the backward pass
+      alpha    line-search step size in (0, 1]
+    outputs:
+      X        predicted traj.(N+1, n_x) states x_0 .. x_N
+      U        (N, NU) inputs actually applied 
+      total_cost  total cost: sum of stage costs + terminal cost, Jiang Eq. (1)"""
+
+    N = len(U) #horizon length = 10 
     X = np.zeros((N + 1, len(x0)))
     X[0] = x0  # Tassa et. al. Eq.(7a)
     U = U.copy()
-    total = 0.0  # Jiang et. al. Eq.(1) cost
+    total_cost = 0.0 
     for i in range(N):
-        if K is not None:
-            # Tassa et. al. Eq.(7b)
+        if K is not None: #i.e. forward pass only
+            # Tassa et. al. Eq.(7b) line search 
             U[i] = U[i] + alpha * k_ff[i] + K[i] @ (X[i] - X_ref[i])
+            # alpha * k_ff[i]: the change the backward pass suggested, scaled by the line-search step α;
+            # K[i] @ (X[i] - X_ref[i]): feedback. If traj has drifted from the old one, adjust the input to compensate.
         if q_lim is not None:
             # Tassa Eq. (9) ONLY for feasibility; K and k come from box QP.
             U[i] = np.clip(U[i], *input_bounds(cfg, X[i], *q_lim))
-        X[i + 1] = ccp.step(m, X[i], U[i])  # Tassa et. al. Eq.(7c)
-        total += cost(X[i], U[i], i)[0]  # Jiang et. al. Eq.(3) stage cost
-    total += cost(X[N], None, N, terminal=True)[0]  # terminal cost
-    return X, U, total
+        X[i + 1] = ccp.step(m, X[i], U[i])  # Tassa et. al. Eq.(7c). sim 0.1s of planning model cqdc solve to get next state
+        total_cost += cost(X[i], U[i], i)[0]  # Jiang et. al. Eq.(3) stage cost
+    total_cost += cost(X[N], None, N, terminal=True)[0]  # terminal cost
+    return X, U, total_cost
 
 
 def box_qp(H, g, min_du, max_du, du0, max_iter=100, min_grad=1e-10, armijo=0.1):
-    """Projected-Newton box QP, Tassa et. al. Appendix I"""
-    du = np.clip(du0, min_du, max_du)
-    free = np.ones(len(du), bool)
-    chol = None
-    value = du @ g + 0.5 * du @ H @ du  # Tassa Eq. (14a)
+    """projected-Newton box QP (Tassa et. al. Appendix I, Alg. 1): min_du g'du + 1/2 du'H du s.t. min_du <= du <= max_du.
+    best change du to one step's input that keeps u inside input_bounds; called by backward_pass with H = Q_uu, g = Q_u.
+    returns (du -> k_ff[i], free = joints not stuck at a bound (only these get K), chol = Cholesky of H on free joints),
+    or None if H on the free joints is not positive definite (backward_pass then raises mu)"""
+    du = np.clip(du0, min_du, max_du)  # warm start (k from the next horizon step), moved inside the box
+    free = np.ones(len(du), bool)  # start with every joint free
+    chol = None #cholesky decomp faster than LU and we dont invert Q matrix 
+    value = du @ g + 0.5 * du @ H @ du  # QP cost at the current du, Tassa Eq. (14a)
     for _ in range(max_iter):  # Tassa Alg. 1
-        grad = g + H @ du
-        clamped = ((du <= min_du) & (grad > 0)) | ((du >= max_du)
-                                                   & (grad < 0))  # Tassa Alg. 1 step 1, Eq. (15)
-        new_free = ~clamped
-        if not new_free.any():
+        grad = g + H @ du  # grad of QP cost at du
+        # clamped = at a bound with the gradient pushing further out. Tassa Alg. 1 step 1, Eq. (15)
+        clamped = ((du <= min_du) & (grad > 0)) | ((du >= max_du) & (grad < 0))
+        new_free = ~clamped  # the joints we still optimise
+        if not new_free.any():  # every joint is stuck at a bound: nothing left to optimise, no feedback gains
             return du, new_free, None
-        if chol is None or (new_free != free).any():
+        if chol is None or (new_free != free).any():  # factor H on the free joints, only when the free set changed
             try:
-                # Tassa Eq. (16)
-                chol = cho_factor(H[np.ix_(new_free, new_free)])
-            except np.linalg.LinAlgError:
+                chol = cho_factor(H[np.ix_(new_free, new_free)])  # Tassa Eq. (16)
+            except np.linalg.LinAlgError:  # H not positive definite on the free joints
                 return None
         free = new_free
-        if np.linalg.norm(grad[free]) < min_grad:  # Tassa Alg. 1 step 3
+        if np.linalg.norm(grad[free]) < min_grad:  # free gradient ~0: converged. Tassa Alg. 1 step 3
             break
-        # Tassa Alg. 1 step 2, Eqs. (16)-(17)
-        g_free = g[free] + H[np.ix_(free, ~free)] @ du[~free]
-        search = np.zeros_like(du)
-        search[free] = -cho_solve(chol, g_free) - du[free]
-        sdotg = search @ grad
-        if sdotg >= -1e-16:
+        # Newton step on the free joints with the clamped ones held fixed. Tassa Alg. 1 step 2, Eqs. (16)-(17)
+        g_free = g[free] + H[np.ix_(free, ~free)] @ du[~free]  # free gradient including the clamped joints' effect
+        search = np.zeros_like(du)  # clamped joints don't move
+        search[free] = -cho_solve(chol, g_free) - du[free]  # from current du to the Newton solution
+        sdotg = search @ grad  # slope of the cost along the search direction (< 0 = downhill)
+        if sdotg >= -1e-16:  # not a descent direction: can't improve, stop
             break
-        step = 1.0  # Tassa Alg. 1 step 4
+        step = 1.0  #backtracking line search, Tassa Alg. 1 step 4
         while True:
-            du_c = np.clip(du + step * search, min_du,
-                           max_du)  # Tassa Eq. (18)
-            value_c = du_c @ g + 0.5 * du_c @ H @ du_c  # Tassa Eq. (14a)
-            if (value_c - value) / (step * sdotg) >= armijo:  # Tassa Eq. (19)
+            du_c = np.clip(du + step * search, min_du, max_du)  # candidate, projected back into the box, Tassa Eq. (18)
+            value_c = du_c @ g + 0.5 * du_c @ H @ du_c  # QP cost at the candidate, Tassa Eq. (14a)
+            # accept if the actual decrease is at least armijo (10%) of the predicted step * sdotg, Tassa Eq. (19)
+            if (value_c - value) / (step * sdotg) >= armijo:
                 break
-            step *= 0.6
-            if step < 1e-20:
+            step *= 0.6  # not enough decrease: shorter step
+            if step < 1e-20:  # line search failed: keep the current du
                 return du, free, chol
-        du, value = du_c, value_c
+        du, value = du_c, value_c  # take the step
     return du, free, chol
 
 
 def backward_pass(f_x, f_u, X, U, cost, cfg, q_lim, mu):
     """DDP backward pass, Tassa et. al. Sec. II-B and III-C (f_xx, f_ux, f_uu
-    terms of Eq. (4) omitted, as in the CI-MPC paper)"""
+    terms of Eq. (4) omitted, as in the CI-MPC paper).
+    builds the quadratic model Q of the cost-to-go, solves box_qp for the
+    feedforward change k_ff[i] inside input_bounds, then feedback gains K[i] for the free joints only.
+
+    cholesky of Q_uu is computed inside box_qp on its first iteration and again only when
+    the free set changes i.e. a joint pos cant be reached, and reused here for K_free = -Q_uu,free^-1 Q_ux,
+
+    returns (k_ff, K, dV), or None if a cholesky fails (Q_uu not positive definite):
+    box_ddp then increases the regularization mu and retries."""
+
     N, nx, nu = len(U), X.shape[1], U.shape[1]
     _, V_x, V_xx = cost(X[N], None, N, terminal=True)  # V_N = l_f(x_N)
     k_ff, K = np.zeros((N, nu)), np.zeros((N, nu, nx))
@@ -143,7 +176,7 @@ def backward_pass(f_x, f_u, X, U, cost, cfg, q_lim, mu):
         k_ff[i], free, chol = res
         if chol is not None:
             # Sec. III-C: K_f = -Q_uu,f^-1 Q_ux, K_c = 0
-            K[i][free] = -cho_solve(chol, Q_ux_reg[free])
+            K[i][free] = -cho_solve(chol, Q_ux_reg[free]) # computes feedback gain; clamped get 0
         dV += [k_ff[i] @ Q_u, 0.5 * k_ff[i] @ Q_uu @
                k_ff[i]]  # Eq. (6a), general form
         # Eqs. (6b)-(6c), in the general form valid for any k, K (the box-QP
@@ -155,73 +188,69 @@ def backward_pass(f_x, f_u, X, U, cost, cfg, q_lim, mu):
 
 
 def box_ddp(m, x0, U0, cost, cfg, q_lim, max_iter):
-    """Control-limited DDP [Tassa 2014] with f_xx, f_xu, f_uu omitted (CI-MPC
-    "Generation of Contact References"). Solves CI-MPC Eq. (1). Returns (X, U, info) where info holds the cost history, iteration count and
-    the reason for termination. basically iLQR"""
-    # Tassa Sec. II-D
-    mu, mu_min, mu_max, mu_factor = cfg["mu_init"], 1e-6, 1e10, 2.0
-    alphas = 10.0 ** np.linspace(0, -3, 11)  # line-search alphas, Tassa Sec. II-C: 1, then reduced
-    t0 = time.perf_counter()
-    X, U, J = rollout(m, x0, U0, cost, cfg, q_lim)  # nominal trajectory, Tassa Eq. (1)
-    costs, reason, n_iter = [J], "max_iter", 0
-    # per-iteration log (diagnostics only, does not affect the solve): elapsed time since the
-    # solve started, cost after the iteration, whether a step was accepted, the accepted alpha,
-    # mu after the iteration, forward rollouts tried and how many raised in qsim
+    """control-limited DDP (Tassa 2014) without f_xx, f_xu, f_uu terms, i.e. box-constrained iLQR; solves CI-MPC Eq. (1).
+    from x0 and initial guess U0, repeats: linearize along the plan -> backward_pass (k_ff, K) -> forward pass with
+    line search over alpha; mu regularizes the backward pass (up on failure, down on success).
+    stops on max_iter, a small step, a small relative cost decrease, or mu > mu_max.
+    returns (X, U, info): planned states (N+1, n_x), inputs (N, NU), info = dict(costs, iters, reason, log)"""
+    mu, mu_min, mu_max, mu_factor = cfg["mu_init"], 1e-6, 1e10, 2.0  # regularization schedule, Tassa Sec. II-D
+    alphas = 10.0 ** np.linspace(0, -3, 11)  # line-search step sizes 1 .. 1e-3, tried largest first, Tassa Sec. II-C
+    t0 = time.perf_counter() 
+    X, U, J = rollout(m, x0, U0, cost, cfg, q_lim)  # nominal traj from the initial guess and its cost J
+    costs, reason, n_iter = [J], "max_iter", 0  # cost history, stop reason (default if we run out of iterations)
     log = [dict(it=0, t=time.perf_counter() - t0, J=J, accepted=None, alpha=None, mu=mu, tries=0,
                 fails=0)]
     for n_iter in range(1, max_iter + 1):
-        # Linearize f along the nominal trajectory (f_x, f_u in Tassa Eq. (4))
-        f_x, f_u = [], []
+        f_x, f_u = [], []  # Jacobians of the dynamics along the current plan, Tassa Eq. (4)
         for i in range(len(U)):
-            _, A, B = ccp.step(m, X[i], U[i], grad=True)
+            _, A, B = ccp.step(m, X[i], U[i], grad=True)  # jacobians A = f_x, B = f_u at step i (from qsim)
             f_x.append(A)
             f_u.append(B)
-        while True:  # backward pass (Tassa Sec. II-B, III-C); raise mu until it succeeds
+        while True:  # backward pass; if a Cholesky fails, raise mu and retry (Tassa Sec. II-B, III-C)
             bp = backward_pass(f_x, f_u, X, U, cost, cfg, q_lim, mu)
-            if bp is not None:
+            if bp is not None:  # succeeded
                 break
-            mu = max(mu * mu_factor, mu_min) * 10
-            if mu > mu_max:
+            mu = max(mu * mu_factor, mu_min) * 10  # more regularization
+            if mu > mu_max:  # can't make Q_uu positive definite: give up, return the current plan
                 log.append(dict(it=n_iter, t=time.perf_counter() - t0, J=J, accepted=False, alpha=None,
                                 mu=mu, tries=0, fails=0))
                 return X, U, dict(costs=costs, iters=n_iter, reason="mu_max (backward)", log=log)
-        k_ff, K, dV = bp
-        if np.max(np.abs(k_ff)) < cfg["tol_step"]:  # converged
+        k_ff, K, dV = bp  # feedforward changes, feedback gains, expected cost change terms
+        if np.max(np.abs(k_ff)) < cfg["tol_step"]:  # suggested change is tiny: converged
             reason = "small step"
             log.append(dict(it=n_iter, t=time.perf_counter() - t0, J=J, accepted=False, alpha=None,
                             mu=mu, tries=0, fails=0))
             break
         accepted = False
-        tries = fails = 0
-        for alpha in alphas:  # forward pass with line search, Tassa Eq. (7)
+        tries = fails = 0  # line-search rollouts tried / failed (for the log)
+        for alpha in alphas:  # forward pass with line search: biggest step first, Tassa Eq. (7)
             tries += 1
             try:
                 Xn, Un, Jn = rollout(m, x0, U, cost, cfg, q_lim,
-                                     X_ref=X, K=K, k_ff=k_ff, alpha=alpha)
-            except RuntimeError:  # qsim solver failure -> reject this step size
+                                     X_ref=X, K=K, k_ff=k_ff, alpha=alpha)  # candidate plan with step alpha
+            except RuntimeError:  # qsim couldn't solve a step of this candidate: try a smaller alpha
                 fails += 1
                 continue
-            # Expected reduction from Tassa Eq. (6a), general form:
-            expected = -alpha * (dV[0] + alpha * dV[1])
-            if expected > 0 and (J - Jn) / expected > 1e-4:
+            expected = -alpha * (dV[0] + alpha * dV[1])  # cost decrease the quadratic model predicts, Tassa Eq. (6a)
+            if expected > 0 and (J - Jn) / expected > 1e-4:  # actual decrease is a real fraction of predicted: accept
                 accepted = True
                 break
-        if not accepted:  # no alpha worked: increase mu, retry from the same trajectory
+        if not accepted:  # no alpha worked: more regularization, retry from the same plan
             mu = max(mu * mu_factor, mu_min) * 10
             log.append(dict(it=n_iter, t=time.perf_counter() - t0, J=J, accepted=False, alpha=None,
                             mu=mu, tries=tries, fails=fails))
-            if mu > mu_max:
+            if mu > mu_max:  # regularization maxed out: stop with the current plan
                 reason = "mu_max (line search)"
                 break
-            costs.append(J)
+            costs.append(J)  # cost unchanged this iteration
             continue
-        mu = mu / mu_factor if mu / mu_factor > mu_min else 0.0  # step accepted: decrease mu
-        rel = (J - Jn) / max(abs(J), 1e-12)
-        X, U, J = Xn, Un, Jn  # new nominal trajectory
+        mu = mu / mu_factor if mu / mu_factor > mu_min else 0.0  # step accepted: less regularization (0 below mu_min)
+        rel = (J - Jn) / max(abs(J), 1e-12)  # relative cost decrease of this iteration
+        X, U, J = Xn, Un, Jn  # the candidate becomes the new nominal plan
         costs.append(J)
         log.append(dict(it=n_iter, t=time.perf_counter() - t0, J=J, accepted=True, alpha=float(alpha),
                         mu=mu, tries=tries, fails=fails))
-        if rel < cfg["tol_rel_cost"]:  # converged: relative cost decrease small
+        if rel < cfg["tol_rel_cost"]:  # cost barely improved: converged
             reason = "small cost decrease"
             break
     return X, U, dict(costs=costs, iters=n_iter, reason=reason, log=log)

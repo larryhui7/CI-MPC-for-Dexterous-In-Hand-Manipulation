@@ -1,0 +1,259 @@
+216 runs, 2 done, 214 to run on 12 workers
+kappa1000_N15_gap10_physics: contact=True fingers 3 first 0.12999999999999998 rot 0.52 (ok), wall 73 s
+kappa1000_N15_gap10_model: contact=True fingers 2 first 0.2 rot 1.00 (ok), wall 100 s
+kappa1000_N15_gap5_physics: contact=True fingers 2 first 0.05 rot 0.66 (ok), wall 131 s
+kappa1000_N15_gap5_model: contact=True fingers 2 first 0.1 rot 1.00 (ok), wall 131 s
+kappa1000_N15_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.87 (ok), wall 132 s
+kappa1000_N15_gap20_physics: contact=True fingers 2 first 0.23000000000000007 rot 0.30 (ok), wall 134 s
+kappa3000_N15_gap5_model: contact=True fingers 2 first 0.1 rot 1.00 (ok), wall 136 s
+kappa3000_N15_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.86 (ok), wall 137 s
+kappa3000_N15_gap10_model: contact=True fingers 2 first 0.2 rot 1.01 (ok), wall 139 s
+kappa3000_N15_gap5_physics: contact=True fingers 2 first 0.060000000000000005 rot 0.69 (ok), wall 148 s
+kappa3000_N15_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.59 (ok), wall 154 s
+kappa300_N15_gap5_physics: contact=True fingers 2 first 0.04 rot 1.01 (ok), wall 83 s
+kappa3000_N15_gap20_physics: contact=True fingers 2 first 0.23000000000000007 rot 0.35 (ok), wall 159 s
+kappa100_N15_gap5_physics: contact=True fingers 2 first 0.03 rot 0.62 (ok), wall 58 s
+kappa100_N15_gap10_physics: contact=True fingers 3 first 0.10999999999999999 rot 0.45 (ok), wall 64 s
+kappa300_N15_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.69 (ok), wall 106 s
+kappa100_N15_gap10_model: contact=True fingers 3 first 0.2 rot 1.00 (ok), wall 58 s
+kappa100_N15_gap5_model: contact=True fingers 3 first 0.1 rot 1.00 (ok), wall 69 s
+kappa50_N15_gap5_physics: contact=True fingers 2 first 0.03 rot 0.56 (ok), wall 61 s
+kappa300_N15_gap10_model: contact=True fingers 2 first 0.1 rot 1.01 (ok), wall 107 s
+kappa100_N15_gap20_physics: contact=True fingers 3 first 0.22000000000000006 rot 0.39 (ok), wall 103 s
+kappa300_N15_gap20_physics: contact=True fingers 1 first 0.22000000000000006 rot 0.39 (ok), wall 111 s
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+kappa300_N15_gap5_model: contact=True fingers 3 first 0.1 rot 1.00 (ok), wall 117 s
+kappa50_N15_gap10_physics: contact=True fingers 2 first 0.09 rot 0.63 (ok), wall 56 s
+kappa50_N15_gap5_model: contact=True fingers 3 first 0.1 rot 1.00 (ok), wall 54 s
+kappa100_N15_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.90 (ok), wall 114 s
+kappa300_N15_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.89 (ok), wall 143 s
+kappa50_N15_gap10_model: contact=True fingers 3 first 0.2 rot 1.00 (ok), wall 71 s
+kappa30_N15_gap5_physics: contact=True fingers 2 first 0.02 rot 0.52 (ok), wall 72 s
+kappa30_N15_gap10_model: contact=True fingers 3 first 0.2 rot 1.00 (ok), wall 45 s
+kappa50_N15_gap20_physics: contact=True fingers 3 first 0.22000000000000006 rot 0.34 (ok), wall 101 s
+kappa30_N15_gap10_physics: contact=True fingers 3 first 0.07 rot 0.80 (ok), wall 66 s
+kappa3000_N10_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.55 (ok), wall 41 s
+kappa30_N15_gap20_physics: contact=True fingers 2 first 0.18000000000000002 rot 0.47 (ok), wall 71 s
+kappa30_N15_gap5_model: contact=True fingers 4 first 0.1 rot 1.00 (ok), wall 74 s
+kappa50_N15_gap20_model: contact=True fingers 4 first 0.30000000000000004 rot 0.97 (ok), wall 113 s
+kappa30_N15_gap20_model: contact=True fingers 1 first 0.4 rot 1.00 (ok), wall 93 s
+kappa3000_N10_gap10_model: contact=True fingers 3 first 0.1 rot 0.90 (ok), wall 53 s
+kappa3000_N10_gap5_physics: contact=True fingers 2 first 0.060000000000000005 rot 0.78 (ok), wall 91 s
+kappa3000_N10_gap5_model: contact=True fingers 3 first 0.1 rot 1.00 (ok), wall 80 s
+kappa3000_N10_gap20_physics: contact=True fingers 2 first 0.23000000000000007 rot 0.30 (ok), wall 97 s
+kappa1000_N10_gap20_physics: contact=True fingers 2 first 0.23000000000000007 rot 0.31 (ok), wall 62 s
+kappa1000_N10_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.81 (ok), wall 44 s
+kappa1000_N10_gap10_model: contact=True fingers 3 first 0.1 rot 0.97 (ok), wall 65 s
+kappa1000_N10_gap5_physics: contact=True fingers 2 first 0.05 rot 0.61 (ok), wall 81 s
+kappa300_N10_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.41 (ok), wall 40 s
+kappa1000_N10_gap5_model: contact=True fingers 2 first 0.1 rot 1.01 (ok), wall 73 s
+kappa1000_N10_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.43 (ok), wall 84 s
+kappa3000_N10_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.83 (ok), wall 100 s
+kappa300_N10_gap5_physics: contact=True fingers 2 first 0.04 rot 0.65 (ok), wall 71 s
+kappa100_N10_gap10_physics: contact=True fingers 2 first 0.10999999999999999 rot 0.51 (ok), wall 35 s
+kappa50_N10_gap5_physics: contact=True fingers 2 first 0.02 rot 0.58 (ok), wall 27 s
+kappa100_N10_gap5_physics: contact=True fingers 2 first 0.03 rot 0.45 (ok), wall 47 s
+kappa300_N10_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.33 (ok), wall 73 s
+kappa300_N10_gap5_model: contact=True fingers 2 first 0.1 rot 1.00 (ok), wall 63 s
+kappa300_N10_gap10_model: contact=True fingers 2 first 0.1 rot 1.01 (ok), wall 57 s
+kappa100_N10_gap10_model: contact=True fingers 2 first 0.2 rot 1.00 (ok), wall 44 s
+kappa100_N10_gap5_model: contact=True fingers 2 first 0.1 rot 1.00 (ok), wall 47 s
+kappa300_N10_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.85 (ok), wall 65 s
+kappa100_N10_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.89 (ok), wall 69 s
+kappa30_N10_gap20_physics: contact=True fingers 2 first 0.18000000000000002 rot 0.47 (ok), wall 30 s
+kappa50_N10_gap20_physics: contact=True fingers 3 first 0.22000000000000006 rot 0.93 (ok), wall 43 s
+kappa50_N10_gap10_model: contact=True fingers 3 first 0.2 rot 0.98 (ok), wall 39 s
+kappa50_N10_gap5_model: contact=True fingers 4 first 0.1 rot 1.00 (ok), wall 39 s
+kappa50_N10_gap10_physics: contact=True fingers 2 first 0.10999999999999999 rot 0.37 (ok), wall 50 s
+kappa30_N10_gap5_model: contact=True fingers 3 first 0.1 rot 1.00 (ok), wall 34 s
+kappa30_N10_gap10_physics: contact=True fingers 3 first 0.07 rot 0.98 (ok), wall 48 s
+kappa30_N10_gap5_physics: contact=True fingers 3 first 0.02 rot 0.66 (ok), wall 54 s
+kappa3000_N6_gap5_physics: contact=True fingers 2 first 0.060000000000000005 rot 0.47 (ok), wall 24 s
+kappa30_N10_gap10_model: contact=True fingers 3 first 0.2 rot 1.00 (ok), wall 56 s
+kappa30_N10_gap20_model: contact=True fingers 3 first 0.4 rot 0.94 (ok), wall 50 s
+kappa1000_N6_gap5_physics: contact=True fingers 2 first 0.060000000000000005 rot 0.34 (ok), wall 27 s
+kappa3000_N6_gap5_model: contact=True fingers 3 first 0.1 rot 0.82 (ok), wall 31 s
+kappa1000_N6_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.49 (ok), wall 20 s
+kappa50_N10_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.88 (ok), wall 73 s
+kappa3000_N6_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.49 (ok), wall 46 s
+kappa3000_N6_gap10_model: contact=True fingers 2 first 0.1 rot 0.97 (ok), wall 45 s
+kappa300_N6_gap5_physics: contact=True fingers 2 first 0.05 rot 0.52 (ok), wall 18 s
+kappa300_N6_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.39 (ok), wall 19 s
+kappa1000_N6_gap10_model: contact=True fingers 2 first 0.1 rot 1.00 (ok), wall 24 s
+kappa1000_N6_gap5_model: contact=True fingers 2 first 0.1 rot 0.97 (ok), wall 31 s
+kappa3000_N6_gap20_physics: contact=True fingers 2 first 0.23000000000000007 rot 0.31 (ok), wall 54 s
+kappa3000_N6_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.86 (ok), wall 58 s
+kappa1000_N6_gap20_physics: contact=True fingers 2 first 0.23000000000000007 rot 0.32 (ok), wall 45 s
+kappa300_N6_gap5_model: contact=True fingers 2 first 0.1 rot 0.99 (ok), wall 30 s
+kappa100_N6_gap10_physics: contact=True fingers 2 first 0.10999999999999999 rot 0.54 (ok), wall 18 s
+kappa100_N6_gap5_physics: contact=True fingers 3 first 0.04 rot 0.57 (ok), wall 21 s
+kappa300_N6_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.31 (ok), wall 40 s
+kappa100_N6_gap10_model: contact=True fingers 3 first 0.2 rot 1.00 (ok), wall 22 s
+kappa300_N6_gap10_model: contact=True fingers 3 first 0.1 rot 0.98 (ok), wall 30 s
+kappa1000_N6_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.84 (ok), wall 49 s
+kappa100_N6_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.31 (ok), wall 33 s
+kappa50_N6_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.40 (ok), wall 19 s
+kappa300_N6_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.84 (ok), wall 43 s
+kappa100_N6_gap5_model: contact=True fingers 2 first 0.1 rot 0.96 (ok), wall 40 s
+kappa50_N6_gap5_physics: contact=True fingers 3 first 0.03 rot 0.92 (ok), wall 34 s
+kappa100_N6_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.88 (ok), wall 39 s
+kappa50_N6_gap20_physics: contact=True fingers 3 first 0.22000000000000006 rot 0.33 (ok), wall 30 s
+kappa50_N6_gap5_model: contact=True fingers 3 first 0.1 rot 0.98 (ok), wall 28 s
+kappa30_N6_gap5_physics: contact=True fingers 4 first 0.03 rot 1.01 (ok), wall 31 s
+kappa50_N6_gap10_model: contact=True fingers 3 first 0.2 rot 0.98 (ok), wall 33 s
+kappa30_N6_gap20_physics: contact=True fingers 3 first 0.18000000000000002 rot 0.34 (ok), wall 22 s
+kappa30_N6_gap10_physics: contact=True fingers 3 first 0.11999999999999998 rot 0.78 (ok), wall 34 s
+kappa30_N6_gap5_model: contact=True fingers 4 first 0.1 rot 0.93 (ok), wall 25 s
+kappa50_N6_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.89 (ok), wall 40 s
+kappa3000_N4_gap5_physics: contact=True fingers 2 first 0.08 rot 0.38 (ok), wall 18 s
+kappa3000_N4_gap5_model: contact=True fingers 3 first 0.1 rot 0.82 (ok), wall 20 s
+kappa1000_N4_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.45 (ok), wall 13 s
+kappa1000_N4_gap5_physics: contact=True fingers 2 first 0.060000000000000005 rot 0.41 (ok), wall 17 s
+kappa3000_N4_gap20_physics: contact=True fingers 1 first 0.23000000000000007 rot 0.30 (ok), wall 27 s
+kappa1000_N4_gap5_model: contact=True fingers 3 first 0.1 rot 0.99 (ok), wall 16 s
+kappa3000_N4_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.45 (ok), wall 33 s
+kappa1000_N4_gap10_model: contact=True fingers 3 first 0.1 rot 0.97 (ok), wall 16 s
+kappa30_N6_gap10_model: contact=True fingers 4 first 0.2 rot 0.99 (ok), wall 47 s
+kappa3000_N4_gap20_model: contact=True fingers 1 first 0.30000000000000004 rot 0.78 (ok), wall 30 s
+kappa300_N4_gap5_physics: contact=True fingers 2 first 0.05 rot 0.40 (ok), wall 13 s
+kappa30_N6_gap20_model: contact=True fingers 2 first 0.4 rot 0.92 (ok), wall 46 s
+kappa1000_N4_gap20_physics: contact=True fingers 2 first 0.23000000000000007 rot 0.31 (ok), wall 24 s
+kappa3000_N4_gap10_model: contact=True fingers 3 first 0.1 rot 0.87 (ok), wall 31 s
+kappa1000_N4_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.78 (ok), wall 25 s
+kappa100_N4_gap10_physics: contact=True fingers 2 first 0.10999999999999999 rot 0.36 (ok), wall 10 s
+kappa300_N4_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.40 (ok), wall 23 s
+kappa300_N4_gap5_model: contact=True fingers 3 first 0.1 rot 1.00 (ok), wall 17 s
+kappa300_N4_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.31 (ok), wall 22 s
+kappa100_N4_gap5_physics: contact=True fingers 2 first 0.04 rot 0.55 (ok), wall 16 s
+kappa100_N4_gap10_model: contact=True fingers 3 first 0.2 rot 0.99 (ok), wall 14 s
+kappa100_N4_gap5_model: contact=True fingers 3 first 0.1 rot 0.99 (ok), wall 15 s
+kappa300_N4_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.80 (ok), wall 21 s
+kappa100_N4_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.32 (ok), wall 19 s
+kappa300_N4_gap10_model: contact=True fingers 4 first 0.1 rot 0.88 (ok), wall 23 s
+kappa100_N4_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.84 (ok), wall 25 s
+kappa50_N4_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.44 (ok), wall 15 s
+kappa50_N4_gap10_model: contact=True fingers 3 first 0.2 rot 0.98 (ok), wall 14 s
+kappa30_N4_gap10_physics: contact=True fingers 3 first 0.12999999999999998 rot 0.43 (ok), wall 11 s
+kappa50_N4_gap5_model: contact=True fingers 3 first 0.1 rot 0.98 (ok), wall 15 s
+kappa50_N4_gap5_physics: contact=True fingers 3 first 0.03 rot 0.47 (ok), wall 17 s
+kappa30_N4_gap5_physics: contact=True fingers 2 first 0.03 rot 0.48 (ok), wall 14 s
+kappa30_N4_gap20_physics: contact=True fingers 3 first 0.18000000000000002 rot 0.38 (ok), wall 10 s
+kappa50_N4_gap20_physics: contact=True fingers 3 first 0.22000000000000006 rot 0.33 (ok), wall 18 s
+kappa30_N4_gap5_model: contact=True fingers 3 first 0.1 rot 0.91 (ok), wall 14 s
+kappa30_N4_gap10_model: contact=True fingers 3 first 0.2 rot 0.93 (ok), wall 15 s
+kappa3000_N2_gap10_model: contact=True fingers 3 first 0.1 rot 0.72 (ok), wall 6 s
+kappa50_N4_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.71 (ok), wall 21 s
+kappa3000_N2_gap5_physics: contact=True fingers 2 first 0.09999999999999999 rot 0.27 (ok), wall 10 s
+kappa3000_N2_gap5_model: contact=True fingers 3 first 0.1 rot 0.97 (ok), wall 9 s
+kappa3000_N2_gap20_model: contact=True fingers 1 first 0.30000000000000004 rot 0.79 (ok), wall 10 s
+kappa1000_N2_gap10_model: contact=True fingers 3 first 0.1 rot 0.74 (ok), wall 4 s
+kappa3000_N2_gap20_physics: contact=True fingers 1 first 0.23000000000000007 rot 0.30 (ok), wall 13 s
+kappa1000_N2_gap5_physics: contact=True fingers 3 first 0.07 rot 0.38 (ok), wall 11 s
+kappa30_N4_gap20_model: contact=True fingers 2 first 0.4 rot 0.67 (ok), wall 17 s
+kappa3000_N2_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.39 (ok), wall 16 s
+kappa1000_N2_gap5_model: contact=True fingers 3 first 0.1 rot 0.99 (ok), wall 7 s
+kappa1000_N2_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.39 (ok), wall 13 s
+kappa300_N2_gap5_physics: contact=True fingers 2 first 0.060000000000000005 rot 0.40 (ok), wall 7 s
+kappa1000_N2_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.80 (ok), wall 10 s
+kappa1000_N2_gap20_physics: contact=True fingers 2 first 0.23000000000000007 rot 0.31 (ok), wall 12 s
+kappa300_N2_gap5_model: contact=True fingers 3 first 0.1 rot 0.98 (ok), wall 6 s
+kappa300_N2_gap10_model: contact=True fingers 3 first 0.1 rot 0.97 (ok), wall 6 s
+kappa300_N2_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.39 (ok), wall 11 s
+kappa100_N2_gap5_model: contact=True fingers 3 first 0.1 rot 0.98 (ok), wall 6 s
+kappa300_N2_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.31 (ok), wall 10 s
+kappa100_N2_gap5_physics: contact=True fingers 2 first 0.05 rot 0.43 (ok), wall 7 s
+kappa100_N2_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.71 (ok), wall 6 s
+kappa300_N2_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.79 (ok), wall 9 s
+kappa100_N2_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.32 (ok), wall 10 s
+kappa50_N2_gap10_model: contact=True fingers 3 first 0.2 rot 0.71 (ok), wall 4 s
+kappa50_N2_gap10_physics: contact=True fingers 3 first 0.12999999999999998 rot 0.41 (ok), wall 7 s
+kappa50_N2_gap5_model: contact=True fingers 4 first 0.1 rot 0.71 (ok), wall 6 s
+kappa50_N2_gap5_physics: contact=True fingers 3 first 0.04 rot 0.45 (ok), wall 9 s
+kappa50_N2_gap20_model: contact=True fingers 1 first 0.30000000000000004 rot 0.66 (ok), wall 5 s
+kappa50_N2_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.32 (ok), wall 9 s
+kappa30_N2_gap5_model: contact=True fingers 3 first 0.2 rot 0.68 (ok), wall 4 s
+kappa30_N2_gap10_model: contact=True fingers 4 first 0.30000000000000004 rot 0.67 (ok), wall 4 s
+kappa30_N2_gap10_physics: contact=True fingers 3 first 0.12999999999999998 rot 0.42 (ok), wall 7 s
+kappa30_N2_gap20_model: contact=True fingers 1 first 0.4 rot 0.64 (ok), wall 4 s
+kappa3000_N1_gap5_model: contact=True fingers 3 first 0.1 rot 0.74 (ok), wall 2 s
+kappa30_N2_gap20_physics: contact=True fingers 2 first 0.18000000000000002 rot 0.33 (ok), wall 7 s
+kappa3000_N1_gap10_model: contact=True fingers 3 first 0.1 rot 0.70 (ok), wall 2 s
+kappa3000_N1_gap5_physics: contact=True fingers 2 first 0.09 rot 0.37 (ok), wall 6 s
+kappa30_N2_gap5_physics: contact=True fingers 3 first 0.03 rot 0.41 (ok), wall 10 s
+kappa3000_N1_gap20_model: contact=True fingers 1 first 0.4 rot 0.75 (ok), wall 4 s
+kappa1000_N1_gap10_model: contact=True fingers 3 first 0.1 rot 0.72 (ok), wall 2 s
+kappa1000_N1_gap5_model: contact=True fingers 3 first 0.1 rot 0.75 (ok), wall 2 s
+kappa3000_N1_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.39 (ok), wall 6 s
+kappa3000_N1_gap20_physics: contact=True fingers 1 first 0.3300000000000001 rot 0.29 (ok), wall 6 s
+kappa1000_N1_gap20_model: contact=True fingers 1 first 0.30000000000000004 rot 0.79 (ok), wall 2 s
+kappa1000_N1_gap5_physics: contact=True fingers 2 first 0.09 rot 0.38 (ok), wall 5 s
+kappa1000_N1_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.39 (ok), wall 6 s
+kappa300_N1_gap5_model: contact=True fingers 3 first 0.1 rot 0.74 (ok), wall 2 s
+kappa300_N1_gap10_model: contact=True fingers 3 first 0.1 rot 0.72 (ok), wall 2 s
+kappa1000_N1_gap20_physics: contact=True fingers 1 first 0.23000000000000007 rot 0.30 (ok), wall 6 s
+kappa300_N1_gap20_model: contact=True fingers 2 first 0.30000000000000004 rot 0.64 (ok), wall 2 s
+kappa100_N1_gap5_model: contact=True fingers 3 first 0.1 rot 0.70 (ok), wall 2 s
+kappa300_N1_gap5_physics: contact=True fingers 2 first 0.08 rot 0.39 (ok), wall 5 s
+kappa100_N1_gap10_model: contact=True fingers 3 first 0.2 rot 0.69 (ok), wall 1 s
+kappa300_N1_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.31 (ok), wall 5 s
+kappa300_N1_gap10_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.33 (ok), wall 6 s
+kappa100_N1_gap20_model: contact=True fingers 3 first 0.30000000000000004 rot 0.66 (ok), wall 2 s
+kappa100_N1_gap10_physics: contact=True fingers 2 first 0.10999999999999999 rot 0.32 (ok), wall 5 s
+kappa50_N1_gap5_model: contact=True fingers 3 first 0.2 rot 0.67 (ok), wall 2 s
+kappa100_N1_gap5_physics: contact=True fingers 2 first 0.060000000000000005 rot 0.38 (ok), wall 6 s
+kappa50_N1_gap20_model: contact=True fingers 1 first 0.30000000000000004 rot 0.65 (ok), wall 2 s
+kappa100_N1_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.32 (ok), wall 5 s
+kappa50_N1_gap10_model: contact=True fingers 1 first 0.2 rot 0.69 (ok), wall 2 s
+kappa30_N1_gap20_model: contact=True fingers 1 first 0.4 rot 0.63 (ok), wall 1 s
+kappa30_N1_gap10_model: contact=True fingers 3 first 0.4 rot 0.60 (ok), wall 1 s
+kappa50_N1_gap20_physics: contact=True fingers 2 first 0.22000000000000006 rot 0.32 (ok), wall 5 s
+kappa50_N1_gap5_physics: contact=True fingers 3 first 0.07 rot 0.32 (ok), wall 6 s
+kappa30_N1_gap5_model: contact=True fingers 3 first 0.5 rot 0.62 (ok), wall 1 s
+kappa50_N1_gap10_physics: contact=True fingers 2 first 0.10999999999999999 rot 0.33 (ok), wall 6 s
+kappa30_N1_gap20_physics: contact=True fingers 1 first 0.18000000000000002 rot 0.33 (ok), wall 4 s
+kappa30_N1_gap10_physics: contact=True fingers 2 first 0.12999999999999998 rot 0.34 (ok), wall 5 s
+kappa30_N1_gap5_physics: contact=True fingers 2 first 0.11999999999999998 rot 0.26 (ok), wall 5 s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/15_kappa_horizon/rotz.py", line 72, in run_one
+    out = sim.run(P, CTRL, STEPS, true=GAINS)  # posture reference = P.x0 = the open start
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py", line 441, in run
+    u_ll = _contact_lq(S, cfg, geo, xi, xi_d, F_meas, refs, F_p, v_plan)
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py", line 289, in _contact_lq
+    U = np.linalg.lstsq(np.vstack(rows), np.concatenate(rhs), rcond=None)[0]
+        ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2556, in lstsq
+    x, resids, rank, s = _umath_linalg.lstsq(a, b, rcond,
+                         ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+                                             signature=signature)
+                                             ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 156, in _raise_linalgerror_lstsq
+    raise LinAlgError("SVD did not converge in Linear Least Squares")
+numpy.linalg.LinAlgError: SVD did not converge in Linear Least Squares
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/15_kappa_horizon/rotz.py", line 185, in <module>
+    {"run": run, "plot": plot}[cmd]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/15_kappa_horizon/rotz.py", line 110, in run
+    lab.pmap(run_one, todo, procs=WORKERS)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/lab.py", line 328, in pmap
+    return pool.map(fn, jobs, chunksize=1)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 774, in get
+    raise self._value
+numpy.linalg.LinAlgError: SVD did not converge in Linear Least Squares

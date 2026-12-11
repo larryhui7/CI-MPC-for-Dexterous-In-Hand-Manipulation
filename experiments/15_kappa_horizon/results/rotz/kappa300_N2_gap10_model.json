@@ -1,0 +1,1 @@
+{"kappa": 300.0, "N": 2, "gap_mm": 10.0, "plant": "model", "steps": 50, "status": "ok", "success": true, "fingers_touched": 3, "first_contact_s": 0.1, "first_contact_per_finger_s": [4.7, 0.1, 0.2, null], "min_gap_mm": 0.20316949516291025, "rotation_ratio": 0.9741963636456132, "solve_ms_median": 79.62570793461055, "wall_s": 6.244844913482666}

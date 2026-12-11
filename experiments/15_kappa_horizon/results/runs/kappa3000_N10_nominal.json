@@ -1,0 +1,1 @@
+{"kappa": 3000.0, "N": 10, "condition": "nominal", "v0": null, "status": "ok", "held": false, "hold_s": 1.1400000000000008, "mean_abs_yaw_err_deg": 4.452448825351685, "rotation_pct": 256.59819843561553, "max_drift_mm": 47.793512093242306, "plan_failures": 0, "solve_ms_median": 2365.7098340336233, "n_steps": 12, "wall_s": 35.42913198471069}

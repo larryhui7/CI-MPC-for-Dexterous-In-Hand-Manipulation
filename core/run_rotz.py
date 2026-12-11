@@ -34,7 +34,6 @@ CFG = dict(
     Kp=100.0,                         # [N m/rad] joint stiffness 
     hinge_damping=0.5,                  # [N m s/rad] object hinge / damper
     contact_detection_tolerance=0.025,  # [m] pairs farther apart are ignored
-    use_mosek=False,
     N=10,                             # time horizon for MPC (paper: 10)
     u_max=0.05,                       # [rad] |joint increment| per step (paper RotZ: 0.05)
     omega_ref=0.79,                   # [rad/s] commanded object yaw rate (paper Sec. IV)
@@ -141,7 +140,6 @@ def setup():
     s = scene.build_plant(files)
     x0 = scene.initial_grasp(s, CFG)
     return files, s, x0
-
 
 def cmd_scene(args):
     files, s, x0 = setup()

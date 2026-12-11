@@ -1,0 +1,10 @@
+case,hand,ok,result
+sphere_free,dg3fm,True,"rotation 132 deg (100% of commanded), re-grasps per finger (min) 7, mean solve 1015 ms, max object drift 2 mm"
+sphere_free,allegro,True,"rotation 133 deg (100% of commanded), re-grasps per finger (min) 4, mean solve 1360 ms, max object drift 0 mm"
+valve_free,dg3fm,False,"RuntimeError: Phase 1 cannot find a feasible solution. s = 0.116829
+"
+valve_free,allegro,True,"rotation 179 deg (98% of commanded), re-grasps per finger (min) 1, mean solve 4303 ms, max object drift 14 mm"
+rod_free_vertical,dg3fm,True,"rotation 133 deg (100% of commanded), re-grasps per finger (min) 1, mean solve 1774 ms, max object drift 0 mm"
+rod_free_vertical,allegro,True,"rotation 133 deg (100% of commanded), re-grasps per finger (min) 0, mean solve 7727 ms, max object drift 1 mm"
+rod_free_horizontal,dg3fm,True,"rotation 35 deg (26% of commanded), re-grasps per finger (min) 0, mean solve 633 ms; DROPPED at 0.50 s (centre > 20 mm from its start)"
+rod_free_horizontal,allegro,True,"rotation 133 deg (100% of commanded), re-grasps per finger (min) 1, mean solve 5832 ms; DROPPED at 5.60 s (centre > 20 mm from its start)"

@@ -1,0 +1,34 @@
+done ('dg3fm', 'ff_torque', 'hydro_1e8') 42 s
+done ('allegro', 'ff_torque', 'point') 47 s
+done ('dg3fm', 'ff_torque', 'hydro_1e7') 50 s
+done ('dg3fm', 'contact', 'hydro_1e8') 59 s
+done ('allegro', 'contact', 'point') 60 s
+done ('dg3fm', 'ff_torque', 'hydro_1e6') 62 s
+done ('allegro', 'ff_torque', 'hydro_1e8') 69 s
+done ('dg3fm', 'ff_torque', 'point') 72 s
+done ('allegro', 'contact', 'hydro_1e8') 80 s
+done ('dg3fm', 'contact', 'point') 85 s
+done ('dg3fm', 'contact', 'hydro_1e6') 90 s
+done ('allegro', 'ff_torque', 'hydro_1e7') 104 s
+done ('allegro', 'contact', 'hydro_1e7') 121 s
+done ('dg3fm', 'contact', 'hydro_1e7') 156 s
+done ('allegro', 'ff_torque', 'hydro_1e6') 329 s
+done ('allegro', 'contact', 'hydro_1e6') 585 s
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/16_hydroelastic_contact/results/summary.csv
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/experiments/16_hydroelastic_contact/results/hydroelastic_vs_point.png
+dg3fm contact point {'held': True, 'dropped_s': None, 'ratio': 0.96, 'releases': 4, 'mean_penetration_mm': 1.25, 'mean_grip_N': 107.89, 'slip_mm_s': 1.97, 'plan_fail': 0, 'realtime_factor': 10.68}
+dg3fm contact hydro_1e6 {'held': True, 'dropped_s': None, 'ratio': 0.78, 'releases': 0, 'mean_penetration_mm': 0.68, 'mean_grip_N': 16.83, 'slip_mm_s': 10.06, 'plan_fail': 1, 'realtime_factor': 31.17}
+dg3fm contact hydro_1e7 {'held': True, 'dropped_s': None, 'ratio': 0.82, 'releases': 4, 'mean_penetration_mm': 3.47, 'mean_grip_N': 115.47, 'slip_mm_s': 4.6, 'plan_fail': 0, 'realtime_factor': 19.53}
+dg3fm contact hydro_1e8 {'held': True, 'dropped_s': None, 'ratio': 1.43, 'releases': 4, 'mean_penetration_mm': 0.95, 'mean_grip_N': 101.52, 'slip_mm_s': 2.6, 'plan_fail': 0, 'realtime_factor': 9.61}
+dg3fm ff_torque point {'held': True, 'dropped_s': None, 'ratio': 0.47, 'releases': 1, 'mean_penetration_mm': 0.84, 'mean_grip_N': 98.72, 'slip_mm_s': 3.2, 'plan_fail': 0, 'realtime_factor': 9.06}
+dg3fm ff_torque hydro_1e6 {'held': True, 'dropped_s': None, 'ratio': 0.04, 'releases': 0, 'mean_penetration_mm': 0.0, 'mean_grip_N': 23.88, 'slip_mm_s': 0.83, 'plan_fail': 79, 'realtime_factor': 7.71}
+dg3fm ff_torque hydro_1e7 {'held': True, 'dropped_s': None, 'ratio': 0.91, 'releases': 3, 'mean_penetration_mm': 3.27, 'mean_grip_N': 102.5, 'slip_mm_s': 19.54, 'plan_fail': 0, 'realtime_factor': 21.64}
+dg3fm ff_torque hydro_1e8 {'held': True, 'dropped_s': None, 'ratio': -0.08, 'releases': 4, 'mean_penetration_mm': 1.22, 'mean_grip_N': 159.96, 'slip_mm_s': 11.79, 'plan_fail': 0, 'realtime_factor': 17.6}
+allegro contact point {'held': True, 'dropped_s': None, 'ratio': 0.99, 'releases': 0, 'mean_penetration_mm': 0.9, 'mean_grip_N': 125.2, 'slip_mm_s': 9.81, 'plan_fail': 0, 'realtime_factor': 7.5}
+allegro contact hydro_1e6 {'held': False, 'dropped_s': 0.56, 'ratio': -0.01, 'releases': 0, 'mean_penetration_mm': 12.76, 'mean_grip_N': 428.75, 'slip_mm_s': 14.97, 'plan_fail': 77, 'realtime_factor': 73.1}
+allegro contact hydro_1e7 {'held': True, 'dropped_s': None, 'ratio': 0.98, 'releases': 0, 'mean_penetration_mm': 2.59, 'mean_grip_N': 174.46, 'slip_mm_s': 9.48, 'plan_fail': 0, 'realtime_factor': 15.08}
+allegro contact hydro_1e8 {'held': True, 'dropped_s': None, 'ratio': 1.0, 'releases': 0, 'mean_penetration_mm': 0.73, 'mean_grip_N': 121.09, 'slip_mm_s': 9.97, 'plan_fail': 0, 'realtime_factor': 9.98}
+allegro ff_torque point {'held': True, 'dropped_s': None, 'ratio': 1.0, 'releases': 0, 'mean_penetration_mm': 0.68, 'mean_grip_N': 90.05, 'slip_mm_s': 9.63, 'plan_fail': 0, 'realtime_factor': 5.9}
+allegro ff_torque hydro_1e6 {'held': True, 'dropped_s': None, 'ratio': 0.06, 'releases': 0, 'mean_penetration_mm': 14.1, 'mean_grip_N': 346.66, 'slip_mm_s': 1.24, 'plan_fail': 76, 'realtime_factor': 41.16}
+allegro ff_torque hydro_1e7 {'held': True, 'dropped_s': None, 'ratio': 0.99, 'releases': 0, 'mean_penetration_mm': 2.23, 'mean_grip_N': 121.3, 'slip_mm_s': 10.78, 'plan_fail': 0, 'realtime_factor': 12.95}
+allegro ff_torque hydro_1e8 {'held': True, 'dropped_s': None, 'ratio': 1.0, 'releases': 0, 'mean_penetration_mm': 0.66, 'mean_grip_N': 90.21, 'slip_mm_s': 11.02, 'plan_fail': 0, 'realtime_factor': 8.68}

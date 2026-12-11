@@ -1,0 +1,11 @@
+case,hand,ok,result
+sphere_rotz,dg3fm,True,"rotation 362 deg (100% of commanded), re-grasps per finger (min) 2, mean solve 418 ms"
+sphere_rotz,allegro,True,"rotation 362 deg (100% of commanded), re-grasps per finger (min) 0, mean solve 695 ms"
+valve_rotz,dg3fm,True,"rotation 362 deg (100% of commanded), re-grasps per finger (min) 4, mean solve 3573 ms"
+valve_rotz,allegro,True,"rotation 367 deg (100% of commanded), re-grasps per finger (min) 1, mean solve 2193 ms"
+sphere_supported,dg3fm,True,"rotation 160 deg (96% of commanded), re-grasps per finger (min) 0, mean solve 1151 ms"
+rod_rotz_vertical,dg3fm,True,"rotation 362 deg (100% of commanded), re-grasps per finger (min) 1, mean solve 4383 ms"
+rod_rotz_vertical,allegro,True,"rotation 198 deg (55% of commanded), re-grasps per finger (min) 1, mean solve 2743 ms"
+rod_rotz_horizontal,allegro,True,"rotation 362 deg (100% of commanded), re-grasps per finger (min) 0, mean solve 3431 ms"
+sphere_supported,allegro,True,"rotation 166 deg (100% of commanded), re-grasps per finger (min) 1, mean solve 706 ms"
+rod_rotz_horizontal,dg3fm,True,"rotation 362 deg (100% of commanded), re-grasps per finger (min) 0, mean solve 1269 ms"

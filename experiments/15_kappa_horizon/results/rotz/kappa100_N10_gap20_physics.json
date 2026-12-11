@@ -1,0 +1,1 @@
+{"kappa": 100.0, "N": 10, "gap_mm": 20.0, "plant": "physics", "steps": 50, "status": "numerical failure: LinAlgError: SVD did not converge in Linear Least Squares", "success": false, "wall_s": 25.30835199356079}

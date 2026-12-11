@@ -1,0 +1,9 @@
+case,hand,ok,ratio,releases,max_drift_mm,dropped_s,result
+sphere_free,dg3fm,True,0.962772,4,48.0088,5.79,"rotation 128 deg (96% of commanded), real finger releases 4 (per finger [2, 1, 1]), slip 2.0 mm/s, planner failures 0/80; DROPPED at 5.79 s (centre > 20 mm from its start)"
+sphere_free,allegro,True,0.993883,0,2.94071,,"rotation 132 deg (99% of commanded), real finger releases 0 (per finger [0, 0, 0, 0]), slip 9.8 mm/s, planner failures 0/80, max object drift 3 mm"
+valve_free,dg3fm,True,0,3,199.153,0.07,"rotation 0 deg (0% of commanded), real finger releases 3 (per finger [1, 1, 1]), slip nan mm/s, planner failures 1/80; DROPPED at 0.07 s (centre > 20 mm from its start)"
+valve_free,allegro,True,-8.35387,3,103.937,0.09,"rotation -38 deg (-835% of commanded), real finger releases 3 (per finger [1, 0, 1, 1]), slip 109.3 mm/s, planner failures 0/80; DROPPED at 0.09 s (centre > 20 mm from its start)"
+rod_free_vertical,dg3fm,True,0.827816,2,32.0501,6.13,"rotation 110 deg (83% of commanded), real finger releases 2 (per finger [0, 1, 1]), slip 0.6 mm/s, planner failures 0/80; DROPPED at 6.13 s (centre > 20 mm from its start)"
+rod_free_vertical,allegro,True,-1.56828,1,58.6259,0.6,"rotation -18 deg (-157% of commanded), real finger releases 1 (per finger [1, 0, 0, 0]), slip 22.9 mm/s, planner failures 0/80; DROPPED at 0.60 s (centre > 20 mm from its start)"
+rod_free_horizontal,dg3fm,True,0.464626,1,61.5299,0.17,"rotation 2 deg (46% of commanded), real finger releases 1 (per finger [0, 0, 1]), slip 4.3 mm/s, planner failures 1/80; DROPPED at 0.17 s (centre > 20 mm from its start)"
+rod_free_horizontal,allegro,True,0.939393,2,54.4184,1.04,"rotation 34 deg (94% of commanded), real finger releases 2 (per finger [0, 1, 1, 0]), slip 23.2 mm/s, planner failures 0/80; DROPPED at 1.04 s (centre > 20 mm from its start)"

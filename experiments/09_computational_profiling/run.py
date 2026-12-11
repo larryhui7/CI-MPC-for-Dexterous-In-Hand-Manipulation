@@ -156,7 +156,7 @@ def lowlevel():
     rows = []
     for c in sim.CONTROLLERS:
         calls = {"lq": [], "osc": [], "advance": []}
-        f_lq, f_osc, f_adv = sim._contact_lq, sim._osc, sim.Simulator.AdvanceTo
+        f_lq, f_osc, f_adv = sim.ctrl_contact, sim.ctrl_osc, sim.Simulator.AdvanceTo
 
         def w(f, key):
             def g(*a, **kw):
@@ -165,17 +165,17 @@ def lowlevel():
                 calls[key].append(time.perf_counter() - t)
                 return out
             return g
-        sim._contact_lq, sim._osc, sim.Simulator.AdvanceTo = w(f_lq, "lq"), w(f_osc, "osc"), w(f_adv, "advance")
+        sim.ctrl_contact, sim.ctrl_osc, sim.Simulator.AdvanceTo = w(f_lq, "lq"), w(f_osc, "osc"), w(f_adv, "advance")
         try:
             t0 = time.perf_counter()
             sim.run(P, c, steps=LL_STEPS)
             wall = time.perf_counter() - t0
         finally:
-            sim._contact_lq, sim._osc, sim.Simulator.AdvanceTo = f_lq, f_osc, f_adv
+            sim.ctrl_contact, sim.ctrl_osc, sim.Simulator.AdvanceTo = f_lq, f_osc, f_adv
         for key, v in calls.items():
             if v:
-                rows.append(dict(config=f"low-level {c}", component={"lq": "contact controller LQ solve",
-                                                                     "osc": "OSC torque computation",
+                rows.append(dict(config=f"low-level {c}", component={"lq": "contact controller (LQ solve)",
+                                                                     "osc": "OSC torque computation (incl. tip kinematics)",
                                                                      "advance": "physics plant AdvanceTo"}[key],
                                  **stats(v)))
         rows.append(dict(config=f"low-level {c}", component="wall time per simulated second", n=1,

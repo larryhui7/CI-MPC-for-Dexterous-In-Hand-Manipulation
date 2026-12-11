@@ -7,23 +7,34 @@ gravity, compliant point contact (Hunt-Crossley) with Coulomb friction, a damped
 object hinge, torque-limited joint actuators with reflected rotor inertia.
 Deviation from the paper: point contact instead of hydroelastic contact.
 
-Control loop (per MPC step of length h): read the state, solve CI-MPC, then run
-the low-level controller at ctrl_dt (100 Hz, paper) on the interpolated plan;
-the plant integrates at dt (1 kHz). Low-level controllers (CONTROLLERS):
-  pd         joint PD to the planned joints               ("Ours w/o ctrl")
-  ff_torque  pd + tau_ff = J^T F_plan                      ("FF+torque", Kurtz et al.)
-  ff_pos     pd to q_plan + tau_ff / k_p                    ("FF+pos", Kim et al.)
-  contact    compliance-based contact controller, Eqs. (6)-(19): LQ tracking of
-             planned joints and forces with measured (tactile) contact forces
-  osc        operational-space control of each fingertip contact point with
-             force feed-forward and null-space posture (explicit torques, 1 kHz)
-Joint PD (Eq. 19) is Drake's implicit PD on the actuators (stable at 1 kHz for
-stiff gains); osc applies explicit torques and has no actuator PD.
+Layout of this file
+  build()                         the Drake plant (actuators, implicit joint PD gains, contact)
+  contacts(), tip_geometry(),
+  gravity_comp()                  measurements used by the controllers
+  Low-level controllers           one function each (CONTROLLERS):
+    ctrl_pd         pd         joint PD to the planned joints              ("Ours w/o ctrl")
+    ctrl_ff_torque  ff_torque  pd + tau_ff = sum_f J_f^T F_plan_f          ("FF+torque", Kurtz et al.)
+    ctrl_ff_pos     ff_pos     pd to q_plan + tau_ff / k_p                  ("FF+pos", Kim et al.)
+    ctrl_contact    contact    compliance-based contact controller, Eqs. (6)-(19): LQ
+                               tracking of planned joints and forces with measured
+                               (tactile) contact forces
+    ctrl_osc        osc        operational-space control of each fingertip contact point
+                               with force feed-forward and null-space posture, explicit
+                               torques at 1 kHz
+  run()                           the closed loop, metrics()
+
+Control loop (per MPC step of length h): read the state, solve CI-MPC (taking no
+simulated time), then run the low-level controller at ctrl_dt (100 Hz, paper) on the
+interpolated first plan step; the plant integrates at dt (1 kHz). pd, ff_torque,
+ff_pos and contact output a joint target + feed-forward torque for Drake's implicit
+PD on the actuators (Eq. 19; stable at 1 kHz for stiff gains): the PD itself lives in
+the plant (build: PdControllerGains). osc applies explicit torques and has no actuator PD.
 """
 import numpy as np
 from scipy.linalg import expm
 from pydrake.all import (
-    AbstractValue, AddMultibodyPlant, CoulombFriction, DiagramBuilder, ExternallyAppliedSpatialForce,
+    AbstractValue, AddMultibodyPlant, CoulombFriction,
+    DiagramBuilder, ExternallyAppliedSpatialForce,
     JacobianWrtVariable, LeafSystem, SpatialForce,
     MultibodyPlantConfig, Parser, PdControllerGains, ProximityProperties, RigidTransform,
     Role, RoleAssign, RollPitchYaw, Simulator, SpatialInertia, SpatialVelocity, UnitInertia,
@@ -62,7 +73,9 @@ SIM = dict(
 )
 
 
-# ------------------------------ plant ----------------------------------------
+# =============================================================================
+# Plant
+# =============================================================================
 class _ObjectDamping(LeafSystem):
     """Linear viscous wrench on a free body: torque -b_rot w_WB, force -b_trans v_WBo (world)."""
 
@@ -112,6 +125,10 @@ def build(P, true=None):
     if plant.HasJointNamed(scene.OBJECT_JOINT, obj):
         plant.GetJointByName(scene.OBJECT_JOINT, obj).set_default_damping(
             tr.get("hinge_damping", P.cfg["hinge_damping"]))
+    # Joint PD (Eq. 19) used by pd, ff_torque, ff_pos and contact: Drake's implicit PD on
+    # each actuator, tau = kp (q_d - q) + kd (v_d - v) + u_ff, with (q_d, v_d) and u_ff set
+    # every controller tick in run(). kp: the planner's joint stiffness Kp (x kp_scale);
+    # kd: critical damping with the rotor inertia. osc (pd=False): no PD, explicit torques.
     kp = (tr["kp"] or P.cfg["Kp"]) * tr.get("kp_scale", 1.0)
     kd = tr["kd"] or 2 * np.sqrt(kp * tr["armature"])
     use_pd = tr.get("pd", True)
@@ -247,12 +264,75 @@ def gravity_comp(S):
     return -S["plant"].CalcGravityGeneralizedForces(S["pctx"])[S["v_hand"]]
 
 
-# ------------------------------ low-level controllers ------------------------
-def _contact_lq(S, cfg, geo, xi, xi_d, F_meas, xi_ref, F_ref, u_ref):
-    """Eqs. (6), (15)-(18): one LQ solve over cc_horizon steps (batch least
-    squares, exact discretization of the linear model (17), K_o omitted)."""
+# =============================================================================
+# Low-level controllers
+# =============================================================================
+
+class PlanRef:
+    """The plan at controller tick j of n_sub inside one MPC step."""
+
+    def __init__(self, X, F, j, n_sub, h):
+        nu = scene.NU
+        self.X, self.F, self.j, self.n_sub = X, F, j, n_sub
+        self.v = (X[1, :nu] - X[0, :nu]) / h
+        self.q = X[0, :nu] + (j + 1) / n_sub * (X[1, :nu] - X[0, :nu])
+
+
+class Measurement:
+    """What the low-level controller measures at a tick (state, tactile forces, kinematics)."""
+
+    def __init__(self, S, cfg, F_plan):
+        x = get_x(S)
+        self.q = x[:scene.NU]
+        self.v = S["plant"].GetVelocities(S["pctx"])[S["v_hand"]]
+        self.F, self.tau_obj, self.slip = contacts(S, cfg, x)
+        self.geo = tip_geometry(S, cfg, x)
+        self.tau_ff = sum(g["J"].T @ F_plan[f] for f, g in enumerate(self.geo))  # planned force as torque
+        self.gc = gravity_comp(S)
+
+
+# pd, ff_torque, ff_pos return (q_d, v_d, u_ff); Drake's PD then applies tau = kp (q_d - q) + kd (v_d - v) + u_ff.
+
+def ctrl_pd(S, cfg, ref, meas, state):
+    # target = planned joints and velocity; u_ff = gravity comp only, so the PD spring alone sets the grip
+    return ref.q, ref.v, meas.gc
+
+
+def ctrl_ff_torque(S, cfg, ref, meas, state):
+    # torques add up: PD + gravity comp + the planned contact force as joint torque (tau_ff = sum J^T F_plan)
+    return ref.q, ref.v, meas.gc + meas.tau_ff
+
+
+def ctrl_ff_pos(S, cfg, ref, meas, state):
+    # same force via the spring: dividing by kp turns tau_ff into an angle offset, kp (q_ref + tau_ff/kp - q)
+    # = kp (q_ref - q) + tau_ff; differs from ff_torque only because q_d is clipped to the joint limits in run()
+    # and Drake treats the spring implicitly (u_ff is held constant over the 1 ms step)
+    return ref.q + meas.tau_ff / S["kp"], ref.v, meas.gc
+
+
+def ctrl_contact(S, cfg, ref, meas, state):
+    """contact (paper Eqs. 6-19): LQ tracking of the planned joints and planned contact
+    forces using the measured (tactile) forces. One LQ solve over cc_horizon ticks
+    (batch least squares, exact discretization of the linear model (17), K_o omitted),
+    state [xi, xi_d, F], input u = d xi_d / dt. The first u is integrated into the PD
+    target xi_d (state["xi_d"], kept across MPC steps); returns (xi_d, u, gc + tau_ff)."""
     tr, nr, nf = S["tr"], scene.NU, len(scene.FINGERS)
     kp, kd = S["kp"], S["kd"]
+    X, j, n_sub = ref.X, ref.j, ref.n_sub
+    geo, xi, xi_d, F_meas, F_ref, u_ref = meas.geo, meas.q, state["xi_d"], meas.F, ref.F, ref.v
+    
+    # ---- joint references over the LQ horizon -----------------------------------
+    xi_ref = []
+    for i in range(tr["cc_horizon"]):
+        s = (j + 1 + i) / n_sub  # MPC steps after X[0]
+        if tr["cc_preview"]:  # follow the piecewise-linear plan into the next step(s)
+            seg = min(int(np.floor(s)), len(X) - 2)
+            frac = min(s - seg, 1.0)
+            xi_ref.append(X[seg, :nr] + frac * (X[seg + 1, :nr] - X[seg, :nr]))
+        else:                 # held at the end of the current step (paper setting here)
+            xi_ref.append(X[0, :nr] + min(s, 1.0) * (X[1, :nr] - X[0, :nr]))
+    
+    # ---- linear model of joints + PD target + contact forces, Eqs. (6), (15)-(17) ----
     J = np.zeros((3 * nf, nr))
     Kc = np.zeros((3 * nf, 3 * nf))
     for f, g in enumerate(geo):
@@ -268,6 +348,8 @@ def _contact_lq(S, cfg, geo, xi, xi_d, F_meas, xi_ref, F_ref, u_ref):
     B = np.vstack([np.eye(nr), np.eye(nr), Sf])                   # Eq. (17)
     E = expm(np.block([[A, B], [np.zeros((nr, n + nr))]]) * tr["ctrl_dt"])
     Ad, Bd = E[:n, :n], E[:n, n:]
+
+    # ---- LQ over the horizon as one least-squares problem, Eq. (18) ----------------
     H = tr["cc_horizon"]
     x0 = np.r_[xi, xi_d, F_meas.ravel()]
     # x_i = Phi_i x0 + sum_j Gam_ij u_j; cost sum_i |C x_i - y_i|_W + |u_i - u_ref|_R
@@ -287,70 +369,86 @@ def _contact_lq(S, cfg, geo, xi, xi_d, F_meas, xi_ref, F_ref, u_ref):
     rows.append(R)
     rhs.append(R @ np.tile(u_ref, H))
     U = np.linalg.lstsq(np.vstack(rows), np.concatenate(rhs), rcond=None)[0]
-    return U[:nr]
+    u = U[:nr]  # first input of the horizon
+
+    # ---- integrate into the PD target ------------------------------------------------
+    state["xi_d"] = state["xi_d"] + u * tr["ctrl_dt"]
+    return state["xi_d"], u, meas.gc + meas.tau_ff
 
 
-def _osc(S, cfg, geo, xi, v, xi_ref, v_ref, F_ref):
-    """Operational-space control of each fingertip contact point (4 joints, 3-D
-    task, 1-D null space): tau = J^T [Lambda (Kx e + Dx e_dot) + F_ff] + N^T tau_0."""
-    plant, tr = S["plant"], S["tr"]
-    Mfull = plant.CalcMassMatrix(S["pctx"])
-    Mh = Mfull[np.ix_(S["v_hand"], S["v_hand"])]
+def ctrl_osc(S, cfg, ref, i, n_dt):
+    """osc: explicit torques every 1 ms plant step (no actuator PD), each fingertip contact point driven
+    to the plan: tau = gc + J^T [Lambda (Kx e + Dx e_dot) + F_plan] + N^T tau_0."""
+    plant, tr, nu, X = S["plant"], S["tr"], scene.NU, ref.X
+    gc = gravity_comp(S)  # torque that holds the hand up against gravity
+    x = get_x(S)  # measured state [hand joints, obj]
+    xi, v = x[:nu], plant.GetVelocities(S["pctx"])[S["v_hand"]]  # measured hand joint angles and velocities
+
+    # planned joints at this plant step: linear between X[0] and X[1] (osc runs every 1 ms, not every 10 ms)
+    xi_ref = X[0, :nu] + min((ref.j + (i + 1) / n_dt) / ref.n_sub, 1.0) * (X[1, :nu] - X[0, :nu])
+    v_ref, F_ref = ref.v, ref.F  # planned joint velocity and planned contact force per finger
+    geo = tip_geometry(S, cfg, x)  # per finger: contact point p, its Jacobian J (3 x NU), phi, normal
+    Mh = plant.CalcMassMatrix(S["pctx"])[np.ix_(S["v_hand"], S["v_hand"])]  # hand joint-space mass matrix
+
+    # desired contact-point positions: put the hand at the planned joints in a scratch context
     sc = S["scratch"]
-    q_ref = plant.GetPositions(S["pctx"]).copy()
-    q_ref[S["x_to_q"][:scene.NU]] = xi_ref
-    plant.SetPositions(sc, q_ref)
-    w = tr["osc_omega"]
-    tau = np.zeros(scene.NU)
-    for f, g in enumerate(geo):
-        idx = slice(4 * f, 4 * f + 4)
-        J, Mi = g["J"][:, idx], Mh[idx, idx]
+    q_full = plant.GetPositions(S["pctx"]).copy()  # full plant q (hand + obj), obj stays as measured
+    q_full[S["x_to_q"][:nu]] = xi_ref  # replace the hand joints with the plan
+    plant.SetPositions(sc, q_full)
+    w = tr["osc_omega"]  # task-space bandwidth [rad/s]: stiffness w^2, damping 2w (critically damped)
+    tau = np.zeros(nu)
+
+    for f, g in enumerate(geo):  # each finger on its own: 4 joints, 3-D task (its contact point)
+        idx = slice(4 * f, 4 * f + 4)  # this finger's joints
+        J, Mi = g["J"][:, idx], Mh[idx, idx]  # 3x4 contact-point Jacobian, 4x4 finger mass matrix
         Minv = np.linalg.inv(Mi)
-        Lam = np.linalg.inv(J @ Minv @ J.T + 1e-9 * np.eye(3))
-        x_d = plant.CalcPointsPositions(sc, g["frame"], g["p_B"], plant.world_frame()).ravel()
-        e, e_dot = x_d - g["p"], J @ (v_ref[idx] - v[idx])
-        f_task = Lam @ (w * w * e + 2 * w * e_dot) + F_ref[f]
-        Jbar = Minv @ J.T @ Lam
-        Nt = np.eye(4) - J.T @ Jbar.T
+        Lam = np.linalg.inv(J @ Minv @ J.T + 1e-9 * np.eye(3))  # task-space inertia (how heavy the tip feels)
+        x_d = plant.CalcPointsPositions(sc, g["frame"], g["p_B"], plant.world_frame()).ravel()  # planned point
+        e, e_dot = x_d - g["p"], J @ (v_ref[idx] - v[idx])  # position and velocity error of the contact point
+        f_task = Lam @ (w * w * e + 2 * w * e_dot) + F_ref[f]  # task-space PD (scaled by Lam) + planned force
+        Jbar = Minv @ J.T @ Lam  # dynamically consistent pseudo-inverse of J
+        Nt = np.eye(4) - J.T @ Jbar.T  # null-space projector: torques that don't move the contact point
         tau0 = tr["osc_k_null"] * (xi_ref[idx] - xi[idx]) - 2 * np.sqrt(
-            tr["osc_k_null"] * tr["armature"]) * v[idx]
-        tau[idx] = J.T @ f_task + Nt @ tau0
-    return tau
+            tr["osc_k_null"] * tr["armature"]) * v[idx]  # null-space posture PD toward the planned joints
+        tau[idx] = J.T @ f_task + Nt @ tau0  # task force as joint torques + posture in the leftover 1 DOF
+    return gc + tau  # run() clips to the effort limits and applies it for this 1 ms plant step
 
 
-def _plan_point(X_ref, s, nu):
-    """Hand joints of the piecewise-linear plan X_ref at s MPC steps after X_ref[0]."""
-    seg = min(int(np.floor(s)), len(X_ref) - 2)
-    frac = min(s - seg, 1.0)
-    return X_ref[seg, :nu] + frac * (X_ref[seg + 1, :nu] - X_ref[seg, :nu])
+# =============================================================================
+# Closed loop: CI-MPC every h, low-level controller every ctrl_dt, plant every dt
+# =============================================================================
+def _observe(S, t, hist, delay, noise, rng):
+    """The state the planner is given: measured positions, optionally delayed / noisy."""
+    nu = scene.NU
+    x_obs = get_x(S).copy()
+    if delay > 0:
+        x_obs = next(xx for tt, xx in reversed(hist) if tt <= t - delay + 1e-9) \
+            if hist[0][0] <= t - delay + 1e-9 else hist[0][1].copy()
+    if noise is not None:
+        x_obs[:nu] += rng.normal(0, noise[0], nu)
+        x_obs[nu:] += rng.normal(0, noise[1], len(x_obs) - nu)
+    return x_obs
 
 
-# ------------------------------ closed loop ----------------------------------
 def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, noise=None,
         delay=0.0, disturbance=None, seed=0, q_r_ref=None, fine=False, U0=None, solver=None,
         stop=None, v0_object=None):
-    """Execute CI-MPC in the physics plant.
-
-    replan=True: closed-loop MPC (solve at every h from the measured state).
-    replan=False: open loop, track `plan` = dict(X, F) (states and per-finger
-    planned forces per planner step) without replanning.
-    noise = (sigma_hand [rad], sigma_object [rad or m]) added to the planner's
-    state; delay [s]: the planner sees the state of `delay` seconds ago;
-    disturbance = (t_start, t_end, torque [N m]) on the object hinge.
-    fine=True also logs the applied joint torque at the plant rate (fine_t, fine_tau);
-    the physics is unchanged (inputs are held over each controller period).
-    U0: initial control guess for the first solve (default zeros).
-    solver(P, x, U_init, cost, max_iter) -> (X, U, info): replaces box DDP (as lab.closed_loop).
-    stop(t, x) -> True ends the run after the current MPC step (e.g. once the object is lost).
-    v0_object: initial spatial velocity of a free object [w_x, w_y, w_z (rad/s), v_x, v_y, v_z (m/s)]
-    in the world frame (default: at rest; the planner never sees velocities)."""
+    """Execute CI-MPC in the physics plant with low-level controller `controller`
+    (CONTROLLERS). Per MPC step k (length h): observe the state, solve CI-MPC (or read
+    the open-loop plan), then run n_sub = h / ctrl_dt controller ticks on the plan's
+    first step X[0] -> X[1], each advancing the plant by ctrl_dt. The solve takes no
+    simulated time."""
+    assert controller in CONTROLLERS, controller
+    # looked up at call time, so a wrapped ctrl_* (e.g. exp 09 profiling) is the one used
+    ctrl = {"pd": ctrl_pd, "ff_torque": ctrl_ff_torque, "ff_pos": ctrl_ff_pos,
+            "contact": ctrl_contact, "osc": ctrl_osc}[controller]
     cfg = P.cfg
     S = build(P, {**(true or {}), "pd": controller != "osc"})  # osc: explicit torques only
     plant, tr = S["plant"], S["tr"]
     h, nu, nf = cfg["h"], scene.NU, len(scene.FINGERS)
     steps = steps or cfg["mpc_steps"]
-    n_sub = int(round(h / tr["ctrl_dt"]))
-    n_dt = int(round(tr["ctrl_dt"] / tr["dt"]))
+    n_sub = int(round(h / tr["ctrl_dt"]))   # controller ticks per MPC step
+    n_dt = int(round(tr["ctrl_dt"] / tr["dt"]))  # plant steps per controller tick
     rng = np.random.default_rng(seed)
     set_x(S, P.x0)
     if v0_object is not None:  # free body only: set after set_x (which zeroes all velocities)
@@ -359,7 +457,7 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
                                                          np.asarray(v0_object[3:], float)))
     q_r_ref = P.x0[:nu] if q_r_ref is None else q_r_ref
     U = np.zeros((cfg["N"], nu)) if U0 is None else np.array(U0, float)
-    xi_d = P.x0[:nu].copy()
+    state = dict(xi_d=P.x0[:nu].copy())  # controller memory (contact: its PD target xi_d)
     solve = solver or (lambda P_, x_, U_, cost_, it: mpc.mpc_solve(P_.m, x_, U_, cost_, P_.cfg, P_.q_lim, it))
     hist = []          # (t, x) for the observation delay
     fine_t, fine_tau = [], []
@@ -373,17 +471,24 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
     obj_v = None
     if plant.HasJointNamed(scene.OBJECT_JOINT, S["obj"]):
         obj_v = plant.GetJointByName(scene.OBJECT_JOINT, S["obj"]).velocity_start()
+
+    def advance(t_end, t0):
+        """Advance the plant to t_end (plant steps of dt from t0 when logging fine torques)."""
+        if fine:
+            for i in range(n_dt):
+                S["sim"].AdvanceTo(t0 + (i + 1) * tr["dt"])
+                fine_t.append(t0 + (i + 1) * tr["dt"])
+                fine_tau.append(net_port.Eval(S["pctx"]).copy())
+        else:
+            S["sim"].AdvanceTo(t_end)
+
     t = 0.0
     for k in range(steps):
+        # ---- 1. observe -----------------------------------------------------
         x = get_x(S)
         hist.append((t, x.copy()))
-        x_obs = x.copy()
-        if delay > 0:
-            x_obs = next(xx for tt, xx in reversed(hist) if tt <= t - delay + 1e-9) \
-                if hist[0][0] <= t - delay + 1e-9 else hist[0][1].copy()
-        if noise is not None:
-            x_obs[:nu] += rng.normal(0, noise[0], nu)
-            x_obs[nu:] += rng.normal(0, noise[1], len(x_obs) - nu)
+        x_obs = _observe(S, t, hist, delay, noise, rng)
+        # ---- 2. plan: CI-MPC from the observed state (or the given open-loop plan)
         if replan:
             cost = lab.make_cost(cfg, P.x0, k, q_r_ref)
             try:
@@ -396,7 +501,7 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
             except RuntimeError:
                 # The CQDC solver cannot start from the measured state (typically a
                 # penetration deeper than its barrier allows): keep executing the
-                # previous plan, shifted by one step.
+                # previous plan (and its planned forces), shifted by one step.
                 if k == 0:
                     raise
                 X = np.vstack([X[1:], X[-1:]])
@@ -413,71 +518,39 @@ def run(P, controller="contact", steps=None, true=None, replan=True, plan=None, 
                          ("phi_plan", phi_p), ("time", info["time"]), ("iters", info["iters"]),
                          ("fail", info["fail"])):
             M[key].append(val)
-        v_plan = (X_ref[1, :nu] - X_ref[0, :nu]) / h
         if k == 0:
-            xi_d = X_ref[0, :nu].copy()
+            state["xi_d"] = X_ref[0, :nu].copy()
+        # ---- 3. execute the first plan step with the low-level controller ----
         for j in range(n_sub):
-            s = (j + 1) / n_sub
-            xi_ref_now = X_ref[0, :nu] + s * (X_ref[1, :nu] - X_ref[0, :nu])
-            xn = get_x(S)
-            xi = xn[:nu]
-            v = plant.GetVelocities(S["pctx"])[S["v_hand"]]
-            F_meas, tau_obj, slip = contacts(S, cfg, xn)
-            geo = tip_geometry(S, cfg, xn)
-            tau_ff = sum(g["J"].T @ F_p[f] for f, g in enumerate(geo))
-            gc = gravity_comp(S)
-            if controller == "pd":
-                xd, vd, ff = xi_ref_now, v_plan, gc
-            elif controller == "ff_torque":
-                xd, vd, ff = xi_ref_now, v_plan, gc + tau_ff
-            elif controller == "ff_pos":
-                xd, vd, ff = xi_ref_now + tau_ff / S["kp"], v_plan, gc
-            elif controller == "contact":
-                if tr["cc_preview"]:  # follow the plan into the next step(s)
-                    refs = [_plan_point(X_ref, (j + 1 + i) / n_sub, nu) for i in range(tr["cc_horizon"])]
-                else:                 # held at the end of the current step (paper setting here)
-                    refs = [X_ref[0, :nu] + min((j + 1 + i) / n_sub, 1.0) * (X_ref[1, :nu] - X_ref[0, :nu])
-                            for i in range(tr["cc_horizon"])]
-                u_ll = _contact_lq(S, cfg, geo, xi, xi_d, F_meas, refs, F_p, v_plan)
-                xi_d = xi_d + u_ll * tr["ctrl_dt"]
-                xd, vd, ff = xi_d, u_ll, gc + tau_ff
+            ref = PlanRef(X_ref, F_p, j, n_sub, h)
+            meas = Measurement(S, cfg, F_p)
             gen = np.zeros(plant.num_velocities())
             if disturbance is not None and obj_v is not None and disturbance[0] <= t < disturbance[1]:
                 gen[obj_v] = disturbance[2]
             gen_port.FixValue(S["pctx"], gen)
-            if controller != "osc":  # implicit joint PD (Eq. 19) inside the plant
-                xd = np.clip(xd, *P.q_lim)
-                des_port.FixValue(S["pctx"], np.r_[xd, vd])
-                act_port.FixValue(S["pctx"], np.clip(ff, -S["effort"], S["effort"]))
-                if fine:
-                    for i in range(n_dt):
-                        S["sim"].AdvanceTo(t + (i + 1) * tr["dt"])
-                        fine_t.append(t + (i + 1) * tr["dt"])
-                        fine_tau.append(net_port.Eval(S["pctx"]).copy())
-                else:
-                    S["sim"].AdvanceTo(t + tr["ctrl_dt"])
-            else:  # explicit operational-space torques at the plant rate
+            if controller == "osc":  # explicit torques, recomputed at every plant step
                 for i in range(n_dt):
-                    xo = get_x(S)
-                    vo = plant.GetVelocities(S["pctx"])[S["v_hand"]]
-                    xr = X_ref[0, :nu] + min((j + (i + 1) / n_dt) / n_sub, 1.0) * (
-                        X_ref[1, :nu] - X_ref[0, :nu])
-                    ff = gravity_comp(S) + _osc(S, cfg, tip_geometry(S, cfg, xo), xo[:nu], vo, xr,
-                                                v_plan, F_p)
-                    act_port.FixValue(S["pctx"], np.clip(ff, -S["effort"], S["effort"]))
+                    tau = ctrl(S, cfg, ref, i, n_dt)
+                    act_port.FixValue(S["pctx"], np.clip(tau, -S["effort"], S["effort"]))
                     S["sim"].AdvanceTo(t + (i + 1) * tr["dt"])
                     if fine:
                         fine_t.append(t + (i + 1) * tr["dt"])
                         fine_tau.append(net_port.Eval(S["pctx"]).copy())
-                xd = xi_ref_now
+                xd = ref.q
+            else:  # target + feed-forward for the implicit joint PD (Eq. 19) inside the plant
+                xd, vd, tau = ctrl(S, cfg, ref, meas, state)
+                xd = np.clip(xd, *P.q_lim)
+                des_port.FixValue(S["pctx"], np.r_[xd, vd])
+                act_port.FixValue(S["pctx"], np.clip(tau, -S["effort"], S["effort"]))
+                advance(t + tr["ctrl_dt"], t)
             t += tr["ctrl_dt"]
             xa = get_x(S)
             hist.append((t, xa.copy()))  # 100 Hz history, so delays resolve to ctrl_dt, not h
-            ff = plant.get_net_actuation_output_port().Eval(S["pctx"]).copy()  # applied torque (actuator = HAND_JOINTS order)
+            tau_applied = net_port.Eval(S["pctx"]).copy()  # applied torque (actuator = HAND_JOINTS order)
             for key, val in (("t", t), ("x", xa), ("xi_d", xd),
-                             ("F", F_meas), ("tau_obj", tau_obj), ("phi", [g["phi"] for g in geo]),
-                             ("slip", slip.mean() if len(slip) else np.nan),
-                             ("qdot", np.abs(v).mean()), ("tau_cmd", ff), ("tau_ff", tau_ff)):
+                             ("F", meas.F), ("tau_obj", meas.tau_obj), ("phi", [g["phi"] for g in meas.geo]),
+                             ("slip", meas.slip.mean() if len(meas.slip) else np.nan),
+                             ("qdot", np.abs(meas.v).mean()), ("tau_cmd", tau_applied), ("tau_ff", meas.tau_ff)):
                 L[key].append(val)
         if stop is not None and stop(t, get_x(S)):
             steps = k + 1

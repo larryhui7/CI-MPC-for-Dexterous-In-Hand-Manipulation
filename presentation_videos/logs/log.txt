@@ -1,0 +1,90 @@
+Traceback (most recent call last):
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/make.py", line 75, in run
+    P = lab.setup(cfg)
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/../core/lab.py", line 90, in setup
+    x0 = scene.initial_grasp(s, cfg)
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/../core/scene.py", line 632, in initial_grasp
+    assert np.linalg.norm(sol.fun[:3]) < 1e-6, \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: grasp IK failed for finger 1: [-2.77555756e-15 -3.00000000e-02  7.57727214e-15]
+FAILED dg3fm rod_rotz_horizontal AssertionError: grasp IK failed for finger 1: [-2.77555756e-15 -3.00000000e-02  7.57727214e-15]
+Traceback (most recent call last):
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/make.py", line 76, in run
+    log = lab.closed_loop(P, steps, log_pred=False)
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/../core/lab.py", line 210, in closed_loop
+    X, U, info = solver(P, x_obs, U, cost, it_first if k == 0 else it_mpc)
+                 ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/../core/lab.py", line 195, in <lambda>
+    solver = solver or (lambda P_, x_, U_, cost_, it: mpc.mpc_solve(P_.m, x_, U_, cost_, P_.cfg,
+                                                      ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                                     P_.q_lim, it))
+                                                                     ^^^^^^^^^^^^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/../core/mpc.py", line 232, in mpc_solve
+    X, U, info = box_ddp(m, x, U_warm, cost, cfg, q_lim, max_iter)
+                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/../core/mpc.py", line 165, in box_ddp
+    X, U, J = rollout(m, x0, U0, cost, cfg, q_lim)  # nominal trajectory, Tassa Eq. (1)
+              ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/../core/mpc.py", line 67, in rollout
+    X[i + 1] = ccp.step(m, X[i], U[i])  # Tassa et. al. Eq.(7c)
+               ~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/../core/ccp.py", line 69, in step
+    x_next = m.sim.calc_dynamics(q, q_cmd, p)[m.perm]  # solve Eq. (2), back to x order
+             ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: Phase 1 cannot find a feasible solution. s = 0.0254683
+
+FAILED allegro sphere_supported RuntimeError: Phase 1 cannot find a feasible solution. s = 0.0254683
+
+done dg3fm sphere_rotz rotation 362 deg (100% of commanded), re-grasps per finger (min) 2, mean solve 418 ms
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+done allegro sphere_rotz rotation 362 deg (100% of commanded), re-grasps per finger (min) 0, mean solve 695 ms
+done dg3fm sphere_supported rotation 160 deg (96% of commanded), re-grasps per finger (min) 0, mean solve 1151 ms
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+done allegro rod_rotz_vertical rotation 198 deg (55% of commanded), re-grasps per finger (min) 1, mean solve 2743 ms
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+done allegro rod_rotz_horizontal rotation 362 deg (100% of commanded), re-grasps per finger (min) 0, mean solve 3431 ms
+done dg3fm valve_rotz rotation 362 deg (100% of commanded), re-grasps per finger (min) 4, mean solve 3573 ms
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/base_link.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_0.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_1.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_2.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_3.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_12.0_right.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_13.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_14.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.2, 0.2, 0.2, 1]ᵀ
+WARNING:drake:warning: The mesh /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/models/allegro/meshes/link_15.0_tip.obj has its own materials, but material properties have been defined as well. They will be ignored: ('phong', 'diffuse') = [0.9, 0.9, 0.9, 1]ᵀ
+done dg3fm rod_rotz_vertical rotation 362 deg (100% of commanded), re-grasps per finger (min) 1, mean solve 4383 ms
+done allegro valve_rotz rotation 367 deg (100% of commanded), re-grasps per finger (min) 1, mean solve 2193 ms
+saved /Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/presentation_videos/summary.csv

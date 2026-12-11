@@ -289,7 +289,7 @@ def config_snapshot(P):
     c = P.cfg
     keys = ["kappa", "h", "N", "u_max", "w_obj", "w_posture", "w_posture_terminal_scale", "w_u", "Kp",
             "hinge_damping", "contact_detection_tolerance", "mu", "obj_mass", "obj_radius", "max_iter_first",
-            "max_iter_mpc", "mu_init", "tol_step", "tol_rel_cost", "use_mosek", "contact_phi"]
+            "max_iter_mpc", "mu_init", "tol_step", "tol_rel_cost", "contact_phi"]
     snap = {k: (np.asarray(c[k]).tolist() if isinstance(c[k], np.ndarray) else c[k]) for k in keys}
     snap["q_lim"] = [np.asarray(v).tolist() for v in P.q_lim]
     return snap
