@@ -1,0 +1,11 @@
+26 PD failures on feasible transitions
+pd_sq0.5 [0, 26]
+pd_sq0.5_ramp300 [0, 26]
+pd_sq1.0 [0, 26]
+pd_sq1.0_ramp300 [2, 26]
+pd_sq2.0 [14, 26]
+pd_sq2.0_ramp300 [18, 26]
+pd_sq3.0 [17, 26]
+pd_sq3.0_ramp300 [18, 26]
+pd_sq4.0 [15, 26]
+pd_sq4.0_ramp300 [17, 26]
