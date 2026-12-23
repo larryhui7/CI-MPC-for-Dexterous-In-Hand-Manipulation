@@ -1,0 +1,3 @@
+230 feasible transitions
+23920 trials
+errors: 0

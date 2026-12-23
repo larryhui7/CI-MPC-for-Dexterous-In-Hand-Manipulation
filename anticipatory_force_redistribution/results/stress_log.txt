@@ -1,0 +1,3 @@
+45 transitions x 12 conditions
+8100 trials
+errors: 0

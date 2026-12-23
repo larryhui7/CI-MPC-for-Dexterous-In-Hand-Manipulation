@@ -1,0 +1,242 @@
+=== Experiment A (see results/ident/ident_log.txt) ===
+cond         K     tau_fo[ms] d[ms]  wn[rad/s] zeta  rise[ms] settle5%[ms] overshoot bw[Hz]  VAF(test) fopdt/sopdt/static  coupling: thumb+2N -> others dN, obj acc
+base          0.99     1.1    1.9       343  0.29     4.0     22.5       0.43     79.5   0.976/0.986/0.938   [-0.05, 0.09, 0.4, 0.65] 0.69 m/s^2
+rate1k        0.99     2.2    1.1       487  0.76     5.0      6.5       0.04     71.8   0.997/0.997/0.956   [-0.05, 0.09, 0.4, 0.65] 0.56 m/s^2
+kf0           0.99     3.5    1.2       398  0.90     8.0      9.5       0.02     47.5   0.993/0.994/0.928   [-0.07, 0.11, 0.39, 0.64] 0.46 m/s^2
+kf2          UNSTABLE: the zero-input hold itself drops the ball (75 ms after t_p); no fit
+effort0.7     0.99     1.1    1.9       343  0.29     4.0     22.5       0.43     79.5   0.976/0.986/0.938   [-0.05, 0.09, 0.4, 0.65] 0.69 m/s^2
+mass0.25      0.99     1.5    1.2       347  0.30     4.0     30.5       0.42     80.5   0.980/0.989/0.946   [-0.21, 0.08, 0.11, 0.66] 1.29 m/s^2
+mu0.5         0.99     1.4    1.2       360  0.32     4.0     21.5       0.38     82.4   0.982/0.988/0.948   [-0.05, 0.23, 0.5, 0.98] 0.69 m/s^2
+k1e4          0.98     4.4    1.2       369  1.00     9.0     12.5       0.01     38.0   0.990/0.990/0.911   [-0.05, 0.08, 0.4, 0.63] 0.71 m/s^2
+lag20ms       0.99    11.1    4.3       134  0.95    23.0     32.5       0.00     14.9   0.996/0.997/0.761   [-0.04, 0.09, 0.41, 0.66] 0.19 m/s^2
+delay10ms     0.99     1.5   12.3       158  0.21     4.0     74.5       0.51     38.0   0.938/0.979/0.745   [-0.04, 0.09, 0.42, 0.67] 0.69 m/s^2
+pd            0.67     2.0    1.2       549  0.77     5.0      5.5       0.04     80.1   0.998/0.999/0.961   [-0.04, 0.22, 0.28, 0.48] 0.46 m/s^2   qstep: 4.82 N per 0.5 mm, tau 0.6 ms
+pd_effort0.7  0.50     2.0    1.1       526  0.74     3.0     30.5       0.26     79.5   0.977/0.977/0.945   [-0.07, 0.23, 0.18, 0.48] 0.46 m/s^2   qstep: 4.06 N per 0.5 mm, tau 0.6 ms
+
+=== Experiment B: reactive controllers on every (mass, mu, effort, finger), T_prep = 0 ===
+trials 1875, solver/sim errors 0
+A_pd        baseline 4-finger hold: 71/75 = 94.7 % [87.1, 97.9]
+B_ffr       baseline 4-finger hold: 72/75 = 96.0 % [88.9, 98.6]
+C_gc        baseline 4-finger hold: 72/75 = 96.0 % [88.9, 98.6]
+C_gc_sense  baseline 4-finger hold: 72/75 = 96.0 % [88.9, 98.6]
+D_gc_1k     baseline 4-finger hold: 72/75 = 96.0 % [88.9, 98.6]
+success by end-state static class (class measured at t_p on the controller's own grasp):
+  A_pd        strict: 185/204 = 90.7 % [85.9, 94.0]; small: 16/21 = 76.2 % [54.9, 89.4]; marginal: 5/8 = 62.5 % [30.6, 86.3]; infeasible: 1/51 = 2.0 % [0.3, 10.3]; start_fails: 0/16 = 0.0 % [0.0, 19.4]
+  B_ffr       strict: 204/204 = 100.0 % [98.2, 100.0]; small: 21/21 = 100.0 % [84.5, 100.0]; marginal: 6/8 = 75.0 % [40.9, 92.9]; infeasible: 3/55 = 5.5 % [1.9, 14.9]; start_fails: 0/12 = 0.0 % [0.0, 24.3]
+  C_gc        strict: 204/204 = 100.0 % [98.2, 100.0]; small: 21/21 = 100.0 % [84.5, 100.0]; marginal: 5/5 = 100.0 % [56.6, 100.0]; infeasible: 2/58 = 3.4 % [1.0, 11.7]; start_fails: 0/12 = 0.0 % [0.0, 24.3]
+  C_gc_sense  strict: 204/204 = 100.0 % [98.2, 100.0]; small: 21/21 = 100.0 % [84.5, 100.0]; marginal: 5/5 = 100.0 % [56.6, 100.0]; infeasible: 2/58 = 3.4 % [1.0, 11.7]; start_fails: 0/12 = 0.0 % [0.0, 24.3]
+  D_gc_1k     strict: 204/204 = 100.0 % [98.2, 100.0]; small: 21/21 = 100.0 % [84.5, 100.0]; marginal: 6/6 = 100.0 % [61.0, 100.0]; infeasible: 3/57 = 5.3 % [1.8, 14.4]; start_fails: 0/12 = 0.0 % [0.0, 24.3]
+transients on statically feasible transitions that succeeded (median [95 % CI]):
+  A_pd        n=206 dev_post 0.418 [0.393, 0.444] mm, v_max 32.3 [30, 34] mm/s, p95 v_max 47.8 mm/s, slip 0.326 [0.312, 0.341] mm, phys. release after 4 [4, 4] ms
+  B_ffr       n=231 dev_post 0.401 [0.379, 0.422] mm, v_max 27.9 [26.2, 30] mm/s, p95 v_max 49.4 mm/s, slip 0.332 [0.321, 0.344] mm, phys. release after 4 [4, 4] ms
+  C_gc        n=230 dev_post 0.0859 [0.0801, 0.11] mm, v_max 6.02 [4.93, 7.31] mm/s, p95 v_max 39.2 mm/s, slip 0.252 [0.235, 0.275] mm, phys. release after 4 [3, 4] ms
+  C_gc_sense  n=230 dev_post 0.0859 [0.0801, 0.11] mm, v_max 6.02 [4.93, 7.31] mm/s, p95 v_max 39.2 mm/s, slip 0.252 [0.235, 0.275] mm, phys. release after 4 [3, 4] ms
+  D_gc_1k     n=231 dev_post 0.0747 [0.0723, 0.0874] mm, v_max 3.17 [2.61, 4.46] mm/s, p95 v_max 25.2 mm/s, slip 0.252 [0.243, 0.263] mm, phys. release after 4 [3, 4] ms
+  Spearman rho of C_gc peak object speed with:
+    released_force           rho +0.72 (p 1e-37)
+    released_force_over_m    rho +0.49 (p 4e-15)
+    load_margin_keep         rho -0.33 (p 2e-07)
+    mu_star_keep             rho +0.58 (p 4e-22)
+    mass                     rho +0.22 (p 0.001)
+    mu                       rho -0.09 (p 0.2)
+    effort                   rho +0.22 (p 0.0008)
+    sat_frac                 rho -0.21 (p 0.001)
+  Prop. 4 with tau + d = 8.0 ms (A: base fit + 5 ms mean ZOH): Spearman rho 0.49, measured/predicted v_max median 0.14 (IQR 0.06-0.29); bound violated in 6 % of trials
+  A_pd failures on feasible transitions: 27; by finger {'thumb': 13, 'ring': 10, 'index': 2, 'middle': 2}; dropped 25
+
+=== Experiment C: anticipation ablation on statically feasible transitions ===
+trials 23920, errors 0
+success rate and transients per controller/schedule vs preparation time T_prep:
+  ffr_ramp  T=    5 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  26.58 mm/s  dev_post med 0.397 mm  min fc margin med 0.342  LP fallbacks 17
+  ffr_ramp  T=   10 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  26.58 mm/s  dev_post med 0.397 mm  min fc margin med 0.342  LP fallbacks 17
+  ffr_ramp  T=   20 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  20.01 mm/s  dev_post med 0.389 mm  min fc margin med 0.365  LP fallbacks 17
+  ffr_ramp  T=   30 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  14.82 mm/s  dev_post med 0.381 mm  min fc margin med 0.370  LP fallbacks 16
+  ffr_ramp  T=   50 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  10.97 mm/s  dev_post med 0.370 mm  min fc margin med 0.373  LP fallbacks 17
+  ffr_ramp  T=   75 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med   7.18 mm/s  dev_post med 0.368 mm  min fc margin med 0.384  LP fallbacks 17
+  ffr_ramp  T=  100 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med   6.02 mm/s  dev_post med 0.367 mm  min fc margin med 0.384  LP fallbacks 17
+  ffr_ramp  T=  150 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med   4.27 mm/s  dev_post med 0.365 mm  min fc margin med 0.391  LP fallbacks 17
+  ffr_ramp  T=  200 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med   3.47 mm/s  dev_post med 0.365 mm  min fc margin med 0.394  LP fallbacks 17
+  ffr_ramp  T=  300 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med   2.33 mm/s  dev_post med 0.363 mm  min fc margin med 0.397  LP fallbacks 17
+  ffr_wait  T=    0 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.88 mm/s  dev_post med 0.399 mm  min fc margin med 0.366  LP fallbacks 17
+  ffr_wait  T=    5 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.99 mm/s  dev_post med 0.399 mm  min fc margin med 0.362  LP fallbacks 17
+  ffr_wait  T=   10 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.99 mm/s  dev_post med 0.399 mm  min fc margin med 0.362  LP fallbacks 17
+  ffr_wait  T=   20 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.85 mm/s  dev_post med 0.399 mm  min fc margin med 0.362  LP fallbacks 17
+  ffr_wait  T=   30 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.97 mm/s  dev_post med 0.398 mm  min fc margin med 0.362  LP fallbacks 17
+  ffr_wait  T=   50 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.95 mm/s  dev_post med 0.398 mm  min fc margin med 0.361  LP fallbacks 17
+  ffr_wait  T=   75 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.79 mm/s  dev_post med 0.397 mm  min fc margin med 0.361  LP fallbacks 17
+  ffr_wait  T=  100 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.77 mm/s  dev_post med 0.397 mm  min fc margin med 0.361  LP fallbacks 17
+  ffr_wait  T=  150 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.86 mm/s  dev_post med 0.397 mm  min fc margin med 0.361  LP fallbacks 17
+  ffr_wait  T=  200 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.68 mm/s  dev_post med 0.395 mm  min fc margin med 0.361  LP fallbacks 17
+  ffr_wait  T=  300 ms  229/230 = 99.6 % [97.6, 99.9]    v_max med  27.58 mm/s  dev_post med 0.395 mm  min fc margin med 0.361  LP fallbacks 17
+  gc1k_opt  T=    5 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   2.95 mm/s  dev_post med 0.075 mm  min fc margin med 0.115  LP fallbacks 0
+  gc1k_opt  T=   10 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   2.36 mm/s  dev_post med 0.075 mm  min fc margin med 0.206  LP fallbacks 0
+  gc1k_opt  T=   20 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.54 mm/s  dev_post med 0.076 mm  min fc margin med 0.256  LP fallbacks 0
+  gc1k_opt  T=   30 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.14 mm/s  dev_post med 0.076 mm  min fc margin med 0.289  LP fallbacks 0
+  gc1k_opt  T=   50 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.93 mm/s  dev_post med 0.078 mm  min fc margin med 0.308  LP fallbacks 0
+  gc1k_opt  T=   75 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.77 mm/s  dev_post med 0.079 mm  min fc margin med 0.312  LP fallbacks 0
+  gc1k_opt  T=  100 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.75 mm/s  dev_post med 0.081 mm  min fc margin med 0.322  LP fallbacks 0
+  gc1k_opt  T=  150 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.74 mm/s  dev_post med 0.083 mm  min fc margin med 0.327  LP fallbacks 0
+  gc1k_opt  T=  200 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.64 mm/s  dev_post med 0.086 mm  min fc margin med 0.326  LP fallbacks 0
+  gc1k_opt  T=  300 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.64 mm/s  dev_post med 0.093 mm  min fc margin med 0.334  LP fallbacks 0
+  gc1k_ramp T=    5 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   2.93 mm/s  dev_post med 0.075 mm  min fc margin med 0.158  LP fallbacks 0
+  gc1k_ramp T=   10 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   2.02 mm/s  dev_post med 0.075 mm  min fc margin med 0.256  LP fallbacks 0
+  gc1k_ramp T=   20 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.24 mm/s  dev_post med 0.076 mm  min fc margin med 0.295  LP fallbacks 0
+  gc1k_ramp T=   30 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.88 mm/s  dev_post med 0.077 mm  min fc margin med 0.306  LP fallbacks 0
+  gc1k_ramp T=   50 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.69 mm/s  dev_post med 0.078 mm  min fc margin med 0.339  LP fallbacks 0
+  gc1k_ramp T=   75 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.57 mm/s  dev_post med 0.079 mm  min fc margin med 0.339  LP fallbacks 0
+  gc1k_ramp T=  100 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.51 mm/s  dev_post med 0.081 mm  min fc margin med 0.339  LP fallbacks 0
+  gc1k_ramp T=  150 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.45 mm/s  dev_post med 0.084 mm  min fc margin med 0.344  LP fallbacks 0
+  gc1k_ramp T=  200 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.42 mm/s  dev_post med 0.087 mm  min fc margin med 0.346  LP fallbacks 0
+  gc1k_ramp T=  300 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.32 mm/s  dev_post med 0.093 mm  min fc margin med 0.357  LP fallbacks 0
+  gc1k_react T=    0 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.15 mm/s  dev_post med 0.075 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=    5 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.15 mm/s  dev_post med 0.075 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=   10 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.14 mm/s  dev_post med 0.075 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=   20 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.14 mm/s  dev_post med 0.076 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=   30 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.13 mm/s  dev_post med 0.076 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=   50 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.20 mm/s  dev_post med 0.077 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=   75 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.07 mm/s  dev_post med 0.079 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=  100 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.11 mm/s  dev_post med 0.081 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=  150 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.10 mm/s  dev_post med 0.084 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=  200 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.09 mm/s  dev_post med 0.086 mm  min fc margin med 0.001  LP fallbacks 0
+  gc1k_react T=  300 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.07 mm/s  dev_post med 0.092 mm  min fc margin med 0.001  LP fallbacks 0
+  gc_opt    T=    5 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.22 mm/s  dev_post med 0.089 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_opt    T=   10 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.22 mm/s  dev_post med 0.089 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_opt    T=   20 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   3.06 mm/s  dev_post med 0.085 mm  min fc margin med 0.008  LP fallbacks 0
+  gc_opt    T=   30 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   2.60 mm/s  dev_post med 0.086 mm  min fc margin med 0.042  LP fallbacks 0
+  gc_opt    T=   50 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   2.16 mm/s  dev_post med 0.087 mm  min fc margin med 0.128  LP fallbacks 0
+  gc_opt    T=   75 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.66 mm/s  dev_post med 0.088 mm  min fc margin med 0.195  LP fallbacks 0
+  gc_opt    T=  100 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.46 mm/s  dev_post med 0.088 mm  min fc margin med 0.208  LP fallbacks 0
+  gc_opt    T=  150 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.26 mm/s  dev_post med 0.090 mm  min fc margin med 0.261  LP fallbacks 0
+  gc_opt    T=  200 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.15 mm/s  dev_post med 0.093 mm  min fc margin med 0.287  LP fallbacks 0
+  gc_opt    T=  300 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.93 mm/s  dev_post med 0.095 mm  min fc margin med 0.307  LP fallbacks 0
+  gc_ramp   T=    5 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.28 mm/s  dev_post med 0.089 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_ramp   T=   10 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.28 mm/s  dev_post med 0.089 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_ramp   T=   20 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   2.55 mm/s  dev_post med 0.085 mm  min fc margin med 0.005  LP fallbacks 0
+  gc_ramp   T=   30 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.92 mm/s  dev_post med 0.085 mm  min fc margin med 0.051  LP fallbacks 0
+  gc_ramp   T=   50 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   1.28 mm/s  dev_post med 0.086 mm  min fc margin med 0.172  LP fallbacks 0
+  gc_ramp   T=   75 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.88 mm/s  dev_post med 0.087 mm  min fc margin med 0.254  LP fallbacks 0
+  gc_ramp   T=  100 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.80 mm/s  dev_post med 0.088 mm  min fc margin med 0.265  LP fallbacks 0
+  gc_ramp   T=  150 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.70 mm/s  dev_post med 0.090 mm  min fc margin med 0.299  LP fallbacks 0
+  gc_ramp   T=  200 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.66 mm/s  dev_post med 0.093 mm  min fc margin med 0.308  LP fallbacks 0
+  gc_ramp   T=  300 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   0.62 mm/s  dev_post med 0.097 mm  min fc margin med 0.336  LP fallbacks 0
+  gc_react  T=    0 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.02 mm/s  dev_post med 0.086 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=    5 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.28 mm/s  dev_post med 0.089 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=   10 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.28 mm/s  dev_post med 0.089 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=   20 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.27 mm/s  dev_post med 0.089 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=   30 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.27 mm/s  dev_post med 0.092 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=   50 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.27 mm/s  dev_post med 0.093 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=   75 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.26 mm/s  dev_post med 0.094 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=  100 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.26 mm/s  dev_post med 0.094 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=  150 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.26 mm/s  dev_post med 0.094 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=  200 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.21 mm/s  dev_post med 0.095 mm  min fc margin med 0.000  LP fallbacks 0
+  gc_react  T=  300 ms  230/230 = 100.0 % [98.4, 100.0]  v_max med   6.21 mm/s  dev_post med 0.099 mm  min fc margin med 0.000  LP fallbacks 0
+  pd_ramp   T=    5 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  28.91 mm/s  dev_post med 0.414 mm  min fc margin med 0.300  LP fallbacks 0
+  pd_ramp   T=   10 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  28.91 mm/s  dev_post med 0.414 mm  min fc margin med 0.300  LP fallbacks 0
+  pd_ramp   T=   20 ms  206/230 = 89.6 % [84.9, 92.9]    v_max med  21.34 mm/s  dev_post med 0.405 mm  min fc margin med 0.302  LP fallbacks 0
+  pd_ramp   T=   30 ms  206/230 = 89.6 % [84.9, 92.9]    v_max med  15.52 mm/s  dev_post med 0.396 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_ramp   T=   50 ms  206/230 = 89.6 % [84.9, 92.9]    v_max med  11.29 mm/s  dev_post med 0.391 mm  min fc margin med 0.310  LP fallbacks 0
+  pd_ramp   T=   75 ms  206/230 = 89.6 % [84.9, 92.9]    v_max med   7.19 mm/s  dev_post med 0.387 mm  min fc margin med 0.312  LP fallbacks 0
+  pd_ramp   T=  100 ms  206/230 = 89.6 % [84.9, 92.9]    v_max med   5.71 mm/s  dev_post med 0.386 mm  min fc margin med 0.312  LP fallbacks 0
+  pd_ramp   T=  150 ms  206/230 = 89.6 % [84.9, 92.9]    v_max med   3.81 mm/s  dev_post med 0.385 mm  min fc margin med 0.312  LP fallbacks 0
+  pd_ramp   T=  200 ms  206/230 = 89.6 % [84.9, 92.9]    v_max med   2.86 mm/s  dev_post med 0.384 mm  min fc margin med 0.313  LP fallbacks 0
+  pd_ramp   T=  300 ms  206/230 = 89.6 % [84.9, 92.9]    v_max med   1.86 mm/s  dev_post med 0.382 mm  min fc margin med 0.316  LP fallbacks 0
+  pd_wait   T=    0 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.25 mm/s  dev_post med 0.417 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=    5 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.24 mm/s  dev_post med 0.416 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=   10 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.24 mm/s  dev_post med 0.416 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=   20 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.23 mm/s  dev_post med 0.416 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=   30 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.21 mm/s  dev_post med 0.416 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=   50 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.19 mm/s  dev_post med 0.415 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=   75 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.15 mm/s  dev_post med 0.414 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=  100 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.12 mm/s  dev_post med 0.413 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=  150 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.06 mm/s  dev_post med 0.411 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=  200 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  32.00 mm/s  dev_post med 0.409 mm  min fc margin med 0.309  LP fallbacks 0
+  pd_wait   T=  300 ms  204/230 = 88.7 % [84.0, 92.2]    v_max med  31.88 mm/s  dev_post med 0.405 mm  min fc margin med 0.310  LP fallbacks 0
+matched (same transition) paired differences, median [bootstrap 95 % CI]:
+  T=  10 ms gc_ramp  - gc_react: success +0/-0 of 230; Δv_max 0 [0, 0] mm/s
+  T=  10 ms gc_opt   - gc_react: success +0/-0 of 230; Δv_max 0 [-1.3e-15, 0] mm/s
+  T=  10 ms gc_opt   - gc_ramp : success +0/-0 of 230; Δv_max 0 [-1.3e-15, 0] mm/s
+  T=  10 ms gc1k_ramp - gc1k_react: success +0/-0 of 230; Δv_max -0.94 [-1.21, -0.78] mm/s
+  T=  10 ms gc1k_opt - gc1k_react: success +0/-0 of 230; Δv_max -0.781 [-0.993, -0.709] mm/s
+  T=  10 ms gc1k_opt - gc1k_ramp: success +0/-0 of 230; Δv_max 0.0213 [0.00738, 0.0474] mm/s
+  T=  10 ms pd_ramp  - pd_wait : success +0/-0 of 230; Δv_max -3.15 [-3.43, -2.89] mm/s
+  T=  10 ms ffr_ramp - ffr_wait: success +0/-0 of 230; Δv_max -2.47 [-2.77, -2] mm/s
+  T=  50 ms gc_ramp  - gc_react: success +0/-0 of 230; Δv_max -3.91 [-4.87, -2.79] mm/s
+  T=  50 ms gc_opt   - gc_react: success +0/-0 of 230; Δv_max -2.61 [-3.45, -1.62] mm/s
+  T=  50 ms gc_opt   - gc_ramp : success +0/-0 of 230; Δv_max 0.0494 [0.000209, 0.248] mm/s
+  T=  50 ms gc1k_ramp - gc1k_react: success +0/-0 of 230; Δv_max -2.32 [-3.37, -1.93] mm/s
+  T=  50 ms gc1k_opt - gc1k_react: success +0/-0 of 230; Δv_max -1.78 [-2.23, -1.37] mm/s
+  T=  50 ms gc1k_opt - gc1k_ramp: success +0/-0 of 230; Δv_max 0.0538 [0.0125, 0.152] mm/s
+  T=  50 ms pd_ramp  - pd_wait : success +2/-0 of 230; Δv_max -18.4 [-19.9, -17.9] mm/s
+  T=  50 ms ffr_ramp - ffr_wait: success +0/-0 of 230; Δv_max -17.1 [-17.4, -16.3] mm/s
+  T= 100 ms gc_ramp  - gc_react: success +0/-0 of 230; Δv_max -4.29 [-5.22, -2.99] mm/s
+  T= 100 ms gc_opt   - gc_react: success +0/-0 of 230; Δv_max -2.32 [-3.4, -1.83] mm/s
+  T= 100 ms gc_opt   - gc_ramp : success +0/-0 of 230; Δv_max 0.0192 [-1.73e-15, 0.0646] mm/s
+  T= 100 ms gc1k_ramp - gc1k_react: success +0/-0 of 230; Δv_max -2.43 [-3.49, -2.03] mm/s
+  T= 100 ms gc1k_opt - gc1k_react: success +0/-0 of 230; Δv_max -1.96 [-2.37, -1.44] mm/s
+  T= 100 ms gc1k_opt - gc1k_ramp: success +0/-0 of 230; Δv_max 0.0483 [0.00959, 0.135] mm/s
+  T= 100 ms pd_ramp  - pd_wait : success +2/-0 of 230; Δv_max -24.9 [-26.2, -23.8] mm/s
+  T= 100 ms ffr_ramp - ffr_wait: success +0/-0 of 230; Δv_max -21 [-22.9, -20.4] mm/s
+  T= 300 ms gc_ramp  - gc_react: success +0/-0 of 230; Δv_max -4.5 [-5.58, -3.1] mm/s
+  T= 300 ms gc_opt   - gc_react: success +0/-0 of 230; Δv_max -2.09 [-3.72, -1.62] mm/s
+  T= 300 ms gc_opt   - gc_ramp : success +0/-0 of 230; Δv_max -1.73e-15 [-0.00951, 0] mm/s
+  T= 300 ms gc1k_ramp - gc1k_react: success +0/-0 of 230; Δv_max -2.49 [-3.63, -2.17] mm/s
+  T= 300 ms gc1k_opt - gc1k_react: success +0/-0 of 230; Δv_max -1.77 [-2.44, -1.41] mm/s
+  T= 300 ms gc1k_opt - gc1k_ramp: success +0/-0 of 230; Δv_max 0.0356 [0, 0.0941] mm/s
+  T= 300 ms pd_ramp  - pd_wait : success +2/-0 of 230; Δv_max -29.7 [-31.7, -27.8] mm/s
+  T= 300 ms ffr_ramp - ffr_wait: success +0/-0 of 230; Δv_max -24.8 [-26.6, -23.1] mm/s
+  waiting alone, gc_react T=50 ms minus T=0: Δv_max -0.00488 [-0.0112, 0.00222] mm/s
+  waiting alone, gc_react T=300 ms minus T=0: Δv_max -0.00914 [-0.0382, 0.0183] mm/s
+  waiting alone, gc1k_react T=50 ms minus T=0: Δv_max -0.0162 [-0.0186, -0.0079] mm/s
+  waiting alone, gc1k_react T=300 ms minus T=0: Δv_max -0.0551 [-0.0663, -0.00752] mm/s
+  gc_ramp@100ms - gc1k_react@0ms: success 230 vs 230 of 230; Δv_max -2.07 [-2.73, -1.48] mm/s; Δdev 0.00263 [-0.000877, 0.00547] mm
+  gc1k_ramp@100ms - gc1k_react@0ms: success 230 vs 230 of 230; Δv_max -2.39 [-3.59, -1.94] mm/s; Δdev 0.00503 [0.00443, 0.00544] mm
+  pd_wait  : transitions never successful at any T_prep: 26/230; successful-at-T=0: 204; needing T>0: 0
+  pd_ramp  : transitions never successful at any T_prep: 24/230; successful-at-T=0: 0; needing T>0: 206
+  ffr_wait : transitions never successful at any T_prep: 1/230; successful-at-T=0: 229; needing T>0: 0
+  ffr_ramp : transitions never successful at any T_prep: 1/230; successful-at-T=0: 0; needing T>0: 229
+
+=== Stress: hardware-like actuator limits and adverse conditions (feasible transitions) ===
+trials 8100, errors 0
+  nominal        ffr@0: 44/45 (v 27)  gc_sense@0: 45/45 (v 6)  gc_wait@0: 45/45 (v 6)  gc_wait@100: 45/45 (v 6)  gc_ramp@20: 45/45 (v 2)  gc_ramp@50: 45/45 (v 1)  gc_ramp@100: 45/45 (v 1)  gc_ramp@200: 45/45 (v 1)  gc_opt@100: 45/45 (v 2)
+  lag10          ffr@0: 44/45 (v 34)  gc_sense@0: 39/45 (v 9)  gc_wait@0: 39/45 (v 9)  gc_wait@100: 39/45 (v 11)  gc_ramp@20: 39/45 (v 5)  gc_ramp@50: 39/45 (v 2)  gc_ramp@100: 39/45 (v 1)  gc_ramp@200: 38/45 (v 1)  gc_opt@100: 39/45 (v 2)
+  lag20          ffr@0: 44/45 (v 34)  gc_sense@0: 35/45 (v 8)  gc_wait@0: 35/45 (v 8)  gc_wait@100: 36/45 (v 7)  gc_ramp@20: 38/45 (v 7)  gc_ramp@50: 37/45 (v 3)  gc_ramp@100: 37/45 (v 2)  gc_ramp@200: 37/45 (v 1)  gc_opt@100: 37/45 (v 2)
+  lag40          ffr@0: 43/45 (v 34)  gc_sense@0: 25/45 (v 22)  gc_wait@0: 25/45 (v 22)  gc_wait@100: 24/45 (v 23)  gc_ramp@20: 25/45 (v 13)  gc_ramp@50: 27/45 (v 9)  gc_ramp@100: 26/45 (v 5)  gc_ramp@200: 26/45 (v 3)  gc_opt@100: 25/45 (v 6)
+  delay10        ffr@0: 44/45 (v 36)  gc_sense@0: 34/45 (v 14)  gc_wait@0: 34/45 (v 14)  gc_wait@100: 35/45 (v 15)  gc_ramp@20: 35/45 (v 10)  gc_ramp@50: 36/45 (v 5)  gc_ramp@100: 36/45 (v 4)  gc_ramp@200: 36/45 (v 3)  gc_opt@100: 36/45 (v 4)
+  delay20        ffr@0: 42/45 (v 37)  gc_sense@0: 18/45 (v 35)  gc_wait@0: 18/45 (v 35)  gc_wait@100: 18/45 (v 35)  gc_ramp@20: 20/45 (v 32)  gc_ramp@50: 22/45 (v 7)  gc_ramp@100: 22/45 (v 6)  gc_ramp@200: 22/45 (v 6)  gc_opt@100: 20/45 (v 8)
+  lag20_delay10  ffr@0: 42/45 (v 34)  gc_sense@0: 18/45 (v 27)  gc_wait@0: 18/45 (v 27)  gc_wait@100: 20/45 (v 33)  gc_ramp@20: 21/45 (v 38)  gc_ramp@50: 24/45 (v 15)  gc_ramp@100: 24/45 (v 8)  gc_ramp@200: 23/45 (v 5)  gc_opt@100: 23/45 (v 9)
+  slew5          ffr@0: 41/45 (v 32)  gc_sense@0: 3/45 (v 13)  gc_wait@0: 3/45 (v 13)  gc_wait@100: 3/45 (v 18)  gc_ramp@20: 3/45 (v 11)  gc_ramp@50: 4/45 (v 17)  gc_ramp@100: 5/45 (v 30)  gc_ramp@200: 6/45 (v 18)  gc_opt@100: 6/45 (v 26)
+  k1e4           ffr@0: 37/45 (v 17)  gc_sense@0: 41/45 (v 6)  gc_wait@0: 41/45 (v 6)  gc_wait@100: 41/45 (v 6)  gc_ramp@20: 42/45 (v 5)  gc_ramp@50: 42/45 (v 3)  gc_ramp@100: 42/45 (v 2)  gc_ramp@200: 42/45 (v 1)  gc_opt@100: 42/45 (v 3)
+  dist2N         ffr@0: 44/45 (v 23)  gc_sense@0: 44/45 (v 13)  gc_wait@0: 44/45 (v 13)  gc_wait@100: 44/45 (v 13)  gc_ramp@20: 44/45 (v 11)  gc_ramp@50: 44/45 (v 11)  gc_ramp@100: 44/45 (v 11)  gc_ramp@200: 44/45 (v 11)  gc_opt@100: 44/45 (v 11)
+  dist5N         ffr@0: 37/45 (v 27)  gc_sense@0: 36/45 (v 28)  gc_wait@0: 36/45 (v 28)  gc_wait@100: 36/45 (v 27)  gc_ramp@20: 36/45 (v 27)  gc_ramp@50: 36/45 (v 27)  gc_ramp@100: 36/45 (v 28)  gc_ramp@200: 36/45 (v 28)  gc_opt@100: 36/45 (v 28)
+  safety1        ffr@0: 44/45 (v 28)  gc_sense@0: 33/45 (v 7)  gc_wait@0: 33/45 (v 7)  gc_wait@100: 35/45 (v 7)  gc_ramp@20: 35/45 (v 4)  gc_ramp@50: 35/45 (v 3)  gc_ramp@100: 35/45 (v 2)  gc_ramp@200: 35/45 (v 2)  gc_opt@100: 35/45 (v 2)
+matched rescues: transitions failing reactively (gc_wait T=0) that a ramp/opt at some T_prep <= 200 ms saves:
+  nominal        reactive failures 0/45; saved by ramp/opt 0; saved by waiting alone 0
+  lag10          reactive failures 6/45; saved by ramp/opt 0; saved by waiting alone 0
+  lag20          reactive failures 10/45; saved by ramp/opt 3; saved by waiting alone 2
+  lag40          reactive failures 20/45; saved by ramp/opt 3; saved by waiting alone 1
+  delay10        reactive failures 11/45; saved by ramp/opt 2; saved by waiting alone 1
+  delay20        reactive failures 27/45; saved by ramp/opt 5; saved by waiting alone 2
+  lag20_delay10  reactive failures 27/45; saved by ramp/opt 6; saved by waiting alone 2
+  slew5          reactive failures 42/45; saved by ramp/opt 3; saved by waiting alone 0
+  k1e4           reactive failures 4/45; saved by ramp/opt 1; saved by waiting alone 1
+  dist2N         reactive failures 1/45; saved by ramp/opt 0; saved by waiting alone 0
+  dist5N         reactive failures 9/45; saved by ramp/opt 0; saved by waiting alone 0
+  safety1        reactive failures 12/45; saved by ramp/opt 2; saved by waiting alone 2
+
+=== Temporary release + relocation (25 deg along the equator) + recontact ===
+trials 900, errors 0
+  ffr      T=   0 ms  success 58/60 = 96.7 % [88.6, 99.1]    physical release 60, recontact 59, held 58
+  gc_opt   T=  20 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_opt   T=  50 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_opt   T= 100 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_opt   T= 200 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_ramp  T=  20 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_ramp  T=  50 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_ramp  T= 100 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_ramp  T= 200 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_wait  T=   0 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_wait  T=  20 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_wait  T=  50 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_wait  T= 100 ms  success 40/60 = 66.7 % [54.1, 77.3]    physical release 60, recontact 60, held 43
+  gc_wait  T= 200 ms  success 41/60 = 68.3 % [55.8, 78.7]    physical release 60, recontact 60, held 43
+  pd       T=   0 ms  success 51/60 = 85.0 % [73.9, 91.9]    physical release 60, recontact 53, held 51
