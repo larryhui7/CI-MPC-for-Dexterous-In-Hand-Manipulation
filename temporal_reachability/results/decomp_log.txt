@@ -1,0 +1,14 @@
+
+400 single-finger releases from statically held random grasps
+  statically feasible after release: 306 (76 %)
+  [static infeasible, n = 94] T_nom        : median   10.0 ms, >= 100 ms:    6 %, >= 150 ms:    2 %, capped (holds):   0 %
+  [static infeasible, n = 94] T_rob_ol     : median    5.0 ms, >= 100 ms:    0 %, >= 150 ms:    0 %, capped (holds):   0 %
+  [static infeasible, n = 94] T_box_task   : median    5.0 ms, >= 100 ms:    0 %, >= 150 ms:    0 %, capped (holds):   0 %
+  [static infeasible, n = 94] T_box_logvol : median    2.4 ms, >= 100 ms:    0 %, >= 150 ms:    0 %, capped (holds):   0 %
+  T_box_task    / T_nom (infeasible, finite): median 1.00, 10th pct 0.38, zero in 9 %
+  T_box_logvol  / T_nom (infeasible, finite): median 0.24, 10th pct 0.07, zero in 0 %
+  T_rob_ol      / T_nom (infeasible, finite): median 1.00, 10th pct 0.36, zero in 9 %
+  T_f = 100 ms: T_box_task: certifies 0 / coupled robust-OL 0 / nominal 6 (missed vs OL 0)
+  T_f = 150 ms: T_box_task: certifies 0 / coupled robust-OL 0 / nominal 2 (missed vs OL 0)
+  T_f = 100 ms: T_box_logvol: certifies 0 / coupled robust-OL 0 / nominal 6 (missed vs OL 0)
+  T_f = 150 ms: T_box_logvol: certifies 0 / coupled robust-OL 0 / nominal 2 (missed vs OL 0)

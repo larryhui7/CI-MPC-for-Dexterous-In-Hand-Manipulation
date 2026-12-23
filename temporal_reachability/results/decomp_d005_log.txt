@@ -1,0 +1,20 @@
+per-axis window: closed form vs grid DP (x axis, |d| <= 0.10 m/s^2)
+  a in [-3.00, -0.50] m/s^2: DP   83.0 ms, closed form   83.3 ms
+  a in [-3.00, -1.50] m/s^2: DP   31.0 ms, closed form   31.2 ms
+  a in [+0.20, +2.00] m/s^2: DP  166.0 ms, closed form  166.7 ms
+  a in [-2.00, +0.30] m/s^2: DP  400.0 ms, closed form  400.0 ms
+  a in [-0.60, -0.55] m/s^2: DP   76.0 ms, closed form   76.9 ms
+
+400 single-finger releases from statically held random grasps
+  statically feasible after release: 303 (76 %)
+  [static infeasible, n = 97] T_nom        : median   10.0 ms, >= 100 ms:    6 %, >= 150 ms:    2 %, capped (holds):   0 %
+  [static infeasible, n = 97] T_rob_ol     : median    nan ms, >= 100 ms:    0 %, >= 150 ms:    0 %, capped (holds):   0 %
+  [static infeasible, n = 97] T_box_task   : median    0.0 ms, >= 100 ms:    3 %, >= 150 ms:    2 %, capped (holds):   0 %
+  [static infeasible, n = 97] T_box_logvol : median    2.5 ms, >= 100 ms:    0 %, >= 150 ms:    0 %, capped (holds):   0 %
+  T_box_task    / T_nom (infeasible, finite): median 1.00, 10th pct 0.69, zero in 4 %
+  T_box_logvol  / T_nom (infeasible, finite): median 0.16, 10th pct 0.03, zero in 0 %
+  T_rob_ol      / T_nom (infeasible, finite): median nan, 10th pct nan, zero in 0 %
+  T_f = 100 ms: T_box_task: certifies 3 / coupled robust-OL 0 / nominal 6 (missed vs OL 0)
+  T_f = 150 ms: T_box_task: certifies 2 / coupled robust-OL 0 / nominal 2 (missed vs OL 0)
+  T_f = 100 ms: T_box_logvol: certifies 0 / coupled robust-OL 0 / nominal 6 (missed vs OL 0)
+  T_f = 150 ms: T_box_logvol: certifies 0 / coupled robust-OL 0 / nominal 2 (missed vs OL 0)
