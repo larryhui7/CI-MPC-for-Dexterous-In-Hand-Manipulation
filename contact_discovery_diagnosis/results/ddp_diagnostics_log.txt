@@ -1,0 +1,85 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+Experiment 9: box-DDP iterations from the oracle (Task A, O1) + an independent optimiser (L-BFGS-B, adjoint)
+== kappa 100, demo_index_d+25_t200_g10
+   ddp           it   0: J    2.577 (quat   2.357 pos  0.070 r  0.036 u  0.114) alpha None | qsim lift  12.8 mm F_sep  49.19 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it   1: J    1.223 (quat   0.997 pos  0.135 r  0.066 u  0.024) alpha 1.0 | qsim lift  14.9 mm F_sep   2.39 N gait False | Drake held True  rel True  recon False gait False
+   ddp           it   2: J    0.198 (quat   0.126 pos  0.019 r  0.032 u  0.021) alpha 1.0 | qsim lift   4.0 mm F_sep  12.99 N gait False | Drake held True  rel False recon False gait False
+   ddp           it   3: J    0.117 (quat   0.046 pos  0.018 r  0.036 u  0.018) alpha 1.0 | qsim lift   7.6 mm F_sep   5.90 N gait False | Drake held True  rel True  recon False gait False
+   ddp           it   5: J    0.079 (quat   0.024 pos  0.005 r  0.031 u  0.018) alpha 0.501 | qsim lift   5.5 mm F_sep   6.83 N gait False | Drake held True  rel False recon False gait False
+   ddp           it  10: J    0.060 (quat   0.011 pos  0.000 r  0.029 u  0.021) alpha 0.501 | qsim lift   5.6 mm F_sep   7.44 N gait False | Drake held True  rel False recon False gait False
+   ddp           it  16: J    0.060 (quat   0.010 pos  0.000 r  0.029 u  0.021) alpha 0.501 | qsim lift   5.5 mm F_sep   7.69 N gait False | Drake held True  rel False recon False gait False
+   lbfgs_oracle  it 222: J    0.060 (quat   0.010 pos  0.000 r  0.029 u  0.020) alpha None | qsim lift   5.6 mm F_sep   7.72 N gait False | Drake held True  rel False recon False gait False | jl viol -0.350
+   lbfgs_zero    it  85: J    0.065 (quat   0.011 pos  0.000 r  0.035 u  0.019) alpha None | qsim lift   4.3 mm F_sep  13.00 N gait False | Drake held True  rel False recon False gait False | jl viol -0.348
+== kappa 100, demo_middle_d+25_t200_g10
+   ddp           it   0: J    2.539 (quat   2.245 pos  0.094 r  0.042 u  0.158) alpha None | qsim lift  13.2 mm F_sep  34.34 N gait True  | Drake held True  rel False recon False gait False
+   ddp           it   1: J    1.928 (quat   1.638 pos  0.210 r  0.054 u  0.026) alpha 1.0 | qsim lift  16.2 mm F_sep   4.48 N gait False | Drake held True  rel True  recon False gait False
+   ddp           it   2: J    0.139 (quat   0.074 pos  0.017 r  0.027 u  0.020) alpha 1.0 | qsim lift   6.0 mm F_sep   8.88 N gait False | Drake held True  rel False recon False gait False
+   ddp           it   3: J    0.088 (quat   0.036 pos  0.004 r  0.028 u  0.020) alpha 1.0 | qsim lift   7.4 mm F_sep   7.10 N gait False | Drake held True  rel False recon False gait False
+   ddp           it   5: J    0.075 (quat   0.027 pos  0.002 r  0.026 u  0.020) alpha 0.501 | qsim lift   5.9 mm F_sep   7.73 N gait False | Drake held True  rel False recon False gait False
+   ddp           it  10: J    0.057 (quat   0.010 pos  0.000 r  0.026 u  0.020) alpha 1.0 | qsim lift   5.9 mm F_sep   8.00 N gait False | Drake held True  rel False recon False gait False
+   ddp           it  16: J    0.057 (quat   0.010 pos  0.000 r  0.026 u  0.020) alpha 0.501 | qsim lift   6.1 mm F_sep   7.78 N gait False | Drake held True  rel False recon False gait False
+   lbfgs_oracle  it 153: J    0.057 (quat   0.011 pos  0.000 r  0.025 u  0.021) alpha None | qsim lift   6.3 mm F_sep   8.20 N gait False | Drake held True  rel False recon False gait False | jl viol -0.251
+   lbfgs_zero    it  92: J    0.058 (quat   0.011 pos  0.000 r  0.028 u  0.019) alpha None | qsim lift   6.0 mm F_sep   7.48 N gait False | Drake held True  rel False recon False gait False | jl viol -0.243
+== kappa 100, demo_ring_d+25_t200_g10
+   ddp           it   0: J   14.572 (quat  13.753 pos  0.687 r  0.030 u  0.103) alpha None | qsim lift   9.8 mm F_sep  23.83 N gait False | Drake held False rel True  recon True  gait False
+   ddp           it   1: J    4.192 (quat   3.910 pos  0.214 r  0.032 u  0.036) alpha 0.501 | qsim lift   7.5 mm F_sep  10.09 N gait False | Drake held True  rel False recon False gait False
+   ddp           it   2: J    0.316 (quat   0.229 pos  0.019 r  0.042 u  0.025) alpha 1.0 | qsim lift   5.0 mm F_sep  14.13 N gait False | Drake held True  rel False recon False gait False
+   ddp           it   3: J    0.178 (quat   0.107 pos  0.009 r  0.042 u  0.020) alpha 0.501 | qsim lift   5.2 mm F_sep  12.08 N gait False | Drake held True  rel False recon False gait False
+   ddp           it   5: J    0.083 (quat   0.022 pos  0.001 r  0.039 u  0.021) alpha 0.251 | qsim lift   5.3 mm F_sep  10.03 N gait False | Drake held True  rel False recon False gait False
+   ddp           it  10: J    0.068 (quat   0.011 pos  0.000 r  0.033 u  0.024) alpha 1.0 | qsim lift   5.7 mm F_sep   9.95 N gait False | Drake held True  rel False recon False gait False
+   ddp           it  21: J    0.068 (quat   0.010 pos  0.000 r  0.033 u  0.024) alpha 0.501 | qsim lift   5.8 mm F_sep   9.87 N gait False | Drake held True  rel False recon False gait False
+   lbfgs_oracle  it 300: J    0.071 (quat   0.010 pos  0.000 r  0.038 u  0.022) alpha None | qsim lift   5.5 mm F_sep  10.47 N gait False | Drake held True  rel False recon False gait False | jl viol -0.351
+   lbfgs_zero    it 300: J    0.083 (quat   0.010 pos  0.000 r  0.064 u  0.008) alpha None | qsim lift   1.5 mm F_sep    nan N gait False | Drake held True  rel False recon False gait False | jl viol -0.351
+== kappa 100, demo_thumb_d+25_t200_g10
+   ddp           it   0: J    7.303 (quat   6.636 pos  0.200 r  0.214 u  0.254) alpha None | qsim lift  10.7 mm F_sep  55.87 N gait True  | Drake held False rel True  recon True  gait False
+   ddp           it   1: J    6.045 (quat   4.758 pos  0.918 r  0.255 u  0.115) alpha 1.0 | qsim lift   7.7 mm F_sep  12.19 N gait False | Drake held False rel True  recon False gait False
+   ddp           it   2: J    2.207 (quat   1.609 pos  0.291 r  0.195 u  0.112) alpha 1.0 | qsim lift   7.6 mm F_sep  14.48 N gait False | Drake held False rel True  recon False gait False
+   ddp           it   3: J    1.490 (quat   1.090 pos  0.153 r  0.179 u  0.067) alpha 0.501 | qsim lift   6.2 mm F_sep  13.10 N gait False | Drake held False rel True  recon False gait False
+   ddp           it   5: J    0.310 (quat   0.099 pos  0.014 r  0.141 u  0.056) alpha 0.501 | qsim lift   6.3 mm F_sep  20.25 N gait False | Drake held False rel False recon False gait False
+   ddp           it  10: J    0.219 (quat   0.023 pos  0.002 r  0.135 u  0.059) alpha 0.251 | qsim lift   7.2 mm F_sep  15.73 N gait False | Drake held False rel True  recon True  gait False
+   ddp           it  21: J    0.204 (quat   0.011 pos  0.002 r  0.128 u  0.063) alpha 0.501 | qsim lift   7.4 mm F_sep  15.21 N gait False | Drake held False rel True  recon True  gait False
+   lbfgs_oracle  it 240: J    0.212 (quat   0.011 pos  0.002 r  0.136 u  0.063) alpha None | qsim lift   7.1 mm F_sep  15.06 N gait False | Drake held False rel True  recon True  gait False | jl viol -0.287
+   lbfgs_zero    it 215: J    0.209 (quat   0.011 pos  0.002 r  0.137 u  0.058) alpha None | qsim lift   7.2 mm F_sep  14.50 N gait False | Drake held True  rel True  recon True  gait True  | jl viol -0.295
+== kappa 3000, demo_index_d+25_t200_g10
+   ddp           it   0: J    1.269 (quat   1.067 pos  0.059 r  0.035 u  0.108) alpha None | qsim lift  12.7 mm F_sep  52.33 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it   1: J    0.368 (quat   0.290 pos  0.014 r  0.030 u  0.033) alpha 0.501 | qsim lift   8.1 mm F_sep  16.11 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it   2: J    0.205 (quat   0.141 pos  0.017 r  0.032 u  0.015) alpha 0.501 | qsim lift   6.6 mm F_sep   0.39 N gait False | Drake held True  rel True  recon False gait False
+   ddp           it   3: J    0.089 (quat   0.038 pos  0.008 r  0.030 u  0.013) alpha 1.0 | qsim lift   4.2 mm F_sep  16.80 N gait False | Drake held True  rel True  recon True  gait False
+   ddp           it   5: J    0.059 (quat   0.020 pos  0.003 r  0.025 u  0.010) alpha 0.501 | qsim lift   3.7 mm F_sep   5.13 N gait False | Drake held True  rel True  recon False gait False
+   ddp           it  10: J    0.046 (quat   0.011 pos  0.000 r  0.023 u  0.012) alpha 0.126 | qsim lift   4.4 mm F_sep   2.17 N gait False | Drake held True  rel True  recon False gait False
+   ddp           it  22: J    0.045 (quat   0.010 pos  0.000 r  0.023 u  0.012) alpha 0.126 | qsim lift   4.4 mm F_sep   1.80 N gait False | Drake held True  rel True  recon False gait False
+   lbfgs_oracle  it 300: J    0.045 (quat   0.010 pos  0.000 r  0.022 u  0.012) alpha None | qsim lift   4.4 mm F_sep   1.68 N gait False | Drake held True  rel True  recon False gait False | jl viol -0.351
+   lbfgs_zero    it 192: J    0.045 (quat   0.010 pos  0.000 r  0.022 u  0.012) alpha None | qsim lift   4.5 mm F_sep   1.68 N gait True  | Drake held True  rel True  recon True  gait True  | jl viol -0.351
+== kappa 3000, demo_middle_d+25_t200_g10
+   ddp           it   0: J    1.168 (quat   0.953 pos  0.024 r  0.041 u  0.150) alpha None | qsim lift  13.1 mm F_sep  34.23 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it   1: J    0.493 (quat   0.399 pos  0.013 r  0.031 u  0.050) alpha 0.501 | qsim lift   8.8 mm F_sep   8.04 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it   2: J    0.310 (quat   0.249 pos  0.011 r  0.030 u  0.020) alpha 0.501 | qsim lift   7.2 mm F_sep   0.37 N gait False | Drake held True  rel True  recon False gait False
+   ddp           it   3: J    0.108 (quat   0.064 pos  0.006 r  0.026 u  0.012) alpha 1.0 | qsim lift   5.5 mm F_sep   4.18 N gait False | Drake held True  rel True  recon True  gait False
+   ddp           it   5: J    0.072 (quat   0.035 pos  0.003 r  0.021 u  0.013) alpha 1.0 | qsim lift   5.4 mm F_sep   4.64 N gait False | Drake held True  rel True  recon True  gait False
+   ddp           it  10: J    0.053 (quat   0.020 pos  0.001 r  0.020 u  0.011) alpha 0.251 | qsim lift   4.5 mm F_sep   0.80 N gait False | Drake held True  rel True  recon False gait False
+   ddp           it  29: J    0.042 (quat   0.010 pos  0.000 r  0.020 u  0.012) alpha 0.501 | qsim lift   4.6 mm F_sep   1.21 N gait False | Drake held True  rel True  recon False gait False
+   lbfgs_oracle  it 300: J    0.042 (quat   0.010 pos  0.000 r  0.020 u  0.012) alpha None | qsim lift   4.6 mm F_sep   1.30 N gait False | Drake held True  rel True  recon False gait False | jl viol -0.241
+   lbfgs_zero    it 300: J    0.042 (quat   0.010 pos  0.000 r  0.020 u  0.012) alpha None | qsim lift   4.6 mm F_sep   1.29 N gait False | Drake held True  rel True  recon False gait False | jl viol -0.242
+== kappa 3000, demo_ring_d+25_t200_g10
+   ddp           it   0: J    4.561 (quat   4.282 pos  0.159 r  0.029 u  0.091) alpha None | qsim lift  11.6 mm F_sep  15.41 N gait True  | Drake held False rel True  recon True  gait False
+   ddp           it   1: J    1.634 (quat   1.507 pos  0.068 r  0.026 u  0.033) alpha 0.501 | qsim lift   8.0 mm F_sep   5.89 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it   2: J    0.751 (quat   0.670 pos  0.037 r  0.026 u  0.018) alpha 0.501 | qsim lift   6.3 mm F_sep   1.24 N gait True  | Drake held False rel True  recon False gait False
+   ddp           it   3: J    0.149 (quat   0.100 pos  0.006 r  0.029 u  0.014) alpha 1.0 | qsim lift   4.1 mm F_sep   7.24 N gait False | Drake held True  rel False recon False gait False
+   ddp           it   5: J    0.091 (quat   0.052 pos  0.003 r  0.026 u  0.010) alpha 0.251 | qsim lift   4.3 mm F_sep   0.90 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it  10: J    0.055 (quat   0.022 pos  0.001 r  0.020 u  0.011) alpha 0.126 | qsim lift   3.9 mm F_sep   1.70 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it  39: J    0.042 (quat   0.010 pos  0.000 r  0.019 u  0.012) alpha 0.251 | qsim lift   4.2 mm F_sep   1.56 N gait True  | Drake held True  rel True  recon True  gait True 
+   lbfgs_oracle  it  83: J    0.067 (quat   0.013 pos  0.004 r  0.030 u  0.021) alpha None | qsim lift   5.6 mm F_sep   3.06 N gait False | Drake held True  rel True  recon True  gait True  | jl viol -0.339
+   lbfgs_zero    it 127: J    0.053 (quat   0.011 pos  0.002 r  0.030 u  0.010) alpha None | qsim lift   3.5 mm F_sep   5.82 N gait False | Drake held True  rel False recon False gait False | jl viol -0.351
+== kappa 3000, demo_thumb_d+25_t200_g10
+   ddp           it   0: J    2.636 (quat   2.023 pos  0.171 r  0.210 u  0.232) alpha None | qsim lift  11.0 mm F_sep  29.40 N gait True  | Drake held False rel True  recon True  gait False
+   ddp           it   1: J    0.951 (quat   0.642 pos  0.061 r  0.166 u  0.081) alpha 0.501 | qsim lift   7.2 mm F_sep   4.30 N gait True  | Drake held True  rel True  recon True  gait True 
+   ddp           it   2: J    0.868 (quat   0.586 pos  0.056 r  0.162 u  0.063) alpha 0.251 | qsim lift   6.9 mm F_sep   5.85 N gait True  | Drake held False rel True  recon False gait False
+   ddp           it   3: J    0.725 (quat   0.468 pos  0.036 r  0.165 u  0.056) alpha 0.501 | qsim lift   6.0 mm F_sep   6.78 N gait True  | Drake held False rel True  recon False gait False
+   ddp           it   5: J    0.315 (quat   0.131 pos  0.010 r  0.131 u  0.043) alpha 0.501 | qsim lift   5.3 mm F_sep   7.68 N gait True  | Drake held False rel True  recon False gait False
+   ddp           it  10: J    0.220 (quat   0.052 pos  0.005 r  0.112 u  0.052) alpha 0.251 | qsim lift   6.5 mm F_sep   2.73 N gait True  | Drake held False rel True  recon False gait False
+   ddp           it  28: J    0.178 (quat   0.011 pos  0.002 r  0.111 u  0.055) alpha 0.032 | qsim lift   7.3 mm F_sep   2.34 N gait True  | Drake held False rel True  recon False gait False
+   lbfgs_oracle  it   1: J    2.636 (quat   2.023 pos  0.171 r  0.210 u  0.232) alpha None | qsim lift  11.0 mm F_sep  29.40 N gait True  | Drake held False rel True  recon True  gait False | jl viol -0.238
+   lbfgs_zero    it 120: J    0.211 (quat   0.013 pos  0.007 r  0.157 u  0.034) alpha None | qsim lift   5.3 mm F_sep   2.99 N gait False | Drake held False rel True  recon False gait False | jl viol -0.243

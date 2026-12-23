@@ -1,0 +1,21 @@
+Experiment 1b: open-loop qsim reconstruction of the Drake demos (n = 36)
+  cmd_end   qsim ok 36/36  released  0  recontact  0  obj pos max med  10.90 mm  rot max med 12.29 deg  min rel. force med  3.60 N  max gap med  13.9 mm  shift med  +4.9 deg
+  cmd_mean  qsim ok 36/36  released  0  recontact  0  obj pos max med   9.38 mm  rot max med 10.27 deg  min rel. force med  5.53 N  max gap med   7.2 mm  shift med  -0.9 deg
+  meas      qsim ok 36/36  released 16  recontact  0  obj pos max med 115.26 mm  rot max med 127.93 deg  min rel. force med  1.75 N  max gap med  98.7 mm  shift med  +6.6 deg
+  ls        qsim ok 36/36  released  0  recontact  0  obj pos max med  49.22 mm  rot max med 114.16 deg  min rel. force med  4.00 N  max gap med  15.2 mm  shift med +10.2 deg
+  invto     qsim ok 36/36  released  1  recontact  0  obj pos max med   0.84 mm  rot max med  0.91 deg  min rel. force med  6.44 N  max gap med  11.4 mm  shift med +24.6 deg
+  fine      qsim ok 36/36  released  0  recontact  0  obj pos max med  53.25 mm  rot max med 119.35 deg  min rel. force med  3.96 N  max gap med  19.3 mm  shift med  -4.5 deg
+  fine@10ms qsim ok 36/36  released  3  recontact  0  obj pos max med  88.76 mm  rot max med 146.37 deg  min rel. force med  7.57 N  max gap med  23.8 mm  shift med -43.2 deg
+nominal demos, per finger (ls / invto):
+  demo_index_d+25_t200_g10     cmd_end  rel False recon False gap  14.8 mm minF  3.45 N pos   9.59 mm shift +15.6 cost 34.049
+  demo_index_d+25_t200_g10     ls       rel False recon False gap  24.8 mm minF  4.03 N pos  55.09 mm shift +28.7 cost 2321.160
+  demo_index_d+25_t200_g10     invto    rel False recon False gap  12.2 mm minF  4.39 N pos   0.85 mm shift +24.6 cost 4.509
+  demo_middle_d+25_t200_g10    cmd_end  rel False recon False gap  15.2 mm minF  4.81 N pos  10.79 mm shift  +3.3 cost 34.570
+  demo_middle_d+25_t200_g10    ls       rel False recon False gap  12.7 mm minF  6.00 N pos  30.24 mm shift +33.0 cost 357.969
+  demo_middle_d+25_t200_g10    invto    rel False recon False gap  11.4 mm minF  7.25 N pos   0.74 mm shift +24.3 cost 4.815
+  demo_ring_d+25_t200_g10      cmd_end  rel False recon False gap  11.5 mm minF  3.60 N pos  13.41 mm shift  +1.8 cost 83.522
+  demo_ring_d+25_t200_g10      ls       rel False recon False gap  25.3 mm minF  3.97 N pos  52.80 mm shift -21.2 cost 1686.491
+  demo_ring_d+25_t200_g10      invto    rel False recon False gap  11.6 mm minF  7.22 N pos   0.91 mm shift +24.8 cost 4.269
+  demo_thumb_d+25_t200_g10     cmd_end  rel False recon False gap  11.7 mm minF  2.12 N pos  13.89 mm shift +28.1 cost 29.990
+  demo_thumb_d+25_t200_g10     ls       rel False recon False gap   9.3 mm minF  2.43 N pos  20.98 mm shift +39.5 cost 346.001
+  demo_thumb_d+25_t200_g10     invto    rel False recon False gap  10.2 mm minF  2.31 N pos   0.71 mm shift +26.0 cost 3.824
