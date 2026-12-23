@@ -1,0 +1,61 @@
+Experiment 2: stages A-G for the four nominal oracle gaits (Task A: hold the object, relocate one finger)
+== demo_index_d+25_t200_g10  A demo: success True  B Drake replay of U_abs: gait True  held True  rel True  recon True  shift +24.8 pos   0.2mm rot   0.3
+  [O0] C qsim(U_abs): gait True  lift  12.8mm shift +22.0 recon True  Frel_lift 34.11N pos  0.84mm rot  2.90  J 2.582
+       D 1 iter     : gait False lift  10.2mm shift  -1.8 recon False Frel_lift  4.38N pos  1.18mm rot  1.85  J 0.714   Drake gait False held False rel True  recon False shift -133.1 pos  96.2mm rot 172.8
+       E full ( 23 it, small cost decrease): gait False lift   3.3mm shift  +0.5 recon False Frel_lift  8.11N pos  0.08mm rot  0.58  J 0.022  first gait loss at iteration 1
+       F Drake cmd   : gait False held False rel True  recon False shift -154.7 pos  95.7mm rot 134.0
+       F Drake contact: gait False held True  rel False recon False shift  +0.4 pos   1.3mm rot   2.4
+       G closed loop : gait False held True  rel False recon False shift  +0.1 pos   0.6mm rot   2.1
+       zero init    : gait False lift   2.2mm shift  +0.4 recon False Frel_lift   nanN pos  0.08mm rot  0.58  J 0.022  Drake gait False held False rel True  recon False shift -148.6 pos  95.8mm rot 139.8
+  [O1] C qsim(U_abs): gait True  lift  12.8mm shift +22.0 recon True  Frel_lift 34.11N pos  0.84mm rot  2.90  J 2.577
+       D 1 iter     : gait False lift  14.9mm shift +12.0 recon False Frel_lift  4.23N pos  1.65mm rot  2.82  J 1.223   Drake gait False held False rel True  recon False shift -118.4 pos  96.3mm rot 174.9
+       E full ( 16 it, small cost decrease): gait False lift   5.5mm shift +20.7 recon False Frel_lift  9.36N pos  0.09mm rot  0.57  J 0.060  first gait loss at iteration 1
+       F Drake cmd   : gait False held False rel True  recon False shift -174.0 pos  98.5mm rot 112.6
+       F Drake contact: gait False held True  rel False recon False shift +19.3 pos   1.9mm rot   4.0
+       G closed loop : gait False held True  rel False recon False shift +14.2 pos   1.4mm rot   2.7
+       zero init    : gait False lift   5.6mm shift +18.5 recon False Frel_lift 12.60N pos  0.08mm rot  0.58  J 0.060  Drake gait False held False rel True  recon False shift -146.1 pos  95.8mm rot 167.4
+== demo_middle_d+25_t200_g10  A demo: success True  B Drake replay of U_abs: gait True  held True  rel True  recon True  shift +24.9 pos   0.2mm rot   0.2
+  [O0] C qsim(U_abs): gait True  lift  13.2mm shift +20.6 recon True  Frel_lift 24.84N pos  1.02mm rot  2.51  J 2.551
+       D 1 iter     : gait False lift  13.0mm shift  -0.6 recon False Frel_lift  4.40N pos  1.17mm rot  1.27  J 1.681   Drake gait False held False rel False recon False shift -159.2 pos  95.9mm rot 166.8
+       E full ( 11 it, small cost decrease): gait False lift   3.8mm shift  -0.2 recon False Frel_lift  8.51N pos  0.08mm rot  0.58  J 0.022  first gait loss at iteration 1
+       F Drake cmd   : gait False held False rel True  recon True  shift +162.9 pos  96.2mm rot 143.0
+       F Drake contact: gait False held True  rel False recon False shift  +0.8 pos   1.5mm rot   2.7
+       G closed loop : gait False held True  rel False recon False shift  +0.1 pos   0.6mm rot   2.1
+       zero init    : gait False lift   3.8mm shift  -0.2 recon False Frel_lift  8.53N pos  0.08mm rot  0.58  J 0.022  Drake gait False held False rel True  recon True  shift +158.5 pos  95.8mm rot 139.8
+  [O1] C qsim(U_abs): gait True  lift  13.2mm shift +20.6 recon True  Frel_lift 24.84N pos  1.02mm rot  2.51  J 2.539
+       D 1 iter     : gait False lift  16.2mm shift +11.2 recon False Frel_lift  5.95N pos  2.14mm rot  2.22  J 1.928   Drake gait False held False rel False recon False shift -163.8 pos  95.9mm rot 173.9
+       E full ( 16 it, small cost decrease): gait False lift   6.1mm shift +18.8 recon False Frel_lift  8.71N pos  0.08mm rot  0.58  J 0.057  first gait loss at iteration 1
+       F Drake cmd   : gait False held False rel True  recon True  shift +130.3 pos 101.6mm rot 117.8
+       F Drake contact: gait False held True  rel False recon False shift +19.9 pos   1.4mm rot   3.2
+       G closed loop : gait False held True  rel False recon False shift +16.2 pos   1.2mm rot   2.2
+       zero init    : gait False lift   6.1mm shift +18.8 recon False Frel_lift  8.71N pos  0.08mm rot  0.58  J 0.057  Drake gait False held False rel True  recon True  shift +130.6 pos 101.6mm rot 118.6
+== demo_ring_d+25_t200_g10  A demo: success True  B Drake replay of U_abs: gait True  held True  rel True  recon True  shift +25.1 pos   0.3mm rot   0.4
+  [O0] C qsim(U_abs): gait False lift   9.8mm shift +12.7 recon True  Frel_lift 17.26N pos  2.96mm rot  8.21  J 14.580
+       D 1 iter     : gait False lift  14.5mm shift -30.7 recon False Frel_lift  7.00N pos  5.51mm rot 11.18  J 8.134   Drake gait False held False rel True  recon False shift +136.5 pos  96.1mm rot 166.2
+       E full ( 22 it, small cost decrease): gait False lift   2.0mm shift  -3.0 recon False Frel_lift   nanN pos  0.08mm rot  0.58  J 0.022  first gait loss at iteration None
+       F Drake cmd   : gait False held False rel True  recon False shift +106.2 pos  96.6mm rot 132.4
+       F Drake contact: gait False held True  rel False recon False shift  +0.3 pos   1.3mm rot   2.4
+       G closed loop : gait False held True  rel False recon False shift  +0.1 pos   0.6mm rot   2.1
+       zero init    : gait False lift   1.8mm shift  -2.8 recon False Frel_lift   nanN pos  0.08mm rot  0.58  J 0.022  Drake gait False held False rel True  recon False shift +115.4 pos  95.8mm rot 139.8
+  [O1] C qsim(U_abs): gait False lift   9.8mm shift +12.7 recon True  Frel_lift 17.26N pos  2.96mm rot  8.21  J 14.572
+       D 1 iter     : gait False lift   7.5mm shift  +9.7 recon True  Frel_lift  8.71N pos  1.59mm rot  4.09  J 4.192   Drake gait False held False rel True  recon False shift -58.3 pos  97.3mm rot  74.6
+       E full ( 21 it, small cost decrease): gait False lift   5.8mm shift +12.7 recon False Frel_lift 10.68N pos  0.07mm rot  0.58  J 0.068  first gait loss at iteration None
+       F Drake cmd   : gait False held False rel True  recon False shift -56.4 pos  98.9mm rot  90.0
+       F Drake contact: gait False held True  rel False recon False shift +22.8 pos   3.0mm rot   6.0
+       G closed loop : gait False held True  rel False recon False shift +14.8 pos   1.0mm rot   2.0
+       zero init    : gait False lift   6.0mm shift +12.3 recon False Frel_lift 11.78N pos  0.07mm rot  0.58  J 0.065  Drake gait False held False rel True  recon False shift -27.5 pos  98.0mm rot 126.5
+== demo_thumb_d+25_t200_g10  A demo: success True  B Drake replay of U_abs: gait True  held True  rel True  recon True  shift +25.3 pos   0.3mm rot   0.3
+  [O0] C qsim(U_abs): gait True  lift  10.7mm shift +19.7 recon True  Frel_lift 45.20N pos  0.44mm rot  5.36  J 7.200
+       D 1 iter     : gait False lift   5.8mm shift +11.1 recon False Frel_lift  8.19N pos  5.26mm rot  2.57  J 2.178   Drake gait False held False rel True  recon True  shift +35.5 pos  96.2mm rot 128.3
+       E full ( 20 it, small cost decrease): gait False lift   1.5mm shift  +2.6 recon False Frel_lift   nanN pos  0.08mm rot  0.58  J 0.022  first gait loss at iteration 1
+       F Drake cmd   : gait False held False rel True  recon True  shift -28.2 pos  95.8mm rot 139.8
+       F Drake contact: gait False held True  rel False recon False shift  +0.3 pos   1.5mm rot   2.7
+       G closed loop : gait False held True  rel False recon False shift  +0.4 pos   0.6mm rot   2.1
+       zero init    : gait False lift   1.5mm shift  +2.6 recon False Frel_lift   nanN pos  0.08mm rot  0.58  J 0.022  Drake gait False held False rel True  recon True  shift -28.1 pos  95.8mm rot 139.8
+  [O1] C qsim(U_abs): gait True  lift  10.7mm shift +19.7 recon True  Frel_lift 45.20N pos  0.44mm rot  5.36  J 7.303
+       D 1 iter     : gait False lift   7.7mm shift +17.1 recon False Frel_lift 16.22N pos  5.35mm rot  4.44  J 6.045   Drake gait False held False rel True  recon False shift +101.2 pos  98.4mm rot 104.0
+       E full ( 21 it, small cost decrease): gait False lift   7.4mm shift +20.7 recon False Frel_lift 17.93N pos  0.10mm rot  0.58  J 0.204  first gait loss at iteration 1
+       F Drake cmd   : gait False held False rel True  recon False shift +79.2 pos  97.7mm rot 156.4
+       F Drake contact: gait False held False rel True  recon True  shift +26.6 pos   4.0mm rot  13.7
+       G closed loop : gait False held False rel True  recon True  shift -153.9 pos 128.1mm rot 167.5
+       zero init    : gait False lift   7.4mm shift +20.7 recon False Frel_lift 17.90N pos  0.10mm rot  0.58  J 0.204  Drake gait False held False rel True  recon False shift +82.3 pos  97.5mm rot 156.9

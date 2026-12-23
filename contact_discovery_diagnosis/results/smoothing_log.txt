@@ -1,0 +1,15 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+Experiment 7: kappa sweep (Task A, O1). Per kappa and mode, over the 4 fingers:
+  kappa     100 zero         solver errors 0 | qsim gait 0 resid med 1.176 N m sep_support med 0.854 | exact replay rot dev med 4.20 deg | Drake release 1 recontact 1 gait 0 held 3 / 4 | J med 0.0626
+  kappa     300 zero         solver errors 0 | qsim gait 3 resid med 0.455 N m sep_support med 0.085 | exact replay rot dev med 2.25 deg | Drake release 1 recontact 1 gait 0 held 3 / 4 | J med 0.0518
+  kappa     300 continuation solver errors 0 | qsim gait 2 resid med 0.451 N m sep_support med 0.085 | exact replay rot dev med 2.21 deg | Drake release 1 recontact 1 gait 0 held 3 / 4 | J med 0.0522
+  kappa    1000 zero         solver errors 0 | qsim gait 2 resid med 0.183 N m sep_support med 0.030 | exact replay rot dev med 1.65 deg | Drake release 4 recontact 2 gait 1 held 3 / 4 | J med 0.0460
+  kappa    1000 continuation solver errors 0 | qsim gait 3 resid med 0.186 N m sep_support med 0.030 | exact replay rot dev med 1.53 deg | Drake release 4 recontact 2 gait 2 held 3 / 4 | J med 0.0463
+  kappa    3000 zero         solver errors 0 | qsim gait 2 resid med 0.090 N m sep_support med 0.016 | exact replay rot dev med 1.11 deg | Drake release 4 recontact 1 gait 1 held 3 / 4 | J med 0.0438
+  kappa    3000 continuation solver errors 0 | qsim gait 3 resid med 0.093 N m sep_support med 0.015 | exact replay rot dev med 0.97 deg | Drake release 4 recontact 2 gait 1 held 2 / 4 | J med 0.0441
+  kappa   10000 zero         solver errors 0 | qsim gait 3 resid med 0.051 N m sep_support med 0.011 | exact replay rot dev med 0.54 deg | Drake release 4 recontact 1 gait 0 held 1 / 4 | J med 0.0439
+  kappa   10000 continuation solver errors 0 | qsim gait 3 resid med 0.052 N m sep_support med 0.011 | exact replay rot dev med 0.64 deg | Drake release 4 recontact 2 gait 0 held 1 / 4 | J med 0.0429
+  Spearman(J_qsim, J_Drake) = +0.47, Spearman(J_qsim, Drake pos+rot error) = +0.49 (n = 36)

@@ -1,0 +1,61 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+Experiment 3: initialisation study (Task A, N = 10). Per group: n solves; qsim gait (lift > 3 mm, shift >= 15 deg, recontact, held); Drake (contact ctrl): physical release / gait; held; median J
+== kappa 100, objective O1
+   A_zero           n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  4  Drake release  1  Drake gait  0  Drake held  3  J med 0.0626  iters med 18  time med 0.6 s
+   B_warm           n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  3  Drake release  1  Drake gait  0  Drake held  3  J med 0.0715  iters med 14  time med 0.5 s
+   C_random         n 20 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift 20  Drake release  5  Drake gait  0  Drake held 15  J med 0.0624  iters med 26  time med 0.9 s
+   D_smooth         n 16 (+4 solver errors)  init gait  0  qsim gait  0  qsim lift 16  Drake release  4  Drake gait  0  Drake held 12  J med 0.0624  iters med 33  time med 1.4 s
+   E_oracle         n  4 (+0 solver errors)  init gait  3  qsim gait  0  qsim lift  4  Drake release  1  Drake gait  0  Drake held  3  J med 0.0639  iters med 18  time med 0.6 s
+   F_oracle_s0.003  n 12 (+0 solver errors)  init gait  6  qsim gait  0  qsim lift 12  Drake release  3  Drake gait  0  Drake held  9  J med 0.0639  iters med 18  time med 0.6 s
+   F_oracle_s0.01   n 12 (+0 solver errors)  init gait  4  qsim gait  0  qsim lift 12  Drake release  3  Drake gait  0  Drake held  9  J med 0.0624  iters med 17  time med 0.6 s
+   F_oracle_s0.03   n 12 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift 12  Drake release  3  Drake gait  0  Drake held  9  J med 0.0624  iters med 22  time med 0.8 s
+   F_oracle_s0.1    n 12 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift 12  Drake release  3  Drake gait  0  Drake held  9  J med 0.0624  iters med 28  time med 1.0 s
+   G_timing         n 12 (+0 solver errors)  init gait  8  qsim gait  0  qsim lift 12  Drake release  3  Drake gait  0  Drake held  9  J med 0.0640  iters med 18  time med 0.6 s
+   H_dest           n 12 (+0 solver errors)  init gait  3  qsim gait  0  qsim lift 12  Drake release  3  Drake gait  0  Drake held  9  J med 0.0641  iters med 17  time med 0.6 s
+   I_heuristic      n  4 (+0 solver errors)  init gait  2  qsim gait  0  qsim lift  4  Drake release  1  Drake gait  0  Drake held  3  J med 0.0639  iters med 19  time med 0.7 s
+   J_multistart     n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  3  Drake release  1  Drake gait  0  Drake held  3  J med 0.0762  iters med 96  time med 4.3 s
+== kappa 100, objective O0
+   A_zero           n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  1  Drake release  0  Drake gait  0  Drake held  4  J med 0.0220  iters med 13  time med 0.4 s
+   B_warm           n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  1  Drake release  0  Drake gait  0  Drake held  4  J med 0.0220  iters med 1  time med 0.0 s
+   C_random         n 20 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  4  Drake release  0  Drake gait  0  Drake held 20  J med 0.0220  iters med 18  time med 0.6 s
+   D_smooth         n 16 (+4 solver errors)  init gait  0  qsim gait  0  qsim lift  4  Drake release  0  Drake gait  0  Drake held 16  J med 0.0220  iters med 36  time med 1.5 s
+   E_oracle         n  4 (+0 solver errors)  init gait  3  qsim gait  0  qsim lift  1  Drake release  0  Drake gait  0  Drake held  4  J med 0.0220  iters med 21  time med 0.6 s
+   F_oracle_s0.003  n 12 (+0 solver errors)  init gait  6  qsim gait  0  qsim lift  3  Drake release  0  Drake gait  0  Drake held 12  J med 0.0220  iters med 15  time med 0.4 s
+   F_oracle_s0.01   n 12 (+0 solver errors)  init gait  4  qsim gait  0  qsim lift  3  Drake release  0  Drake gait  0  Drake held 12  J med 0.0221  iters med 16  time med 0.5 s
+   F_oracle_s0.03   n 12 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  3  Drake release  0  Drake gait  0  Drake held 12  J med 0.0221  iters med 20  time med 0.6 s
+   F_oracle_s0.1    n 12 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  1  Drake release  0  Drake gait  0  Drake held 12  J med 0.0221  iters med 29  time med 1.1 s
+   G_timing         n 12 (+0 solver errors)  init gait  8  qsim gait  0  qsim lift  3  Drake release  0  Drake gait  0  Drake held 12  J med 0.0221  iters med 14  time med 0.5 s
+   H_dest           n 12 (+0 solver errors)  init gait  3  qsim gait  0  qsim lift  3  Drake release  0  Drake gait  0  Drake held 12  J med 0.0221  iters med 16  time med 0.5 s
+   I_heuristic      n  4 (+0 solver errors)  init gait  2  qsim gait  0  qsim lift  1  Drake release  0  Drake gait  0  Drake held  4  J med 0.0220  iters med 16  time med 0.5 s
+   J_multistart     n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  1  Drake release  0  Drake gait  0  Drake held  4  J med 0.0269  iters med 96  time med 4.4 s
+== kappa 3000, objective O1
+   A_zero           n  4 (+0 solver errors)  init gait  0  qsim gait  2  qsim lift  4  Drake release  4  Drake gait  1  Drake held  3  J med 0.0438  iters med 30  time med 1.5 s
+   B_warm           n  4 (+0 solver errors)  init gait  0  qsim gait  3  qsim lift  4  Drake release  4  Drake gait  1  Drake held  2  J med 0.0440  iters med 30  time med 1.7 s
+   C_random         n 20 (+0 solver errors)  init gait  0  qsim gait 13  qsim lift 20  Drake release 20  Drake gait  6  Drake held 13  J med 0.0448  iters med 38  time med 2.0 s
+   D_smooth         n  4 (+16 solver errors)  init gait  0  qsim gait  3  qsim lift  4  Drake release  4  Drake gait  2  Drake held  3  J med 0.0438  iters med 40  time med 2.6 s
+   E_oracle         n  4 (+0 solver errors)  init gait  4  qsim gait  2  qsim lift  4  Drake release  4  Drake gait  1  Drake held  3  J med 0.0436  iters med 28  time med 1.7 s
+   F_oracle_s0.003  n 11 (+1 solver errors)  init gait 11  qsim gait  5  qsim lift 11  Drake release 11  Drake gait  3  Drake held  9  J med 0.0424  iters med 25  time med 1.4 s
+   F_oracle_s0.01   n 12 (+0 solver errors)  init gait  7  qsim gait  6  qsim lift 12  Drake release 12  Drake gait  3  Drake held  9  J med 0.0436  iters med 34  time med 1.8 s
+   F_oracle_s0.03   n 12 (+0 solver errors)  init gait  0  qsim gait  8  qsim lift 12  Drake release 12  Drake gait  3  Drake held  7  J med 0.0440  iters med 38  time med 2.4 s
+   F_oracle_s0.1    n  4 (+8 solver errors)  init gait  0  qsim gait  2  qsim lift  4  Drake release  4  Drake gait  1  Drake held  3  J med 0.0437  iters med 39  time med 2.2 s
+   G_timing         n 11 (+1 solver errors)  init gait 11  qsim gait  5  qsim lift 11  Drake release 11  Drake gait  3  Drake held  9  J med 0.0424  iters med 25  time med 1.4 s
+   H_dest           n 11 (+1 solver errors)  init gait  6  qsim gait  6  qsim lift 11  Drake release 11  Drake gait  3  Drake held  8  J med 0.0429  iters med 29  time med 1.2 s
+   I_heuristic      n  4 (+0 solver errors)  init gait  4  qsim gait  2  qsim lift  4  Drake release  4  Drake gait  1  Drake held  3  J med 0.0437  iters med 28  time med 1.1 s
+   J_multistart     n  4 (+0 solver errors)  init gait  0  qsim gait  2  qsim lift  3  Drake release  3  Drake gait  1  Drake held  3  J med 0.3396  iters med 96  time med 4.5 s
+== kappa 3000, objective O0
+   A_zero           n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held  4  J med 0.0123  iters med 16  time med 0.6 s
+   B_warm           n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held  4  J med 0.0123  iters med 1  time med 0.1 s
+   C_random         n 20 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held 20  J med 0.0123  iters med 28  time med 1.4 s
+   D_smooth         n  4 (+16 solver errors)  init gait  0  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held  4  J med 0.0123  iters med 33  time med 1.6 s
+   E_oracle         n  4 (+0 solver errors)  init gait  4  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held  4  J med 0.0123  iters med 18  time med 0.8 s
+   F_oracle_s0.003  n 11 (+1 solver errors)  init gait 11  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held 11  J med 0.0123  iters med 19  time med 0.7 s
+   F_oracle_s0.01   n 12 (+0 solver errors)  init gait  7  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held 12  J med 0.0123  iters med 18  time med 0.7 s
+   F_oracle_s0.03   n 12 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held 12  J med 0.0123  iters med 24  time med 1.2 s
+   F_oracle_s0.1    n  4 (+8 solver errors)  init gait  0  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held  4  J med 0.0123  iters med 30  time med 1.7 s
+   G_timing         n 11 (+1 solver errors)  init gait 11  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held 11  J med 0.0123  iters med 17  time med 0.8 s
+   H_dest           n 11 (+1 solver errors)  init gait  6  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held 11  J med 0.0123  iters med 17  time med 0.8 s
+   I_heuristic      n  4 (+0 solver errors)  init gait  4  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held  4  J med 0.0123  iters med 16  time med 0.7 s
+   J_multistart     n  4 (+0 solver errors)  init gait  0  qsim gait  0  qsim lift  0  Drake release  0  Drake gait  0  Drake held  4  J med 0.0609  iters med 96  time med 5.5 s

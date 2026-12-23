@@ -1,0 +1,116 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+
+demo_index_d+25_t200_g10, k100: J_O1 over lift gap (rows, mm) x relocation (cols, deg); marks: G = Drake gait, r = Drake release w/o gait, x = Drake not held, q = qsim gait
+                0         5        10        15        20        25        30
+     0    0.95      1.24      1.80      2.88      4.99 x    8.64 xq  14.47 x 
+     1    0.98      1.20      1.66      2.57      4.30 x    7.44 xq  12.58 x 
+     2    1.02      1.18      1.55      2.30      3.74 xq   6.43 xq  10.95 x 
+     3    1.06      1.18      1.48      2.09      3.29 xq   5.57 xq   9.53 x 
+     5    1.14      1.22      1.39      1.81      2.66  q   4.30 xq   7.32 xq
+     7    1.21r     1.28r     1.38      1.65      2.25  q   3.42  q   5.65  q
+    10    1.30r     1.36r     1.44r     1.58G     1.92G q   2.65G q   4.08G q
+    15    1.36r     1.44r     1.53r     1.64r     1.78G q   2.07G q   2.72G q
+    20    1.34r     1.41r     1.49r     1.61r     1.74G q   1.90G q   1.88G q
+
+demo_index_d+25_t200_g10, k3000: J_O1 over lift gap (rows, mm) x relocation (cols, deg); marks: G = Drake gait, r = Drake release w/o gait, x = Drake not held, q = qsim gait
+                0         5        10        15        20        25        30
+     0    0.36      0.52      0.80      1.89      4.62 x    8.92rx   14.97rx 
+     1    0.40      0.50      0.72      1.51      3.77 x    7.61 xq  13.11 xq
+     2    0.43      0.47      0.67      1.19      2.97 x    6.32 xq  11.25 xq
+     3    0.45r     0.46r     0.62      0.98      2.26 x    5.10 xq   9.45 xq
+     5    0.49r     0.51r     0.57r     0.79G     1.38G q   3.30G q   6.65rxq
+     7    0.55r     0.57r     0.61r     0.75G     1.05G q   2.11G q   4.70G q
+    10    0.63r     0.66r     0.71r     0.78r     0.94G q   1.33G q   2.77G q
+    15    0.68r     0.73r     0.80r     0.89r     1.00G q   1.13G q   1.50G q
+    20    0.60r     0.66r     0.75r     0.83r     0.95G q   1.09G q   0.75G q
+  interpolation U(alpha) = (1-alpha) U_opt + alpha U_oracle, kappa 100:
+    alpha 0.0: J   0.060 qsim gait False lift   5.6 mm | Drake held True  release False gait False
+    alpha 0.1: J   0.100 qsim gait False lift   5.5 mm | Drake held True  release False gait False
+    alpha 0.2: J   0.223 qsim gait False lift   5.5 mm | Drake held True  release False gait False
+    alpha 0.3: J   0.448 qsim gait False lift   5.7 mm | Drake held True  release False gait False
+    alpha 0.4: J   0.749 qsim gait False lift   6.5 mm | Drake held True  release False gait False
+    alpha 0.5: J   1.115 qsim gait False lift   7.4 mm | Drake held True  release False gait False
+    alpha 0.6: J   1.497 qsim gait False lift   8.3 mm | Drake held True  release False gait False
+    alpha 0.7: J   1.846 qsim gait True  lift   9.3 mm | Drake held True  release False gait False
+    alpha 0.8: J   2.133 qsim gait True  lift  10.4 mm | Drake held True  release False gait False
+    alpha 0.9: J   2.369 qsim gait True  lift  11.5 mm | Drake held True  release False gait False
+    alpha 1.0: J   2.577 qsim gait True  lift  12.8 mm | Drake held True  release True  gait True 
+  interpolation U(alpha) = (1-alpha) U_opt + alpha U_oracle, kappa 3000:
+    alpha 0.0: J   0.045 qsim gait False lift   4.6 mm | Drake held True  release True  gait False
+    alpha 0.1: J   0.069 qsim gait True  lift   4.1 mm | Drake held True  release True  gait True 
+    alpha 0.2: J   0.154 qsim gait True  lift   4.4 mm | Drake held True  release True  gait True 
+    alpha 0.3: J   0.307 qsim gait True  lift   5.3 mm | Drake held True  release True  gait True 
+    alpha 0.4: J   0.540 qsim gait True  lift   6.2 mm | Drake held True  release True  gait True 
+    alpha 0.5: J   0.850 qsim gait True  lift   7.1 mm | Drake held True  release True  gait True 
+    alpha 0.6: J   1.204 qsim gait True  lift   7.9 mm | Drake held True  release True  gait True 
+    alpha 0.7: J   1.508 qsim gait True  lift   8.9 mm | Drake held True  release True  gait True 
+    alpha 0.8: J   1.463 qsim gait True  lift  10.1 mm | Drake held True  release True  gait True 
+    alpha 0.9: J   1.353 qsim gait True  lift  11.4 mm | Drake held True  release True  gait True 
+    alpha 1.0: J   1.269 qsim gait True  lift  12.7 mm | Drake held True  release True  gait True 
+
+demo_thumb_d+25_t200_g10, k100: J_O1 over lift gap (rows, mm) x relocation (cols, deg); marks: G = Drake gait, r = Drake release w/o gait, x = Drake not held, q = qsim gait
+                0         5        10        15        20        25        30
+     0    0.85      2.43      7.17     16.97 x   34.93rx   64.09rx  106.48rx 
+     1    0.78      1.99      6.12     15.37 x   33.23rx   62.92rx  105.66rx 
+     2    0.76      1.58      4.85     13.15     30.63rx   61.27rx  104.91rx 
+     3    0.83      1.29      3.55     10.39 x   26.67rx   58.63rx  104.08rx 
+     5    1.45r     1.46r     1.84      5.04 x   15.40 x   44.03rx   98.91rx 
+     7    2.34r     2.41r     2.04G     2.26rx    6.82rx   21.25rx   69.50rx 
+    10    3.58r     3.81r     3.51r     2.71G q   2.42rxq   7.52rxq  25.62rx 
+    15    4.77r     4.90r     4.97r     4.39G q   3.58G q   2.54rxq   5.59rxq
+    20    5.61r     5.34r     4.96r     4.96G q   4.38G q   3.47G q   2.89rxq
+
+demo_thumb_d+25_t200_g10, k3000: J_O1 over lift gap (rows, mm) x relocation (cols, deg); marks: G = Drake gait, r = Drake release w/o gait, x = Drake not held, q = qsim gait
+                0         5        10        15        20        25        30
+     0    0.50      1.84      6.27rx   16.60rx   35.60rx   65.85rx  108.05rx 
+     1    0.51r     1.05 x    4.36 x   14.63rx   35.69rx   66.39rx  108.41rx 
+     2    0.53r     0.54r     2.36rx    9.58rx   34.75rx   67.51rx  109.12rx 
+     3    0.55r     0.52r     1.08rx    5.74rx   23.52rx   67.42rx  109.47rx 
+     5    0.61r     0.57r     0.53r     1.47rx    7.53rx   39.17rx  107.98rx 
+     7    0.68r     0.64r     0.59r     0.54G     2.30rxq   9.85rx   64.52rx 
+    10    0.79r     0.75r     0.70r     0.64G     0.59G q       ERR  11.81rx 
+    15    1.01r     0.99r     0.94G     0.87G     0.80G q   0.76G q       ERR
+    20    1.42r     1.18r     1.15r     1.03G     0.96G q   0.87G q   0.99G q
+  interpolation U(alpha) = (1-alpha) U_opt + alpha U_oracle, kappa 100:
+    alpha 0.0: J   0.204 qsim gait False lift   7.4 mm | Drake held False release True  gait False
+    alpha 0.1: J   0.788 qsim gait False lift   6.1 mm | Drake held True  release False gait False
+    alpha 0.2: J   2.498 qsim gait True  lift   5.0 mm | Drake held True  release False gait False
+    alpha 0.3: J   5.343 qsim gait False lift   4.6 mm | Drake held True  release False gait False
+    alpha 0.4: J   8.969 qsim gait False lift   4.4 mm | Drake held False release False gait False
+    alpha 0.5: J  12.608 qsim gait False lift   4.5 mm | Drake held False release False gait False
+    alpha 0.6: J  15.123 qsim gait False lift   5.0 mm | Drake held False release True  gait False
+    alpha 0.7: J  15.689 qsim gait False lift   5.7 mm | Drake held False release True  gait False
+    alpha 0.8: J  14.187 qsim gait False lift   6.9 mm | Drake held False release True  gait False
+    alpha 0.9: J  11.126 qsim gait False lift   8.6 mm | Drake held False release True  gait False
+    alpha 1.0: J   7.303 qsim gait True  lift  10.7 mm | Drake held False release True  gait False
+  interpolation U(alpha) = (1-alpha) U_opt + alpha U_oracle, kappa 3000:
+    alpha 0.0: J   0.178 qsim gait True  lift   7.4 mm | Drake held False release True  gait False
+    alpha 0.1: J   0.359 qsim gait True  lift   6.4 mm | Drake held False release True  gait False
+    alpha 0.2: J   0.968 qsim gait True  lift   5.5 mm | Drake held False release True  gait False
+    alpha 0.3: J   2.193 qsim gait True  lift   4.6 mm | Drake held True  release True  gait True 
+    alpha 0.4: J   4.620 qsim gait False lift   4.5 mm | Drake held True  release True  gait True 
+    alpha 0.5: J   8.388 qsim gait False lift   4.5 mm | Drake held True  release True  gait True 
+    alpha 0.6: J  13.266 qsim gait False lift   4.6 mm | Drake held False release True  gait False
+    alpha 0.7: J  14.092 qsim gait False lift   5.5 mm | Drake held False release True  gait False
+    alpha 0.8: J  11.368 qsim gait False lift   6.7 mm | Drake held False release True  gait False
+    alpha 0.9: J   6.820 qsim gait False lift   8.7 mm | Drake held False release True  gait False
+    alpha 1.0: J   2.636 qsim gait True  lift  11.0 mm | Drake held False release True  gait False

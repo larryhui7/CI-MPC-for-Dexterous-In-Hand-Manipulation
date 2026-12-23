@@ -1,0 +1,64 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+  CLOSED LOOP V0: errors 0 | held 14 release 2 recontact 2 GAIT 0 / 16 | plan failures 0; solve 528 ms/step
+  CLOSED LOOP V6: errors 0 | held 13 release 5 recontact 3 GAIT 2 / 16 | plan failures 2; solve 1148 ms/step
+Corrections, Task A family (16 tasks, DDP from zero inputs, open-loop Drake execution, contact ctrl)
+  V0 kappa    100 h  0.1 term x1    : errors  0 | Drake held 14 release  2 recontact  2 shift>=15 11 GAIT  0 / 16 | qsim gait  0 | solve med 0.7 s, 16 it
+      index : gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      middle: gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      ring  : gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      thumb : gait [0, 0, 0, 0]  held [1, 1, 0, 0]
+  V1 kappa   3000 h  0.1 term x1    : errors  0 | Drake held 11 release 16 recontact  6 shift>=15 13 GAIT  2 / 16 | qsim gait  5 | solve med 2.0 s, 32 it
+      index : gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      middle: gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      ring  : gait [1, 0, 1, 0]  held [1, 1, 1, 0]
+      thumb : gait [0, 0, 0, 0]  held [0, 0, 0, 0]
+  V2 kappa    100 h 0.05 term x1    : errors  0 | Drake held 15 release  1 recontact  1 shift>=15  7 GAIT  0 / 16 | qsim gait  0 | solve med 3.1 s, 34 it
+      index : gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      middle: gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      ring  : gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      thumb : gait [0, 0, 0, 0]  held [1, 1, 1, 0]
+  V3 kappa   3000 h 0.05 term x1    : errors  0 | Drake held 13 release 12 recontact  6 shift>=15 13 GAIT  5 / 16 | qsim gait  5 | solve med 5.7 s, 40 it
+      index : gait [0, 0, 1, 1]  held [1, 1, 1, 1]
+      middle: gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      ring  : gait [1, 0, 1, 1]  held [1, 1, 1, 1]
+      thumb : gait [0, 0, 0, 0]  held [1, 0, 0, 0]
+  V4 kappa   3000 h 0.05 term x100  : errors  0 | Drake held 11 release 14 recontact 12 shift>=15 15 GAIT  9 / 16 | qsim gait  8 | solve med 8.3 s, 61 it
+      index : gait [1, 0, 1, 1]  held [1, 1, 1, 1]
+      middle: gait [1, 0, 1, 1]  held [1, 1, 1, 1]
+      ring  : gait [1, 1, 1, 0]  held [1, 1, 1, 0]
+      thumb : gait [0, 0, 0, 0]  held [0, 0, 0, 0]
+  V5 kappa    100 h  0.1 term x100  : errors  0 | Drake held 11 release  3 recontact  3 shift>=15 14 GAIT  0 / 16 | qsim gait 13 | solve med 1.4 s, 27 it
+      index : gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      middle: gait [0, 0, 0, 0]  held [1, 1, 1, 1]
+      ring  : gait [0, 0, 0, 0]  held [1, 1, 0, 0]
+      thumb : gait [0, 0, 0, 0]  held [0, 1, 0, 0]
+  V6 kappa   3000 h  0.1 term x100  : errors  0 | Drake held  9 release 16 recontact 12 shift>=15 15 GAIT  9 / 16 | qsim gait 13 | solve med 3.2 s, 40 it
+      index : gait [1, 1, 1, 1]  held [1, 1, 1, 1]
+      middle: gait [1, 1, 1, 1]  held [1, 1, 1, 1]
+      ring  : gait [1, 0, 0, 0]  held [1, 0, 0, 0]
+      thumb : gait [0, 0, 0, 0]  held [0, 0, 0, 0]

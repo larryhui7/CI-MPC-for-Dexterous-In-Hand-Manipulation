@@ -1,0 +1,15 @@
+Task C: fixed-contact (sticking) rotation about world z, joints within limits
+  nominal centre, direction +1: theta_max 42 deg (limited by thumb, IK residual 0.8 mm), min joint margin 0.07950560799989924
+  nominal centre, direction -1: theta_max 54 deg (limited by middle, IK residual 0.7 mm), min joint margin 0.0029808619561225574
+  best centre offset within +-10 mm, direction +1: theta_max 56 deg at offset [10.0, 10.0, -10.0] mm (limited by thumb)
+  best centre offset within +-10 mm, direction -1: theta_max 74 deg at offset [10.0, -10.0, 0.0] mm (limited by thumb)
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+
+Experiment 10: unmodified CI-MPC, omega_ref 0.29 rad/s, 22 s (365 deg commanded)
+  qsim          rotation   365.5 (max  365.5) deg; t(90/180/360) {90: 5.5, 180: 10.9, 360: 21.700000000000003}; release events [0, 0, 0, 0]; contact shift on ball [-364, -356, -358, -357] deg; joint margin min 0.189; pos dev max 0.3 mm; dropped False
+  exact         rotation   365.3 (max  365.3) deg; t(90/180/360) {90: 5.4, 180: 10.9, 360: 21.700000000000003}; release events [2, 16, 13, 14]; contact shift on ball [-354, -365, -346, -368] deg; joint margin min 0.189; pos dev max 1.2 mm; dropped False
+  drake_contact rotation   365.4 (max  365.4) deg; t(90/180/360) {90: 5.5, 180: 10.8, 360: 21.6}; release events [0, 0, 0, 0]; contact shift on ball [-356, -357, -341, -361] deg; joint margin min 0.189; pos dev max 2.9 mm; dropped False
+  drake_osc     rotation   398.0 (max  407.7) deg; t(90/180/360) {90: 5.4, 180: 10.9, 360: 20.700000000000003}; release events [2, 1, 1, 1]; contact shift on ball [-321, -387, -450, -598] deg; joint margin min 0.002; pos dev max 2544.9 mm; dropped True
+  qsim_kappa3000 rotation   365.5 (max  365.5) deg; t(90/180/360) {90: 5.5, 180: 10.9, 360: 21.700000000000003}; release events [0, 0, 1, 1]; contact shift on ball [-315, -230, -320, -356] deg; joint margin min -0.260; pos dev max 1.1 mm; dropped False
+  drake_contact_kappa3000 rotation -1359.1 (max   94.6) deg; t(90/180/360) {90: 2.2, 180: None, 360: None}; release events [3, 3, 3, 1]; contact shift on ball [+12401, +12331, +12261, +12481] deg; joint margin min -0.000; pos dev max 1970451.8 mm; dropped True
