@@ -1,0 +1,18 @@
+PASS decompose: F_w + F_i = F
+PASS decompose: G F_i = 0
+PASS decompose: G F_w = G F
+PASS weighted decompose: G F_i = 0
+PASS antipodal squeeze is purely internal
+PASS inactive contacts reported as unmatched, not decomposed
+PASS cone projection lands in the cone
+PASS cone projection keeps interior points
+PASS LP allocation meets the wrench
+PASS LP allocation within mu/safety cones and f_min
+PASS planned forces (on the object) point into the object
+PASS gravity variant: g = 0 -> zero planned net vertical force
+PASS default variant identical to the benchmark problem
+PASS hold squeeze falls with kappa (central path; ratio 100 -> 1000 in [3, 10])
+PASS executor + plan policy reproduces the original PT_L (J_P)
+PASS executor without policy = original PT_L
+PASS virtual work: tau_ff . dq = sum F . J dq
+PASS tau_ff logged per tick (all fingers, incl. separated)

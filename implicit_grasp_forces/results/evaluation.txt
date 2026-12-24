@@ -1,0 +1,95 @@
+# Phase 1 crossed execution: paired success differences (cluster bootstrap over instances)
+  free_rot  C - A  +0.053 [+0.006, +0.108] (n 322)  H motion vs L motion, both with L force
+  free_rot  B - A  -0.450 [-0.505, -0.390] (n 322)  H force vs L force, both on L motion
+  free_rot  D - A  -0.450 [-0.505, -0.390] (n 322)  PT_H vs PT_L
+  free_rot  E - A  -0.450 [-0.505, -0.390] (n 322)  zero force vs L force (L motion)
+  free_rot SL - A  -0.065 [-0.168, +0.031] (n 322)  constant 10 N squeeze vs L force (L motion)
+  free_rot SH - D  +0.388 [+0.261, +0.498] (n 322)  squeeze 10 N vs H force (H motion)
+  free_rot SH - A  -0.062 [-0.160, +0.031] (n 322)  H motion + squeeze vs PT_L
+  free_rot  G - A  -0.217 [-0.325, -0.121] (n 322)  min-force LP allocation vs L force
+  free_rot Ce - C  -0.003 [-0.009, +0.000] (n 322)  L force on established contacts only vs raw (H motion)
+  free_rot Cl - C  -0.040 [-0.086, +0.000] (n 322)  L force in local frames vs raw (H motion)
+  reloc     C - A  -0.032 [-0.071, -0.005] (n 557)  H motion vs L motion, both with L force
+  reloc     B - A  -0.329 [-0.418, -0.228] (n 557)  H force vs L force, both on L motion
+  reloc     D - A  -0.303 [-0.401, -0.198] (n 557)  PT_H vs PT_L
+  reloc     E - A  -0.391 [-0.493, -0.282] (n 557)  zero force vs L force (L motion)
+  reloc    SL - A  -0.022 [-0.097, +0.041] (n 557)  constant 10 N squeeze vs L force (L motion)
+  reloc    SH - D  +0.293 [+0.147, +0.428] (n 557)  squeeze 10 N vs H force (H motion)
+  reloc    SH - A  -0.011 [-0.080, +0.046] (n 557)  H motion + squeeze vs PT_L
+  reloc     G - A  -0.214 [-0.298, -0.133] (n 557)  min-force LP allocation vs L force
+  reloc    Ce - C  +0.004 [+0.000, +0.009] (n 557)  L force on established contacts only vs raw (H motion)
+  reloc    Cl - C  +0.092 [+0.039, +0.151] (n 557)  L force in local frames vs raw (H motion)
+  rotz      C - A  -0.005 [-0.038, +0.019] (n 208)  H motion vs L motion, both with L force
+  rotz      B - A  -0.101 [-0.149, -0.058] (n 208)  H force vs L force, both on L motion
+  rotz      D - A  -0.029 [-0.038, -0.019] (n 208)  PT_H vs PT_L
+  rotz      E - A  -0.745 [-0.779, -0.707] (n 208)  zero force vs L force (L motion)
+  rotz     SL - A  -0.418 [-0.567, -0.274] (n 208)  constant 10 N squeeze vs L force (L motion)
+  rotz     SH - D  -0.005 [-0.038, +0.024] (n 208)  squeeze 10 N vs H force (H motion)
+  rotz     SH - A  -0.034 [-0.062, -0.010] (n 208)  H motion + squeeze vs PT_L
+  rotz      G - A  -0.745 [-0.779, -0.707] (n 208)  min-force LP allocation vs L force
+  rotz     Ce - C  -0.019 [-0.058, +0.000] (n 208)  L force on established contacts only vs raw (H motion)
+  rotz     Cl - C  +0.014 [+0.000, +0.034] (n 208)  L force in local frames vs raw (H motion)
+# Phase 3 interventions (same candidates; subset of 632)
+  free_rot   IA_0.0 - IA_1.0   -0.484 [-0.557, -0.406] (n 192)  remove internal force from M_L (keep net wrench)
+  free_rot   IB_1.0 - IB_0.0   +0.500 [+0.417, +0.573] (n 192)  add M_L's internal force to M_H's force (H motion)
+  free_rot       ID - IB_0.0   +0.526 [+0.464, +0.583] (n 192)  M_H wrench + M_L internal vs M_H force (H motion)
+  free_rot  IAh_0.0 - IAh_1.0  -0.536 [-0.583, -0.490] (n 192)  net wrench only vs full L force on H motion
+  free_rot  IG_10.0 - IA_1.0   -0.089 [-0.177, +0.000] (n 192)  M_L wrench + constant 10 N squeeze vs full L force
+  free_rot      IGm - IA_1.0   -0.073 [-0.135, -0.010] (n 192)  M_L wrench + magnitude-matched squeeze vs full L force
+  free_rot       IF - IA_1.0   -0.203 [-0.349, -0.068] (n 192)  max-margin LP allocation vs full L force
+  free_rot Mest_1.0 - IA_1.0   -0.005 [-0.016, +0.000] (n 192)  L force only where gap <= 1 mm vs everywhere
+  free_rot Msep_1.0 - IA_1.0   -0.484 [-0.557, -0.406] (n 192)  L force only where gap > 1 mm vs everywhere
+  free_rot   Mapp_1 - IA_1.0   -0.005 [-0.016, +0.000] (n 192)  approach motion for separated tips instead of force
+  reloc      IA_0.0 - IA_1.0   -0.478 [-0.594, -0.350] (n 320)  remove internal force from M_L (keep net wrench)
+  reloc      IB_1.0 - IB_0.0   +0.344 [+0.216, +0.453] (n 320)  add M_L's internal force to M_H's force (H motion)
+  reloc          ID - IB_0.0   +0.325 [+0.198, +0.444] (n 320)  M_H wrench + M_L internal vs M_H force (H motion)
+  reloc     IAh_0.0 - IAh_1.0  -0.441 [-0.569, -0.304] (n 320)  net wrench only vs full L force on H motion
+  reloc     IG_10.0 - IA_1.0   -0.081 [-0.174, -0.003] (n 320)  M_L wrench + constant 10 N squeeze vs full L force
+  reloc         IGm - IA_1.0   -0.125 [-0.237, -0.019] (n 320)  M_L wrench + magnitude-matched squeeze vs full L force
+  reloc          IF - IA_1.0   -0.191 [-0.301, -0.081] (n 320)  max-margin LP allocation vs full L force
+  reloc    Mest_1.0 - IA_1.0   -0.013 [-0.028, +0.003] (n 320)  L force only where gap <= 1 mm vs everywhere
+  reloc    Msep_1.0 - IA_1.0   -0.478 [-0.594, -0.350] (n 320)  L force only where gap > 1 mm vs everywhere
+  reloc      Mapp_1 - IA_1.0   -0.006 [-0.016, +0.000] (n 320)  approach motion for separated tips instead of force
+  rotz       IA_0.0 - IA_1.0   -0.442 [-0.617, -0.275] (n 120)  remove internal force from M_L (keep net wrench)
+  rotz       IB_1.0 - IB_0.0   -0.008 [-0.050, +0.025] (n 120)  add M_L's internal force to M_H's force (H motion)
+  rotz           ID - IB_0.0   -0.008 [-0.050, +0.025] (n 120)  M_H wrench + M_L internal vs M_H force (H motion)
+  rotz      IAh_0.0 - IAh_1.0  -0.075 [-0.159, -0.008] (n 120)  net wrench only vs full L force on H motion
+  rotz      IG_10.0 - IA_1.0   -0.017 [-0.033, +0.000] (n 120)  M_L wrench + constant 10 N squeeze vs full L force
+  rotz          IGm - IA_1.0   +0.008 [+0.000, +0.025] (n 120)  M_L wrench + magnitude-matched squeeze vs full L force
+  rotz           IF - IA_1.0   -0.775 [-0.800, -0.742] (n 120)  max-margin LP allocation vs full L force
+  rotz     Mest_1.0 - IA_1.0   -0.158 [-0.250, -0.067] (n 120)  L force only where gap <= 1 mm vs everywhere
+  rotz     Msep_1.0 - IA_1.0   -0.775 [-0.800, -0.742] (n 120)  L force only where gap > 1 mm vs everywhere
+  rotz       Mapp_1 - IA_1.0   -0.008 [-0.025, +0.000] (n 120)  approach motion for separated tips instead of force
+  beta curve free_rot IA_   0:0.00 0.25:0.00 0.5:0.20 0.75:0.34 1:0.48 1.25:0.44 1.5:0.41 2:0.39
+  beta curve free_rot IAh_  0:0.00 0.25:0.06 0.5:0.28 0.75:0.40 1:0.54 1.25:0.42 1.5:0.41 2:0.39
+  beta curve free_rot IB_   0:0.00 0.25:0.15 0.5:0.29 0.75:0.36 1:0.50 1.25:0.43 1.5:0.41 2:0.41
+  squeeze curve (M_L wrench + s) free_rot 0:0.00 2:0.00 5:0.02 10:0.40 20:0.38 30:0.39
+  mask Mest_  free_rot 0.1mm:0.34 0.25mm:0.34 0.5mm:0.33 1mm:0.48 2mm:0.48 5mm:0.48 10mm:0.48
+  mask Msep_  free_rot 0.1mm:0.00 0.25mm:0.00 0.5mm:0.00 1mm:0.00 2mm:0.00 5mm:0.00 10mm:0.00
+  mask Msm_   free_rot 0.1mm:0.34 0.25mm:0.33 0.5mm:0.32 1mm:0.49 2mm:0.46 5mm:0.47 10mm:0.48
+  beta curve reloc    IA_   0:0.00 0.25:0.13 0.5:0.40 0.75:0.48 1:0.48 1.25:0.45 1.5:0.39 2:0.32
+  beta curve reloc    IAh_  0:0.00 0.25:0.20 0.5:0.43 0.75:0.44 1:0.44 1.25:0.42 1.5:0.39 2:0.32
+  beta curve reloc    IB_   0:0.14 0.25:0.33 0.5:0.46 0.75:0.48 1:0.48 1.25:0.43 1.5:0.40 2:0.34
+  squeeze curve (M_L wrench + s) reloc    0:0.00 2:0.00 5:0.29 10:0.40 20:0.17 30:0.03
+  mask Mest_  reloc    0.1mm:0.45 0.25mm:0.46 0.5mm:0.47 1mm:0.47 2mm:0.47 5mm:0.47 10mm:0.48
+  mask Msep_  reloc    0.1mm:0.00 0.25mm:0.00 0.5mm:0.00 1mm:0.00 2mm:0.00 5mm:0.00 10mm:0.00
+  mask Msm_   reloc    0.1mm:0.45 0.25mm:0.46 0.5mm:0.46 1mm:0.47 2mm:0.47 5mm:0.48 10mm:0.48
+  beta curve rotz     IA_   0:0.33 0.25:0.65 0.5:0.77 0.75:0.78 1:0.78 1.25:0.78 1.5:0.77 2:0.78
+  beta curve rotz     IAh_  0:0.70 0.25:0.78 0.5:0.78 0.75:0.78 1:0.78 1.25:0.78 1.5:0.78 2:0.78
+  beta curve rotz     IB_   0:0.78 0.25:0.78 0.5:0.78 0.75:0.77 1:0.77 1.25:0.77 1.5:0.78 2:0.78
+  squeeze curve (M_L wrench + s) rotz     0:0.33 2:0.42 5:0.57 10:0.76 20:0.78 30:0.75
+  mask Mest_  rotz     0.1mm:0.00 0.25mm:0.01 0.5mm:0.06 1mm:0.62 2mm:0.72 5mm:0.74 10mm:0.74
+  mask Msep_  rotz     0.1mm:0.38 0.25mm:0.09 0.5mm:0.01 1mm:0.00 2mm:0.00 5mm:0.00 10mm:0.00
+  mask Msm_   rotz     0.1mm:0.01 0.25mm:0.12 0.5mm:0.59 1mm:0.72 2mm:0.73 5mm:0.74 10mm:0.75
+# Dose-response: success vs measured internal force (all PT runs)
+  free_rot bins [F_int N: n, success]: [0,2):3430,0.00 [2,5):1013,0.00 [5,10):985,0.03 [10,15):614,0.12 [15,20):675,0.09 [20,30):1805,0.34 [30,45):4028,0.59 [45,60):1240,0.42 [60,90):1119,0.38 [90,1e+09):351,0.08
+           FE-logit (z = log(1+F_int), standardised): b1 +6.95, b2 -4.66; peak F_int 40.2 N, bootstrap [2.5, 50, 97.5] % [38.7, 40.3, 41.9] (n 15260, 12 informative instances)
+  reloc    bins [F_int N: n, success]: [0,2):4664,0.00 [2,5):1524,0.00 [5,10):1781,0.09 [10,15):1078,0.13 [15,20):870,0.08 [20,30):2724,0.34 [30,45):3206,0.33 [45,60):4787,0.62 [60,90):3574,0.40 [90,1e+09):1510,0.34
+           FE-logit (z = log(1+F_int), standardised): b1 +3.59, b2 -2.25; peak F_int 59.4 N, bootstrap [2.5, 50, 97.5] % [50.8, 58.8, 70.5] (n 25718, 16 informative instances)
+  rotz     bins [F_int N: n, success]: [0,2):7471,0.43 [2,5):734,0.96 [5,10):576,0.96 [10,15):296,0.89 [15,20):128,0.91 [20,30):157,0.83 [30,45):118,0.69 [45,60):51,0.69 [60,90):70,0.67 [90,1e+09):31,0.74
+           FE-logit (z = log(1+F_int), standardised): b1 +3.49, b2 -1.10; peak F_int 8.4 N, bootstrap [2.5, 50, 97.5] % [7.4, 8.4, 9.3] (n 9632, 8 informative instances)
+# Gates
+  G1 force reference dominates motion reference (Free): PASS
+  G2 removing the internal force (net wrench kept) destroys success (Free): PASS
+  G3 adding M_L's internal force to M_H restores success (Free): PASS
+  G4 a constant squeeze is NOT as good as the planned internal force (Free): PASS
