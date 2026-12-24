@@ -1,0 +1,163 @@
+{
+ "rotz": {
+  "n_x_cqdc": 17,
+  "n_x_mcqdc": 18,
+  "n_u": 16,
+  "cqdc": {
+   "step": {
+    "fwd_med_ms": 0.9358334355056286,
+    "fwd_p95_ms": 2.917978912591922,
+    "grad_med_ms": 2.523708390071988,
+    "grad_p95_ms": 12.346233369316904,
+    "fail_rate": 0.0
+   },
+   "mpc": {
+    "solve_med_s": 1.2267082908656448,
+    "solve_max_s": 1.7073272911366075,
+    "iters": 20.0
+   }
+  },
+  "mcqdc": {
+   "step": {
+    "fwd_med_ms": 1.0128954891115427,
+    "fwd_p95_ms": 4.05337114352732,
+    "grad_med_ms": 2.7130829403176904,
+    "grad_p95_ms": 15.992545871995349,
+    "fail_rate": 0.0
+   },
+   "mpc": {
+    "solve_med_s": 1.173918791813776,
+    "solve_max_s": 1.9293772091623396,
+    "iters": 20.0
+   }
+  },
+  "mcqdc_h0.05": {
+   "mpc": {
+    "solve_med_s": 2.262801666976884,
+    "solve_max_s": 2.4931010000873357,
+    "iters": 20.0
+   }
+  },
+  "mcqdc_h0.025": {
+   "mpc": {
+    "solve_med_s": 4.054819958982989,
+    "solve_max_s": 4.227472082944587,
+    "iters": 20.0
+   }
+  }
+ },
+ "rotz_rod": {
+  "n_x_cqdc": 17,
+  "n_x_mcqdc": 18,
+  "n_u": 16,
+  "cqdc": {
+   "step": {
+    "fwd_med_ms": 4.007228999398649,
+    "fwd_p95_ms": 7.550187502056358,
+    "grad_med_ms": 12.695249984972179,
+    "grad_p95_ms": 25.911533401813358,
+    "fail_rate": 0.0
+   },
+   "mpc": {
+    "solve_med_s": 5.145347957964987,
+    "solve_max_s": 5.312456333078444,
+    "iters": 20.0
+   }
+  },
+  "mcqdc": {
+   "step": {
+    "fwd_med_ms": 4.04208293184638,
+    "fwd_p95_ms": 6.619341403711587,
+    "grad_med_ms": 12.387666502036154,
+    "grad_p95_ms": 18.361588090192523,
+    "fail_rate": 0.0
+   },
+   "mpc": {
+    "solve_med_s": 3.790235708002001,
+    "solve_max_s": 4.01198700000532,
+    "iters": 20.0
+   }
+  }
+ },
+ "free": {
+  "n_x_cqdc": 23,
+  "n_x_mcqdc": 29,
+  "n_u": 16,
+  "cqdc": {
+   "step": {
+    "fwd_med_ms": 1.706520444713533,
+    "fwd_p95_ms": 3.0693607986904663,
+    "grad_med_ms": 3.777562524192035,
+    "grad_p95_ms": 5.914443824440236,
+    "fail_rate": 0.0
+   },
+   "mpc": {
+    "solve_med_s": 1.3609941671602428,
+    "solve_max_s": 1.5007552918978035,
+    "iters": 20.0
+   }
+  },
+  "mcqdc": {
+   "step": {
+    "fwd_med_ms": 1.7081873957067728,
+    "fwd_p95_ms": 3.351566649507731,
+    "grad_med_ms": 3.7863129982724786,
+    "grad_p95_ms": 6.5753994160331555,
+    "fail_rate": 0.0
+   },
+   "mpc": {
+    "solve_med_s": 1.5136510420124978,
+    "solve_max_s": 1.6979212500154972,
+    "iters": 20.0
+   }
+  },
+  "mcqdc_h0.05": {
+   "mpc": {
+    "solve_med_s": 7.752687416039407,
+    "solve_max_s": 8.13387079210952,
+    "iters": 20.0
+   }
+  },
+  "mcqdc_h0.025": {
+   "mpc": {
+    "solve_med_s": 8.37686145817861,
+    "solve_max_s": 8.379623542074114,
+    "iters": 20.0
+   }
+  }
+ },
+ "free_rod": {
+  "n_x_cqdc": 23,
+  "n_x_mcqdc": 29,
+  "n_u": 16,
+  "cqdc": {
+   "step": {
+    "fwd_med_ms": 8.133625146001577,
+    "fwd_p95_ms": 13.310145144350825,
+    "grad_med_ms": 19.30556248407811,
+    "grad_p95_ms": 26.25727300764991,
+    "fail_rate": 0.0
+   },
+   "mpc": {
+    "solve_med_s": 5.261757541913539,
+    "solve_max_s": 5.4312170839402825,
+    "iters": 13.0
+   }
+  },
+  "mcqdc": {
+   "step": {
+    "fwd_med_ms": 8.481374476104975,
+    "fwd_p95_ms": 13.568033371120682,
+    "grad_med_ms": 20.34708356950432,
+    "grad_p95_ms": 28.35745416814461,
+    "fail_rate": 0.0
+   },
+   "mpc": {
+    "solve_med_s": 12.214876875048503,
+    "solve_max_s": 12.3306123749353,
+    "iters": 19.0
+   }
+  }
+ },
+ "note": "single process, BLAS threads 1, but measured while an unrelated parallel job loaded the machine (load average 45-112 on 18 cores): absolute times pessimistic, only CQDC/MCQDC ratios meaningful"
+}

@@ -1,0 +1,6 @@
+120 runs, 120 to do
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+INFO:drake:SCS returns code 2, with message "SCS solved inaccurate".
+
+done 179 s
