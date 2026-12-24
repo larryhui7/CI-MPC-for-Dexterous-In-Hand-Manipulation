@@ -1,0 +1,59 @@
+demo_index_d+15_t200_g10: done (1 s)
+demo_index_d+25_t100_g10: done (2 s)
+demo_index_d+25_t200_g10: done (3 s)
+demo_index_d+25_t200_g20: done (4 s)
+demo_index_d+25_t200_g5: done (5 s)
+demo_index_d+25_t300_g10: done (6 s)
+demo_index_d+25_t400_g10: done (7 s)
+demo_index_d+35_t200_g10: done (8 s)
+demo_index_d-25_t200_g10: done (9 s)
+demo_middle_d+15_t200_g10: done (10 s)
+demo_middle_d+25_t100_g10: done (11 s)
+demo_middle_d+25_t200_g10: done (12 s)
+demo_middle_d+25_t200_g20: done (13 s)
+demo_middle_d+25_t200_g5: done (15 s)
+demo_middle_d+25_t300_g10: done (16 s)
+demo_middle_d+25_t400_g10: done (17 s)
+demo_middle_d+35_t200_g10: done (18 s)
+demo_middle_d-25_t200_g10: done (19 s)
+demo_ring_d+15_t200_g10: done (20 s)
+demo_ring_d+25_t100_g10: done (21 s)
+demo_ring_d+25_t200_g10: done (22 s)
+demo_ring_d+25_t200_g20: done (23 s)
+demo_ring_d+25_t200_g5: done (24 s)
+demo_ring_d+25_t300_g10: done (24 s)
+demo_ring_d+25_t400_g10: done (25 s)
+demo_ring_d+35_t200_g10: done (26 s)
+demo_ring_d-25_t200_g10: done (27 s)
+demo_thumb_d+15_t200_g10: done (28 s)
+demo_thumb_d+25_t100_g10: done (29 s)
+demo_thumb_d+25_t200_g10: done (30 s)
+demo_thumb_d+25_t200_g20: done (31 s)
+demo_thumb_d+25_t200_g5: done (32 s)
+demo_thumb_d+25_t300_g10: done (34 s)
+demo_thumb_d+25_t400_g10: done (35 s)
+demo_thumb_d+35_t200_g10: done (36 s)
+demo_thumb_d-25_t200_g10: done (37 s)
+
+(A) one-step predictions from Drake states
+  steps 684, lifted gaiting-finger steps 82 (Drake force there = 0)
+  cqdc             lifted F med  27.12 p90  42.66 max  84.62 N | obj err all: pos med 0.36 mm rot med 0.91 deg | lifted: pos med 0.97 rot med 1.84 deg (p90 3.68) | 3.0 ms, iters med 1 max 1 | solve errors 0
+  cqdc3000         lifted F med  26.62 p90  42.45 max  86.38 N | obj err all: pos med 0.19 mm rot med 0.29 deg | lifted: pos med 0.82 rot med 1.41 deg (p90 2.62) | 4.5 ms, iters med 1 max 1 | solve errors 1
+  exact            lifted F med  26.63 p90  42.84 max  86.55 N | obj err all: pos med 0.19 mm rot med 0.28 deg | lifted: pos med 0.81 rot med 1.38 deg (p90 2.55) | 0.6 ms, iters med 1 max 1 | solve errors 0
+  desaxce          lifted F med   3.27 p90   4.81 max   8.36 N | obj err all: pos med 0.30 mm rot med 0.79 deg | lifted: pos med 0.73 rot med 0.69 deg (p90 1.08) | 9.6 ms, iters med 4 max 8 | solve errors 0
+  selective        lifted F med   3.28 p90   4.83 max   8.45 N | obj err all: pos med 0.32 mm rot med 0.90 deg | lifted: pos med 0.74 rot med 0.74 deg (p90 1.14) | 5.8 ms, iters med 2 max 9 | solve errors 0
+  desaxce_exact    lifted F med   0.00 p90   0.00 max   0.00 N | obj err all: pos med 0.19 mm rot med 0.27 deg | lifted: pos med 0.37 rot med 0.23 deg (p90 0.37) | 1.0 ms, iters med 2 max 31 | solve errors 0
+  selective_exact  lifted F med   0.00 p90   0.00 max   0.00 N | obj err all: pos med 0.19 mm rot med 0.27 deg | lifted: pos med 0.37 rot med 0.23 deg (p90 0.37) | 0.9 ms, iters med 2 max 31 | solve errors 0
+
+(B) law vs exact Anitescu force on lifted gaiting-tip contacts
+  law_free: n=82, active exact 68, activation agreement 0.829, median |err| 16.68 N, median rel err (active) 0.894, corr -0.020
+  law_loo: n=82, active exact 68, activation agreement 0.171, median |err| 18.83 N, median rel err (active) 1.000, corr 0.877
+
+(C) open-loop rollouts of the Drake demos' targets
+  cqdc             ok 36/36 | end pos err med 1.7 mm, rot err med 3.8 deg (max 16.2) | demos with >= 1 lifted step 0/36
+  cqdc3000         ok 33/36 | end pos err med 0.5 mm, rot err med 1.6 deg (max 35.0) | demos with >= 1 lifted step 5/33
+  exact            ok 36/36 | end pos err med 0.8 mm, rot err med 2.2 deg (max 40.8) | demos with >= 1 lifted step 11/36
+  desaxce          ok 36/36 | end pos err med 1.6 mm, rot err med 2.7 deg (max 8.0) | demos with >= 1 lifted step 0/36
+  selective        ok 36/36 | end pos err med 1.4 mm, rot err med 2.5 deg (max 6.6) | demos with >= 1 lifted step 0/36
+  desaxce_exact    ok 36/36 | end pos err med 0.3 mm, rot err med 0.7 deg (max 2.0) | demos with >= 1 lifted step 36/36
+  selective_exact  ok 36/36 | end pos err med 0.3 mm, rot err med 0.7 deg (max 1.7) | demos with >= 1 lifted step 36/36

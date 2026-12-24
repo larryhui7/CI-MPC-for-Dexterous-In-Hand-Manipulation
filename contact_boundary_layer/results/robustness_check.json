@@ -1,0 +1,20 @@
+{
+ "kappa100": {
+  "qsim": 0,
+  "replica_cqdc": 0,
+  "replica_selective": 0,
+  "replica_desaxce": 0,
+  "qsim_exact": 0,
+  "replica_exact": 0,
+  "replica_desaxce_exact": 0
+ },
+ "kappa3000": {
+  "qsim": 2,
+  "replica_cqdc": 7,
+  "replica_selective": 26,
+  "replica_desaxce": 41,
+  "qsim_exact": 0,
+  "replica_exact": 0,
+  "replica_desaxce_exact": 0
+ }
+}

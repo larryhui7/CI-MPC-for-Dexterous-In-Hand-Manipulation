@@ -1,0 +1,30 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+Task B B0 : rotation   365.4 (max  365.4) deg | dropped False | t(90/180/360) {90: 5.5, 180: 10.8, 360: 21.6} | releases [0, 0, 0, 0] | plan fails 0 | solve 1188 ms/step | wall 5 min
+Task B B1 : rotation -1359.1 (max   94.6) deg | dropped True | t(90/180/360) {90: 2.2, 180: None, 360: None} | releases [3, 3, 3, 1] | plan fails 1 | solve 704 ms/step | wall 3 min
+Task B F1 : rotation   365.7 (max  365.7) deg | dropped False | t(90/180/360) {90: 5.5, 180: 10.8, 360: 21.8} | releases [0, 0, 0, 0] | plan fails 0 | solve 16391 ms/step | wall 60 min
+Task B F2 : rotation    -3.4 (max  163.5) deg | dropped True | t(90/180/360) {90: 5.6000000000000005, 180: None, 360: None} | releases [3, 1, 1, 1] | plan fails 1 | solve 1381 ms/step | wall 6 min
+Task B F3 : rotation 19471.0 (max 19471.0) deg | dropped True | t(90/180/360) {90: 0.30000000000000004, 180: 0.4, 360: 0.6000000000000001} | releases [1, 2, 1, 2] | plan fails 115 | solve 3213 ms/step | wall 6 min
+Task B F4 : rotation    25.5 (max  144.7) deg | dropped True | t(90/180/360) {90: 20.6, 180: None, 360: None} | releases [2, 3, 2, 1] | plan fails 176 | solve 8822 ms/step | wall 7 min
+Rod    B0 : rotation   162.9 / 362 deg (45 %) | real releases 7 | plan fails 11 | solve 3876 ms/step
+Rod    B1 : rotation   106.2 / 362 deg (29 %) | real releases 6 | plan fails 15 | solve 9384 ms/step
+Rod    F1 : rotation   157.4 / 362 deg (43 %) | real releases 6 | plan fails 54 | solve 38808 ms/step
+Rod    F2 : rotation   169.9 / 362 deg (47 %) | real releases 10 | plan fails 52 | solve 33844 ms/step
+Rod    F3 : rotation   116.8 / 362 deg (32 %) | real releases 3 | plan fails 57 | solve 64250 ms/step
+Rod    F4 : rotation    43.8 / 362 deg (12 %) | real releases 3 | plan fails 74 | solve 31655 ms/step
+Task B H0 : rotation   364.8 (max  364.8) deg | dropped False | t(90/180/360) {90: 5.550000000000001, 180: 10.850000000000001, 360: 21.75} | releases None | plan fails 0 | solve 1624 ms/step | wall 12 min
+Task B H1 : rotation 10522.1 (max 10522.1) deg | dropped True | t(90/180/360) {90: 5.4, 180: 5.75, 360: 5.95} | releases None | plan fails 0 | solve 1221 ms/step | wall 9 min
+Task B K0 : rotation -3712.7 (max  116.6) deg | dropped True | t(90/180/360) {90: 4.4, 180: None, 360: None} | releases None | plan fails 0 | solve 351 ms/step | wall 2 min
+Task B K1 : rotation 14370.0 (max 14370.0) deg | dropped True | t(90/180/360) {90: 4.4, 180: 4.4, 360: 4.800000000000001} | releases None | plan fails 0 | solve 679 ms/step | wall 3 min

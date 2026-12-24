@@ -1,0 +1,76 @@
+sweep g done (1 s)
+sweep D done (2 s)
+sweep Dn done (3 s)
+sweep mu done (4 s)
+sweep h done (4 s)
+sweep kappa done (5 s)
+sweep K done (6 s)
+sweep k_s done (6 s)
+
+nominal-point sweeps: normal force [N] / object rot error vs ref [deg]
+== g
+  g=-0.0005  ref   0.00 law  28.21 | cqdc: 30.02/ 4.03 cqdc3000: 28.27/ 4.04 exact: 28.21/ 4.04 desaxce:  2.50/ 0.36 desaxce_k:  8.61/ 1.11 oneshot:  1.00/ 0.14 oneshot_k:  5.42/ 0.67 selective_k: 30.02/ 4.03
+  g=0        ref   0.00 law  27.21 | cqdc: 28.99/ 3.90 cqdc3000: 27.27/ 3.90 exact: 27.21/ 3.90 desaxce:  0.01/ 0.00 desaxce_k:  7.28/ 0.93 oneshot:  0.00/ 0.00 oneshot_k:  4.88/ 0.59 selective_k:  7.28/ 0.93
+  g=0.002    ref   0.00 law  23.21 | cqdc: 24.92/ 3.36 cqdc3000: 23.26/ 3.32 exact: 23.21/ 3.32 desaxce:  0.00/ 0.00 desaxce_k:  3.94/ 0.46 oneshot:  0.00/ 0.00 oneshot_k:  3.26/ 0.37 selective_k:  3.94/ 0.46
+  g=0.005    ref   0.00 law  17.20 | cqdc: 18.99/ 2.55 cqdc3000: 17.27/ 2.47 exact: 17.20/ 2.46 desaxce:  0.00/ 0.00 desaxce_k:  2.16/ 0.22 oneshot:  0.00/ 0.00 oneshot_k:  2.03/ 0.20 selective_k:  2.16/ 0.22
+  g=0.01     ref   0.00 law   7.20 | cqdc:  9.85/ 1.29 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.23/ 0.10 selective_k:  1.25/ 0.10
+  g=0.015    ref   0.00 law   0.00 | cqdc:  3.66/ 0.42 cqdc3000:  0.23/ 0.03 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  0.90/ 0.06 oneshot:  0.00/ 0.00 oneshot_k:  0.89/ 0.06 selective_k:  0.90/ 0.06
+  g=0.02     ref   0.00 law   0.00 | cqdc:  1.71/ 0.16 cqdc3000:  0.06/ 0.01 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  0.71/ 0.04 oneshot:  0.00/ 0.00 oneshot_k:  0.71/ 0.04 selective_k:  0.71/ 0.04
+  g=0.024    ref   0.00 law   0.00 | cqdc:  1.19/ 0.09 cqdc3000:  0.04/ 0.00 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  0.61/ 0.03 oneshot:  0.00/ 0.00 oneshot_k:  0.61/ 0.03 selective_k:  0.61/ 0.03
+== D
+  D=0        ref   0.00 law   0.00 | cqdc:  1.93/ 0.00 cqdc3000:  0.07/ 0.00 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.93/ 0.00 oneshot:  0.00/ 0.00 oneshot_k:  1.93/ 0.00 selective_k:  1.93/ 0.00
+  D=0.002    ref   0.00 law   0.00 | cqdc:  1.99/ 0.05 cqdc3000:  0.07/ 0.00 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.67/ 0.04 oneshot:  0.00/ 0.00 oneshot_k:  1.66/ 0.04 selective_k:  1.67/ 0.04
+  D=0.005    ref   0.00 law   0.00 | cqdc:  2.38/ 0.15 cqdc3000:  0.09/ 0.01 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.47/ 0.07 oneshot:  0.00/ 0.00 oneshot_k:  1.46/ 0.07 selective_k:  1.47/ 0.07
+  D=0.0091   ref   0.00 law   0.00 | cqdc:  4.23/ 0.46 cqdc3000:  0.33/ 0.04 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.33/ 0.09 oneshot:  0.00/ 0.00 oneshot_k:  1.31/ 0.09 selective_k:  1.33/ 0.09
+  D=0.0136   ref   0.00 law   7.20 | cqdc:  9.85/ 1.29 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.23/ 0.10 selective_k:  1.25/ 0.10
+  D=0.0182   ref   0.00 law  16.40 | cqdc: 17.99/ 2.47 cqdc3000: 16.46/ 2.35 exact: 16.40/ 2.35 desaxce:  0.00/ 0.00 desaxce_k:  1.19/ 0.11 oneshot:  0.00/ 0.00 oneshot_k:  1.17/ 0.11 selective_k:  1.19/ 0.11
+  D=0.0227   ref   0.00 law  25.41 | cqdc: 26.57/ 3.71 cqdc3000: 25.45/ 3.64 exact: 25.41/ 3.64 desaxce:  0.00/ 0.00 desaxce_k:  1.16/ 0.11 oneshot:  0.00/ 0.00 oneshot_k:  1.14/ 0.11 selective_k:  1.16/ 0.11
+  D=0.03     ref   0.00 law  40.01 | cqdc: 40.84/ 5.77 cqdc3000: 40.04/ 5.73 exact: 40.01/ 5.73 desaxce:  0.00/ 0.00 desaxce_k:  1.12/ 0.12 oneshot:  0.00/ 0.00 oneshot_k:  1.10/ 0.12 selective_k:  1.12/ 0.12
+== Dn
+  Dn=-0.015   ref  15.83 law  37.21 | cqdc: 39.85/ 3.07 cqdc3000: 37.31/ 3.19 exact: 37.21/ 3.19 desaxce: 25.01/ 1.44 desaxce_k: 26.92/ 1.49 oneshot: 10.00/ 0.70 oneshot_k: 12.26/ 0.51 selective_k: 26.92/ 1.49
+  Dn=-0.0105  ref   0.00 law  28.21 | cqdc: 30.02/ 4.03 cqdc3000: 28.27/ 4.04 exact: 28.21/ 4.04 desaxce:  2.50/ 0.36 desaxce_k:  8.61/ 1.11 oneshot:  1.00/ 0.14 oneshot_k:  5.42/ 0.67 selective_k:  8.61/ 1.11
+  Dn=-0.008   ref   0.00 law  23.21 | cqdc: 24.92/ 3.36 cqdc3000: 23.26/ 3.32 exact: 23.21/ 3.32 desaxce:  0.00/ 0.00 desaxce_k:  3.94/ 0.46 oneshot:  0.00/ 0.00 oneshot_k:  3.26/ 0.37 selective_k:  3.94/ 0.46
+  Dn=-0.005   ref   0.00 law  17.20 | cqdc: 18.99/ 2.55 cqdc3000: 17.27/ 2.47 exact: 17.20/ 2.46 desaxce:  0.00/ 0.00 desaxce_k:  2.16/ 0.22 oneshot:  0.00/ 0.00 oneshot_k:  2.03/ 0.20 selective_k:  2.16/ 0.22
+  Dn=0        ref   0.00 law   7.20 | cqdc:  9.85/ 1.29 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.23/ 0.10 selective_k:  1.25/ 0.10
+  Dn=0.005    ref   0.00 law   0.00 | cqdc:  3.66/ 0.42 cqdc3000:  0.23/ 0.03 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  0.90/ 0.06 oneshot:  0.00/ 0.00 oneshot_k:  0.89/ 0.06 selective_k:  0.90/ 0.06
+== mu
+  mu=0.25     ref   0.00 law   0.00 | cqdc:  2.14/ 0.02 cqdc3000:  0.08/ 0.00 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.55/ 0.01 oneshot:  0.00/ 0.00 oneshot_k:  1.55/ 0.01 selective_k:  1.55/ 0.01
+  mu=0.5      ref   0.00 law   0.00 | cqdc:  3.10/ 0.14 cqdc3000:  0.12/ 0.01 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.39/ 0.04 oneshot:  0.00/ 0.00 oneshot_k:  1.39/ 0.04 selective_k:  1.39/ 0.04
+  mu=1        ref   0.00 law   7.20 | cqdc:  9.85/ 1.29 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.23/ 0.10 selective_k:  1.25/ 0.10
+  mu=1.5      ref   0.00 law  11.89 | cqdc: 13.40/ 2.70 cqdc3000: 11.94/ 2.56 exact: 11.89/ 2.55 desaxce:  0.00/ 0.00 desaxce_k:  1.18/ 0.17 oneshot:  0.00/ 0.00 oneshot_k:  1.13/ 0.16 selective_k:  1.18/ 0.17
+== h
+  h=0.2      ref   0.00 law  34.40 | cqdc: 35.33/ 4.98 cqdc3000: 34.44/ 4.93 exact: 34.40/ 4.93 desaxce:  0.00/ 0.00 desaxce_k:  1.13/ 0.12 oneshot:  0.00/ 0.00 oneshot_k:  1.11/ 0.11 selective_k:  1.13/ 0.12
+  h=0.1      ref   0.00 law   7.20 | cqdc:  9.85/ 1.29 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.23/ 0.10 selective_k:  1.25/ 0.10
+  h=0.05     ref   0.00 law   0.00 | cqdc:  2.92/ 0.25 cqdc3000:  0.12/ 0.01 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.40/ 0.08 oneshot:  0.00/ 0.00 oneshot_k:  1.38/ 0.08 selective_k:  1.40/ 0.08
+  h=0.025    ref   0.00 law   0.00 | cqdc:  2.12/ 0.09 cqdc3000:  0.08/ 0.00 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.56/ 0.05 oneshot:  0.00/ 0.00 oneshot_k:  1.55/ 0.05 selective_k:  1.56/ 0.05
+  h=0.01     ref   0.00 law   0.00 | cqdc:  1.95/ 0.03 cqdc3000:  0.07/ 0.00 exact:  0.00/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  1.74/ 0.03 oneshot:  0.00/ 0.00 oneshot_k:  1.73/ 0.03 selective_k:  1.74/ 0.03
+== kappa
+  kappa=30       ref   0.00 law   7.20 | cqdc: 14.18/ 1.62 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  4.00/ 0.31 oneshot:  0.00/ 0.00 oneshot_k:  3.82/ 0.29 selective_k:  4.00/ 0.31
+  kappa=100      ref   0.00 law   7.20 | cqdc:  9.85/ 1.29 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.23/ 0.10 selective_k:  1.25/ 0.10
+  kappa=300      ref   0.00 law   7.20 | cqdc:  8.20/ 1.13 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  0.42/ 0.03 oneshot:  0.00/ 0.00 oneshot_k:  0.42/ 0.03 selective_k:  0.42/ 0.03
+  kappa=1000     ref   0.00 law   7.20 | cqdc:  7.52/ 1.06 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  0.13/ 0.01 oneshot:  0.00/ 0.00 oneshot_k:  0.13/ 0.01 selective_k:  0.13/ 0.01
+  kappa=3000     ref   0.00 law   7.20 | cqdc:  7.31/ 1.04 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  0.04/ 0.00 oneshot:  0.00/ 0.00 oneshot_k:  0.04/ 0.00 selective_k:  0.04/ 0.00
+  kappa=10000    ref   0.00 law   7.20 | cqdc:  7.23/ 1.03 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  0.01/ 0.00 oneshot:  0.00/ 0.00 oneshot_k:  0.01/ 0.00 selective_k:  0.01/ 0.00
+== K
+  K=1000     ref   0.00 law   1.57 | cqdc:  3.43/ 0.37 cqdc3000:  1.67/ 0.23 exact:  1.57/ 0.22 desaxce:  0.00/ 0.00 desaxce_k:  1.16/ 0.09 oneshot:  0.00/ 0.00 oneshot_k:  1.11/ 0.08 selective_k:  1.16/ 0.09
+  K=3000     ref   0.00 law   3.72 | cqdc:  6.04/ 0.74 cqdc3000:  3.83/ 0.54 exact:  3.72/ 0.53 desaxce:  0.00/ 0.00 desaxce_k:  1.22/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.19/ 0.09 selective_k:  1.22/ 0.10
+  K=10000    ref   0.00 law   7.20 | cqdc:  9.85/ 1.29 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.23/ 0.10 selective_k:  1.25/ 0.10
+  K=30000    ref   0.00 law   9.82 | cqdc: 12.63/ 1.68 cqdc3000:ERR exact:  9.82/ 1.41 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.24/ 0.10 selective_k:  1.25/ 0.10
+  K=100000   ref   0.00 law  11.25 | cqdc: 14.13/ 1.90 cqdc3000: 11.37/ 1.62 exact: 11.25/ 1.61 desaxce:  0.00/ 0.00 desaxce_k:  1.26/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.24/ 0.10 selective_k:  1.26/ 0.10
+== k_s
+  k_s=0        ref   0.00 law   0.01 | cqdc:  0.29/ 0.00 cqdc3000:  0.05/ 0.00 exact:  0.01/ 0.00 desaxce:  0.00/ 0.00 desaxce_k:  0.28/ 0.00 oneshot:  0.00/ 0.00 oneshot_k:  0.26/ 0.00 selective_k:  0.28/ 0.00
+  k_s=1000     ref   0.00 law   1.57 | cqdc:  3.44/ 0.37 cqdc3000:  1.67/ 0.24 exact:  1.57/ 0.23 desaxce:  0.00/ 0.00 desaxce_k:  1.16/ 0.09 oneshot:  0.00/ 0.00 oneshot_k:  1.11/ 0.08 selective_k:  1.16/ 0.09
+  k_s=10000    ref   0.00 law   7.20 | cqdc:  9.85/ 1.29 cqdc3000:  7.31/ 1.04 exact:  7.20/ 1.03 desaxce:  0.00/ 0.00 desaxce_k:  1.25/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.23/ 0.10 selective_k:  1.25/ 0.10
+  k_s=100000   ref   0.00 law  11.25 | cqdc: 14.12/ 1.89 cqdc3000: 11.36/ 1.62 exact: 11.25/ 1.61 desaxce:  0.00/ 0.00 desaxce_k:  1.26/ 0.10 oneshot:  0.00/ 0.00 oneshot_k:  1.24/ 0.10 selective_k:  1.26/ 0.10
+
+object-Jacobian error ||dobj/dq_cmd (model) - (ref)||_F [m/m, rad/m] (over all sweep points):
+  cqdc         grad err med 5.77 max 9.47 | activation errors 45/46 | time med 1.3 ms | iters med 1 max 1
+  cqdc3000     grad err med 6.99 max 11 | activation errors 42/46 | time med 1.9 ms | iters med 1 max 1
+  exact        grad err med 7.08 max 11.1 | activation errors 31/46 | time med 0.0 ms | iters med 1 max 1
+  desaxce      grad err med 6.41e-08 max 12.5 | activation errors 2/46 | time med 0.1 ms | iters med 3 max 20
+  desaxce_k    grad err med 0.218 max 7.03 | activation errors 43/46 | time med 4.7 ms | iters med 5 max 19
+  oneshot      grad err med 6.41e-08 max 5.01 | activation errors 2/46 | time med 0.0 ms | iters med 1 max 1
+  oneshot_k    grad err med 0.204 max 4.38 | activation errors 43/46 | time med 0.9 ms | iters med 1 max 1
+  selective_k  grad err med 0.218 max 7.03 | activation errors 43/46 | time med 4.7 ms | iters med 5 max 19
+
+boundary-layer law vs exact SOCP: max |err| 5e-06 N over 40 points
