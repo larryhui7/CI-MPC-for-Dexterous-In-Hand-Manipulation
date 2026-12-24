@@ -1,0 +1,162 @@
+
+== rotz: 8 instances, target CR; candidates/instance 26, Drake successes/instance 16.8, instances with any success 8
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | +0.78 [+0.69,+0.84] | +0.59 | 0.81 |  8/8 |  8/8 | 0.23 | 0.65 |  25 |   1 | 5.0
+L3k   | +0.56 [+0.48,+0.63] | +0.41 | 0.71 |  6/8 |  7/8 | 0.51 | 0.64 |  26 |   0 | 5.3
+Lx    | +0.56 [+0.48,+0.62] | +0.41 | 0.71 |  6/8 |  7/8 | 0.44 | 0.64 |  26 |   0 | 7.1
+Msel  | +0.82 [+0.78,+0.86] | +0.65 | 0.84 |  8/8 |  8/8 | 0.27 | 0.65 |  20 |   0 | 94.5
+M1    | +0.64 [+0.55,+0.72] | +0.44 | 0.72 |  7/8 |  8/8 | 0.35 | 0.57 |  20 |   0 | 9.8
+Hk    | +0.89 [+0.86,+0.90] | +0.73 | 0.89 |  8/8 |  8/8 | 0.19 | 0.74 |  20 |   0 | 104.3
+H     | +0.76 [+0.69,+0.84] | +0.62 | 0.81 |  8/8 |  8/8 | 0.25 | 0.61 |  12 |   0 | 16.6
+   paired spearman H-L: -0.012 [-0.138, +0.135]
+   paired pairwise H-L: +0.002 [-0.066, +0.081]
+   paired spearman Hk-L: +0.109 [+0.053, +0.187]
+   paired pairwise Hk-L: +0.073 [+0.035, +0.120]
+   paired spearman Msel-L: +0.046 [-0.015, +0.114]
+   paired pairwise Msel-L: +0.028 [-0.009, +0.064]
+   paired spearman L3k-L: -0.218 [-0.290, -0.127]
+   paired pairwise L3k-L: -0.100 [-0.141, -0.054]
+
+== free_rot: 12 instances, target CR; candidates/instance 27, Drake successes/instance 0.0, instances with any success 0
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | -0.21 [-0.38,-0.06] | -0.16 | 0.42 |  0/12 |  0/12 | 0.66 | 0.50 | 182 |   0 | 9.0
+L3k   | -0.12 [-0.22,-0.02] | -0.05 | 0.47 |  0/12 |  0/12 | 0.66 | 0.47 | 136 |   0 | 10.1
+Lx    | -0.08 [-0.20,+0.02] | -0.04 | 0.48 |  0/12 |  0/12 | 0.56 | 0.52 | 130 |   0 | 9.4
+Msel  | -0.12 [-0.25,+0.01] | -0.07 | 0.46 |  0/12 |  0/12 | 0.35 | 0.59 | 167 |   0 | 117.8
+M1    | +0.20 [+0.07,+0.33] | +0.15 | 0.58 |  0/12 |  0/12 | 0.44 | 0.52 |  50 |   0 | 13.9
+Hk    | -0.09 [-0.24,+0.04] | -0.05 | 0.47 |  0/12 |  0/12 | 0.41 | 0.60 | 163 |   0 | 128.9
+H     | +0.55 [+0.45,+0.64] | +0.40 | 0.71 |  0/12 |  0/12 | 0.16 | 0.58 |   5 |   0 | 79.3
+   paired spearman H-L: +0.759 [+0.613, +0.920]
+   paired pairwise H-L: +0.294 [+0.230, +0.363]
+   paired spearman Hk-L: +0.119 [+0.075, +0.162]
+   paired pairwise Hk-L: +0.051 [+0.027, +0.076]
+   paired spearman Msel-L: +0.095 [+0.043, +0.155]
+   paired pairwise Msel-L: +0.041 [+0.012, +0.074]
+   paired spearman L3k-L: +0.096 [-0.067, +0.268]
+   paired pairwise L3k-L: +0.047 [-0.026, +0.124]
+
+== reloc: 16 instances, target CR; candidates/instance 35, Drake successes/instance 2.2, instances with any success 16
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | +0.09 [-0.03,+0.23] | +0.06 | 0.53 |  0/16 |  0/16 | 0.51 | 0.49 | 287 |   7 | 9.2
+L3k   | +0.15 [+0.05,+0.25] | +0.12 | 0.56 |  0/16 |  0/16 | 0.73 | 0.52 | 271 |   4 | 12.3
+Lx    | +0.20 [+0.10,+0.28] | +0.16 | 0.58 |  0/16 |  0/16 | 0.66 | 0.55 | 270 |   1 | 9.6
+Msel  | +0.23 [+0.08,+0.36] | +0.18 | 0.59 |  2/16 |  5/16 | 0.53 | 0.61 | 251 |   2 | 122.4
+M1    | +0.34 [+0.27,+0.40] | +0.26 | 0.63 |  7/16 | 10/16 | 0.40 | 0.55 | 200 |   0 | 14.3
+Hk    | +0.29 [+0.17,+0.41] | +0.23 | 0.61 |  3/16 |  5/16 | 0.31 | 0.62 | 232 |   2 | 138.0
+H     | +0.48 [+0.43,+0.54] | +0.36 | 0.69 |  8/16 | 13/16 | 0.28 | 0.54 |  37 |   1 | 74.1
+   paired spearman H-L: +0.391 [+0.225, +0.539]
+   paired pairwise H-L: +0.157 [+0.096, +0.214]
+   paired spearman Hk-L: +0.195 [+0.130, +0.269]
+   paired pairwise Hk-L: +0.082 [+0.057, +0.110]
+   paired spearman Msel-L: +0.133 [+0.072, +0.201]
+   paired pairwise Msel-L: +0.057 [+0.035, +0.080]
+   paired spearman L3k-L: +0.060 [-0.023, +0.143]
+   paired pairwise L3k-L: +0.029 [-0.007, +0.066]
+
+== rotz: 8 instances, target PT_L; candidates/instance 26, Drake successes/instance 19.4, instances with any success 8
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | +0.60 [+0.48,+0.73] | +0.44 | 0.73 |  8/8 |  8/8 | 0.37 | 0.61 |   7 |   4 | 5.0
+L3k   | +0.74 [+0.66,+0.80] | +0.58 | 0.80 |  8/8 |  8/8 | 0.21 | 0.55 |   7 |   2 | 5.3
+Lx    | +0.74 [+0.66,+0.81] | +0.58 | 0.80 |  8/8 |  8/8 | 0.24 | 0.57 |   7 |   2 | 7.1
+Msel  | +0.65 [+0.54,+0.77] | +0.50 | 0.76 |  8/8 |  8/8 | 0.28 | 0.71 |   3 |   4 | 94.5
+M1    | +0.83 [+0.78,+0.88] | +0.69 | 0.86 |  8/8 |  8/8 | 0.12 | 0.66 |   3 |   4 | 9.8
+Hk    | +0.58 [+0.48,+0.69] | +0.44 | 0.72 |  8/8 |  8/8 | 0.36 | 0.70 |   3 |   4 | 104.3
+H     | +0.75 [+0.69,+0.81] | +0.60 | 0.81 |  8/8 |  8/8 | 0.13 | 0.78 |   2 |  11 | 16.6
+   paired spearman H-L: +0.151 [-0.001, +0.267]
+   paired pairwise H-L: +0.080 [-0.003, +0.144]
+   paired spearman Hk-L: -0.017 [-0.117, +0.068]
+   paired pairwise Hk-L: -0.006 [-0.062, +0.043]
+   paired spearman Msel-L: +0.054 [-0.001, +0.103]
+   paired pairwise Msel-L: +0.032 [-0.004, +0.065]
+   paired spearman L3k-L: +0.141 [-0.050, +0.306]
+   paired pairwise L3k-L: +0.073 [-0.034, +0.164]
+
+== free_rot: 12 instances, target PT_L; candidates/instance 27, Drake successes/instance 12.2, instances with any success 12
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | +0.79 [+0.68,+0.86] | +0.61 | 0.83 | 11/12 | 11/12 | 0.26 | 0.55 |  36 |   1 | 9.0
+L3k   | +0.69 [+0.58,+0.79] | +0.54 | 0.78 |  6/12 |  9/12 | 0.38 | 0.67 |  37 |  48 | 10.1
+Lx    | +0.66 [+0.54,+0.77] | +0.51 | 0.77 |  8/12 |  9/12 | 0.32 | 0.77 |  39 |  56 | 9.4
+Msel  | +0.86 [+0.78,+0.93] | +0.73 | 0.88 | 12/12 | 12/12 | 0.13 | 0.75 |  24 |   4 | 117.8
+M1    | +0.52 [+0.35,+0.68] | +0.40 | 0.71 |  9/12 |  9/12 | 0.39 | 0.71 |  21 | 118 | 13.9
+Hk    | +0.84 [+0.75,+0.92] | +0.71 | 0.88 | 12/12 | 12/12 | 0.09 | 0.73 |  22 |   6 | 128.9
+H     | -0.08 [-0.24,+0.07] | -0.05 | 0.48 |  0/12 |  5/12 | 0.68 | 0.55 |   4 | 146 | 79.3
+   paired spearman H-L: -0.869 [-1.010, -0.734]
+   paired pairwise H-L: -0.351 [-0.406, -0.302]
+   paired spearman Hk-L: +0.058 [+0.010, +0.107]
+   paired pairwise Hk-L: +0.049 [+0.022, +0.074]
+   paired spearman Msel-L: +0.075 [+0.035, +0.118]
+   paired pairwise Msel-L: +0.054 [+0.031, +0.076]
+   paired spearman L3k-L: -0.096 [-0.224, +0.033]
+   paired pairwise L3k-L: -0.047 [-0.107, +0.007]
+
+== reloc: 16 instances, target PT_L; candidates/instance 35, Drake successes/instance 13.8, instances with any success 15
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | +0.61 [+0.55,+0.67] | +0.44 | 0.73 | 13/16 | 13/16 | 0.37 | 0.67 | 108 |  12 | 9.2
+L3k   | +0.73 [+0.69,+0.78] | +0.56 | 0.79 | 15/16 | 15/16 | 0.13 | 0.55 | 107 |  24 | 12.3
+Lx    | +0.69 [+0.64,+0.75] | +0.53 | 0.78 | 12/16 | 14/16 | 0.15 | 0.57 | 109 |  24 | 9.6
+Msel  | +0.62 [+0.58,+0.67] | +0.46 | 0.74 | 10/16 | 11/16 | 0.34 | 0.65 |  92 |  27 | 122.4
+M1    | +0.59 [+0.51,+0.65] | +0.43 | 0.73 | 11/16 | 14/16 | 0.34 | 0.62 |  60 |  44 | 14.3
+Hk    | +0.63 [+0.59,+0.66] | +0.48 | 0.75 |  9/16 |  9/16 | 0.36 | 0.66 |  85 |  39 | 138.0
+H     | +0.11 [+0.02,+0.22] | +0.08 | 0.54 |  6/16 |  9/16 | 0.38 | 0.45 |  25 | 173 | 73.3
+   paired spearman H-L: -0.493 [-0.621, -0.366]
+   paired pairwise H-L: -0.190 [-0.243, -0.139]
+   paired spearman Hk-L: +0.020 [-0.046, +0.083]
+   paired pairwise Hk-L: +0.015 [-0.016, +0.044]
+   paired spearman Msel-L: +0.015 [-0.028, +0.053]
+   paired pairwise Msel-L: +0.006 [-0.012, +0.022]
+   paired spearman L3k-L: +0.127 [+0.071, +0.178]
+   paired pairwise L3k-L: +0.056 [+0.029, +0.080]
+
+== rotz: 8 instances, target PT_H; candidates/instance 26, Drake successes/instance 18.6, instances with any success 8
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | +0.64 [+0.55,+0.73] | +0.48 | 0.75 |  8/8 |  8/8 | 0.32 | 0.57 |  12 |   3 | 5.0
+L3k   | +0.66 [+0.56,+0.76] | +0.50 | 0.76 |  8/8 |  8/8 | 0.25 | 0.61 |  13 |   2 | 5.3
+Lx    | +0.66 [+0.56,+0.76] | +0.50 | 0.76 |  8/8 |  8/8 | 0.27 | 0.61 |  13 |   2 | 7.1
+Msel  | +0.75 [+0.63,+0.85] | +0.61 | 0.81 |  8/8 |  8/8 | 0.18 | 0.75 |   7 |   2 | 94.5
+M1    | +0.81 [+0.72,+0.89] | +0.69 | 0.85 |  8/8 |  8/8 | 0.14 | 0.83 |   7 |   2 | 9.8
+Hk    | +0.71 [+0.59,+0.82] | +0.56 | 0.79 |  8/8 |  8/8 | 0.25 | 0.71 |   7 |   2 | 104.3
+H     | +0.87 [+0.82,+0.92] | +0.75 | 0.88 |  8/8 |  8/8 | 0.07 | 0.84 |   1 |   4 | 16.6
+   paired spearman H-L: +0.231 [+0.163, +0.293]
+   paired pairwise H-L: +0.131 [+0.091, +0.171]
+   paired spearman Hk-L: +0.066 [+0.015, +0.121]
+   paired pairwise Hk-L: +0.041 [+0.011, +0.072]
+   paired spearman Msel-L: +0.107 [+0.066, +0.151]
+   paired pairwise Msel-L: +0.065 [+0.039, +0.091]
+   paired spearman L3k-L: +0.023 [-0.125, +0.162]
+   paired pairwise L3k-L: +0.010 [-0.069, +0.084]
+
+== free_rot: 12 instances, target PT_H; candidates/instance 27, Drake successes/instance 0.0, instances with any success 0
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | -0.08 [-0.23,+0.06] | -0.04 | 0.47 |  0/12 |  0/12 | 0.55 | 0.58 | 180 |   0 | 9.0
+L3k   | -0.11 [-0.27,+0.02] | -0.07 | 0.46 |  0/12 |  0/12 | 0.62 | 0.53 | 136 |   0 | 10.1
+Lx    | -0.08 [-0.24,+0.06] | -0.06 | 0.47 |  0/12 |  0/12 | 0.58 | 0.58 | 130 |   0 | 9.4
+Msel  | -0.00 [-0.12,+0.12] | +0.01 | 0.51 |  0/12 |  0/12 | 0.47 | 0.51 | 165 |   0 | 117.8
+M1    | +0.21 [+0.10,+0.32] | +0.14 | 0.58 |  0/12 |  0/12 | 0.55 | 0.53 |  50 |   0 | 13.9
+Hk    | -0.00 [-0.13,+0.12] | -0.00 | 0.50 |  0/12 |  0/12 | 0.40 | 0.54 | 161 |   0 | 128.9
+H     | +0.63 [+0.56,+0.72] | +0.48 | 0.75 |  0/12 |  0/12 | 0.14 | 0.68 |   5 |   0 | 79.4
+   paired spearman H-L: +0.713 [+0.567, +0.858]
+   paired pairwise H-L: +0.281 [+0.215, +0.346]
+   paired spearman Hk-L: +0.074 [-0.001, +0.137]
+   paired pairwise Hk-L: +0.027 [-0.006, +0.056]
+   paired spearman Msel-L: +0.078 [+0.017, +0.134]
+   paired pairwise Msel-L: +0.032 [+0.002, +0.060]
+   paired spearman L3k-L: -0.034 [-0.231, +0.139]
+   paired pairwise L3k-L: -0.015 [-0.107, +0.068]
+
+== reloc: 16 instances, target PT_H; candidates/instance 35, Drake successes/instance 3.1, instances with any success 16
+model | Spearman [95% CI] | Kendall | pairwise | top1 succ | top3 succ | top1 pct-better | sign acc | FP | FN | ms/rollout
+L     | -0.03 [-0.16,+0.14] | -0.02 | 0.49 |  0/16 |  0/16 | 0.60 | 0.55 | 281 |  16 | 9.2
+L3k   | +0.20 [+0.08,+0.33] | +0.15 | 0.58 |  0/16 |  2/16 | 0.51 | 0.52 | 261 |  10 | 12.3
+Lx    | +0.25 [+0.13,+0.37] | +0.17 | 0.59 |  0/16 |  2/16 | 0.54 | 0.53 | 259 |   6 | 9.6
+Msel  | +0.23 [+0.11,+0.36] | +0.16 | 0.59 |  2/16 |  6/16 | 0.47 | 0.54 | 237 |   3 | 122.4
+M1    | +0.51 [+0.45,+0.58] | +0.38 | 0.70 |  7/16 | 12/16 | 0.26 | 0.61 | 185 |   1 | 14.3
+Hk    | +0.30 [+0.19,+0.41] | +0.21 | 0.61 |  3/16 |  6/16 | 0.29 | 0.60 | 219 |   4 | 138.0
+H     | +0.73 [+0.67,+0.77] | +0.56 | 0.80 |  9/16 | 14/16 | 0.22 | 0.66 |  26 |   3 | 74.1
+   paired spearman H-L: +0.751 [+0.564, +0.918]
+   paired pairwise H-L: +0.313 [+0.240, +0.382]
+   paired spearman Hk-L: +0.322 [+0.201, +0.453]
+   paired pairwise Hk-L: +0.128 [+0.082, +0.178]
+   paired spearman Msel-L: +0.258 [+0.134, +0.394]
+   paired pairwise Msel-L: +0.103 [+0.056, +0.156]
+   paired spearman L3k-L: +0.229 [+0.145, +0.316]
+   paired pairwise L3k-L: +0.091 [+0.058, +0.129]

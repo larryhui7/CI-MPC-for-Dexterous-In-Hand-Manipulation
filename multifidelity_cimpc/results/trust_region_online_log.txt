@@ -1,0 +1,33 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+
+== rotz (8 instances)
+  TR_gate   CR: success 7/8 (A_L 8) | log10 J_P / J_P(A_L) +0.86 [+0.57,+1.16]
+  TR_gate   PT: success 8/8 (A_L 8) | log10 J_P / J_P(A_L) +0.26 [-0.13,+0.77]
+  TR_nogate CR: success 8/8 (A_L 8) | log10 J_P / J_P(A_L) +0.05 [-0.04,+0.19]
+  TR_nogate PT: success 8/8 (A_L 8) | log10 J_P / J_P(A_L) -0.04 [-0.13,+0.01]
+  gate vs no gate (PT): +0.30 [-0.10,+0.80] | iterations median 3 vs 48 | M_H rollouts median 6 | wall ratio 0.2
+
+== free_rot (12 instances)
+  TR_gate   CR: success 0/12 (A_L 0) | log10 J_P / J_P(A_L) -0.19 [-0.46,+0.08]
+  TR_gate   PT: success 7/12 (A_L 11) | log10 J_P / J_P(A_L) +0.87 [+0.21,+1.62]
+  TR_nogate CR: success 0/12 (A_L 0) | log10 J_P / J_P(A_L) +0.04 [-0.00,+0.09]
+  TR_nogate PT: success 11/12 (A_L 11) | log10 J_P / J_P(A_L) +0.00 [-0.00,+0.01]
+  gate vs no gate (PT): +0.86 [+0.20,+1.62] | iterations median 5 vs 50 | M_H rollouts median 11 | wall ratio 0.5
+
+== reloc (16 instances)
+  TR_gate   CR: success 0/16 (A_L 0) | log10 J_P / J_P(A_L) +0.35 [-0.23,+0.95]
+  TR_gate   PT: success 7/16 (A_L 11) | log10 J_P / J_P(A_L) +0.63 [+0.07,+1.21]
+  TR_nogate CR: success 0/16 (A_L 0) | log10 J_P / J_P(A_L) +0.00 [-0.00,+0.01]
+  TR_nogate PT: success 11/16 (A_L 11) | log10 J_P / J_P(A_L) -0.02 [-0.05,+0.00]
+  gate vs no gate (PT): +0.64 [+0.11,+1.22] | iterations median 4 vs 52 | M_H rollouts median 9 | wall ratio 0.4

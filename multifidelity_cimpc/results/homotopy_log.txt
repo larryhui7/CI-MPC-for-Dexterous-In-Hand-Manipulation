@@ -1,0 +1,14 @@
+planar: 378 points | |F - law (P2)| max 1.14e-02 N, median 3.96e-07 N | activation agrees with (P1): 1.000 | two starts differ by max 6.98e-06 N | fixed-point iters median 25 max 65
+  alpha 0.00: mean artificial force  15.56 N | active points 38/63 (predicted 38) | iters median 1
+  alpha 0.25: mean artificial force  11.07 N | active points 33/63 (predicted 33) | iters median 26
+  alpha 0.50: mean artificial force   6.35 N | active points 21/63 (predicted 21) | iters median 25
+  alpha 0.75: mean artificial force   2.45 N | active points 12/63 (predicted 12) | iters median 26
+  alpha 0.90: mean artificial force   0.76 N | active points  7/63 (predicted  7) | iters median 26
+  alpha 1.00: mean artificial force   0.00 N | active points  0/63 (predicted  0) | iters median 26
+Allegro lifted steps: 82
+  alpha 0.00: lifted-finger force median  27.95 N, p90  42.84 N | fixed-point iters median 1 max 1
+  alpha 0.25: lifted-finger force median  14.27 N, p90  25.00 N | fixed-point iters median 3 max 4
+  alpha 0.50: lifted-finger force median   0.00 N, p90  16.79 N | fixed-point iters median 5 max 8
+  alpha 0.75: lifted-finger force median   0.00 N, p90   0.00 N | fixed-point iters median 5 max 8
+  alpha 0.90: lifted-finger force median   0.00 N, p90   0.00 N | fixed-point iters median 5 max 10
+  alpha 1.00: lifted-finger force median   0.00 N, p90   0.00 N | fixed-point iters median 5 max 9

@@ -1,0 +1,7 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+rotz     n=12 | cos(gL,gH) -0.24 cos(gD,gH) +0.77 cos(gD,gL) +0.00 cos(gL_fd,gL_adj) +0.99 | FD eps-consistency L 0.99 H 0.99 | |g| L 6.18 H 692 | separated share of |g|: L 0.12 H 0.10 (frac 0.72) | cases CR {'A': 2, 'B': 5, 'C': 0, 'D': 5, 'noL': 0} PT {'A': 4, 'B': 0, 'C': 5, 'D': 3, 'noL': 0}
+free_rot n=12 | cos(gL,gH) +0.04 cos(gD,gH) +0.09 cos(gD,gL) -0.05 cos(gL_fd,gL_adj) +1.00 | FD eps-consistency L 1.00 H 0.16 | |g| L 0.621 H 2.23e+10 | separated share of |g|: L 0.72 H 0.22 (frac 0.46) | cases CR {'A': 4, 'B': 2, 'C': 2, 'D': 4, 'noL': 0} PT {'A': 6, 'B': 4, 'C': 0, 'D': 2, 'noL': 0}
+reloc    n=12 | cos(gL,gH) +0.06 cos(gD,gH) +0.92 cos(gD,gL) -0.32 cos(gL_fd,gL_adj) +1.00 | FD eps-consistency L 1.00 H 1.00 | |g| L 3.77 H 365 | separated share of |g|: L 0.14 H 0.10 (frac 0.07) | cases CR {'A': 2, 'B': 5, 'C': 1, 'D': 0, 'noL': 4} PT {'A': 0, 'B': 5, 'C': 1, 'D': 2, 'noL': 4}

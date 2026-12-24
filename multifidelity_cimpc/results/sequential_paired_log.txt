@@ -1,0 +1,241 @@
+
+== rotz (8 instances): paired log10(J_P(s) / J_P(A_L)) [95% CI], negative = better than A_L; success counts s vs A_L
+  executor CR
+    B_H       +0.32 [-0.05,+0.77]  succ 7/8 vs 8  wall x6.0
+    C_0.1     +0.20 [-0.07,+0.47]  succ 8/8 vs 8  wall x4.2
+    C_0.25    +0.31 [-0.00,+0.60]  succ 8/8 vs 8  wall x5.0
+    C_0.5     +0.28 [-0.04,+0.58]  succ 8/8 vs 8  wall x5.8
+    C_0.75    +0.26 [-0.07,+0.57]  succ 8/8 vs 8  wall x4.8
+    C_0.9     +0.13 [-0.19,+0.47]  succ 8/8 vs 8  wall x2.9
+    D_HL      +0.22 [-0.12,+0.54]  succ 8/8 vs 8  wall x7.3
+    E_LL      +0.03 [-0.05,+0.16]  succ 8/8 vs 8  wall x1.2
+    G_kap     +0.74 [+0.43,+1.04]  succ 7/8 vs 8  wall x3.0
+    MS_L      -0.11 [-0.23,-0.00]  succ 8/8 vs 8  wall x4.5
+    MS_H      +0.20 [-0.07,+0.48]  succ 8/8 vs 8  wall x4.5
+    AC_lin    +0.22 [-0.10,+0.57]  succ 8/8 vs 8  wall x8.5
+    AC_geo    +0.17 [-0.24,+0.57]  succ 8/8 vs 8  wall x9.0
+    AC_late   +0.15 [-0.31,+0.57]  succ 8/8 vs 8  wall x5.0
+    AC_early  +0.23 [-0.12,+0.59]  succ 8/8 vs 8  wall x4.9
+    AC_adapt  +0.22 [-0.09,+0.54]  succ 8/8 vs 8  wall x11.3
+  executor PT
+    B_H       -0.56 [-1.01,-0.11]  succ 8/8 vs 8  wall x6.0
+    C_0.1     -0.58 [-0.89,-0.22]  succ 8/8 vs 8  wall x4.2
+    C_0.25    -0.68 [-0.94,-0.38]  succ 8/8 vs 8  wall x5.0
+    C_0.5     -0.98 [-1.24,-0.71]  succ 8/8 vs 8  wall x5.8
+    C_0.75    -0.99 [-1.24,-0.73]  succ 8/8 vs 8  wall x4.8
+    C_0.9     -0.63 [-0.92,-0.35]  succ 8/8 vs 8  wall x2.9
+    D_HL      -0.30 [-0.51,-0.12]  succ 8/8 vs 8  wall x7.3
+    E_LL      -0.01 [-0.05,+0.02]  succ 8/8 vs 8  wall x1.2
+    G_kap     -0.76 [-1.35,-0.04]  succ 8/8 vs 8  wall x3.0
+    MS_L      +0.09 [-0.05,+0.25]  succ 8/8 vs 8  wall x4.5
+    MS_H      -0.27 [-0.52,-0.03]  succ 8/8 vs 8  wall x4.5
+    AC_lin    -0.86 [-1.19,-0.46]  succ 8/8 vs 8  wall x8.5
+    AC_geo    -0.96 [-1.22,-0.69]  succ 8/8 vs 8  wall x9.0
+    AC_late   -0.94 [-1.33,-0.53]  succ 8/8 vs 8  wall x5.0
+    AC_early  -0.95 [-1.34,-0.53]  succ 8/8 vs 8  wall x4.9
+    AC_adapt  -0.85 [-1.13,-0.47]  succ 8/8 vs 8  wall x11.3
+  matched wall-clock (PT): strategy vs best pure-L strategy (A_L / E_LL / MS_L) affordable in the same time
+    C_0.1     -0.57 [-0.89,-0.21]  success +0 / -0
+    C_0.5     -0.96 [-1.21,-0.71]  success +0 / -0
+    C_0.9     -0.61 [-0.91,-0.31]  success +0 / -0
+    AC_lin    -0.84 [-1.18,-0.43]  success +0 / -0
+    AC_late   -0.92 [-1.32,-0.51]  success +0 / -0
+    MS_H      -0.24 [-0.46,-0.02]  success +0 / -0
+    B_H       -0.54 [-1.00,-0.10]  success +0 / -0
+  best executor per method (min over CR, PT) vs A_L's best executor; MS_H vs MS_L (PT)
+    C_0.5     -0.44 [-0.84,-0.04]
+    AC_late   -0.40 [-0.78,-0.03]
+    B_H       -0.03 [-0.26,+0.25]
+    MS_H      +0.08 [-0.26,+0.43]
+  strictest: strategy's best executor vs best (pure-L strategy x executor) affordable in the same wall time
+    C_0.1     -0.01 [-0.41,+0.45]  (n = 8)
+    C_0.5     -0.42 [-0.84,+0.01]  (n = 8)
+    C_0.75    -0.43 [-0.85,-0.01]  (n = 8)
+    AC_late   -0.33 [-0.76,+0.10]  (n = 8)
+    AC_geo    -0.34 [-0.71,+0.04]  (n = 8)
+    B_H       +0.04 [-0.23,+0.39]  (n = 8)
+    MS_H      +0.16 [-0.17,+0.50]  (n = 8)
+    MS_H vs MS_L (PT): -0.35 [-0.54,-0.16], same start selected in 2/8
+
+== free_rot (12 instances): paired log10(J_P(s) / J_P(A_L)) [95% CI], negative = better than A_L; success counts s vs A_L
+  executor CR
+    B_H       -1.05 [-1.52,-0.57]  succ 0/12 vs 0  wall x13.2
+    C_0.1     -1.41 [-2.10,-0.76]  succ 0/12 vs 0  wall x11.7
+    C_0.25    -1.17 [-1.62,-0.71]  succ 0/12 vs 0  wall x12.1
+    C_0.5     -0.97 [-1.41,-0.54]  succ 0/12 vs 0  wall x14.4
+    C_0.75    -0.92 [-1.36,-0.49]  succ 0/12 vs 0  wall x15.9
+    C_0.9     -1.05 [-1.59,-0.53]  succ 2/12 vs 0  wall x10.2
+    D_HL      -0.07 [-0.29,+0.13]  succ 0/12 vs 0  wall x23.7
+    E_LL      +0.04 [+0.00,+0.08]  succ 0/12 vs 0  wall x1.9
+    G_kap     +0.16 [-0.09,+0.43]  succ 0/12 vs 0  wall x4.5
+    MS_L      -0.20 [-0.53,+0.04]  succ 0/12 vs 0  wall x7.8
+    MS_H      -0.35 [-0.76,-0.03]  succ 0/12 vs 0  wall x7.8
+    AC_lin    -0.83 [-1.48,-0.24]  succ 0/12 vs 0  wall x33.6
+    AC_geo    -0.09 [-0.56,+0.43]  succ 0/12 vs 0  wall x53.2
+    AC_late   -0.66 [-1.11,-0.22]  succ 0/12 vs 0  wall x28.9
+    AC_early  -0.57 [-1.18,+0.06]  succ 0/12 vs 0  wall x31.4
+    AC_adapt  -0.58 [-0.96,-0.24]  succ 0/12 vs 0  wall x27.1
+  executor PT
+    B_H       +3.08 [+2.50,+3.69]  succ 0/12 vs 11  wall x13.2
+    C_0.1     +2.37 [+1.61,+3.08]  succ 0/12 vs 11  wall x11.7
+    C_0.25    +2.48 [+1.93,+3.00]  succ 0/12 vs 11  wall x12.1
+    C_0.5     +2.98 [+2.45,+3.53]  succ 0/12 vs 11  wall x14.4
+    C_0.75    +3.04 [+2.46,+3.62]  succ 0/12 vs 11  wall x15.9
+    C_0.9     +2.90 [+2.28,+3.48]  succ 2/12 vs 11  wall x10.2
+    D_HL      -0.09 [-0.13,-0.06]  succ 12/12 vs 11  wall x23.7
+    E_LL      +0.00 [-0.01,+0.01]  succ 11/12 vs 11  wall x1.9
+    G_kap     +3.14 [+2.19,+4.02]  succ 2/12 vs 11  wall x4.5
+    MS_L      -0.05 [-0.11,+0.02]  succ 12/12 vs 11  wall x7.8
+    MS_H      -0.15 [-0.26,-0.07]  succ 12/12 vs 11  wall x7.8
+    AC_lin    +1.60 [+0.87,+2.29]  succ 4/12 vs 11  wall x33.6
+    AC_geo    +4.14 [+3.64,+4.63]  succ 0/12 vs 11  wall x53.2
+    AC_late   +3.14 [+2.46,+3.81]  succ 0/12 vs 11  wall x28.9
+    AC_early  +3.82 [+3.03,+4.51]  succ 0/12 vs 11  wall x31.4
+    AC_adapt  +3.01 [+2.38,+3.61]  succ 0/12 vs 11  wall x27.1
+  matched wall-clock (PT): strategy vs best pure-L strategy (A_L / E_LL / MS_L) affordable in the same time
+    C_0.1     +2.43 [+1.66,+3.14]  success +0 / -12
+    C_0.5     +3.06 [+2.53,+3.60]  success +0 / -12
+    C_0.9     +2.94 [+2.32,+3.53]  success +0 / -10
+    AC_lin    +1.68 [+0.94,+2.37]  success +0 / -8
+    AC_late   +3.22 [+2.55,+3.90]  success +0 / -12
+    MS_H      -0.07 [-0.18,+0.02]  success +0 / -0
+    B_H       +3.15 [+2.60,+3.74]  success +0 / -12
+  best executor per method (min over CR, PT) vs A_L's best executor; MS_H vs MS_L (PT)
+    C_0.5     +2.67 [+2.21,+3.13]
+    AC_late   +2.99 [+2.40,+3.61]
+    B_H       +2.93 [+2.39,+3.51]
+    MS_H      -0.15 [-0.26,-0.07]
+  strictest: strategy's best executor vs best (pure-L strategy x executor) affordable in the same wall time
+    C_0.1     +2.22 [+1.54,+2.84]  (n = 12)
+    C_0.5     +2.75 [+2.29,+3.22]  (n = 12)
+    C_0.75    +2.80 [+2.31,+3.31]  (n = 12)
+    AC_late   +3.07 [+2.49,+3.70]  (n = 12)
+    AC_geo    +4.13 [+3.63,+4.63]  (n = 12)
+    B_H       +3.01 [+2.48,+3.57]  (n = 12)
+    MS_H      -0.07 [-0.18,+0.02]  (n = 12)
+    MS_H vs MS_L (PT): -0.10 [-0.21,-0.00], same start selected in 2/12
+
+== reloc (16 instances): paired log10(J_P(s) / J_P(A_L)) [95% CI], negative = better than A_L; success counts s vs A_L
+  executor CR
+    B_H       +0.23 [-0.29,+0.83]  succ 0/16 vs 0  wall x15.1
+    C_0.1     +0.16 [-0.33,+0.70]  succ 0/16 vs 0  wall x17.3
+    C_0.25    -0.24 [-0.84,+0.36]  succ 0/16 vs 0  wall x14.4
+    C_0.5     +0.30 [-0.37,+0.99]  succ 0/16 vs 0  wall x12.9
+    C_0.75    +0.30 [-0.46,+1.03]  succ 0/16 vs 0  wall x12.0
+    C_0.9     +0.27 [-0.49,+1.02]  succ 0/16 vs 0  wall x6.3
+    D_HL      +0.23 [-0.22,+0.72]  succ 0/16 vs 0  wall x11.4
+    E_LL      +0.00 [-0.00,+0.02]  succ 0/16 vs 0  wall x0.8
+    G_kap     +0.87 [+0.37,+1.41]  succ 0/16 vs 0  wall x2.4
+    MS_L      +0.01 [-0.09,+0.11]  succ 0/16 vs 0  wall x1.9
+    MS_H      -0.07 [-0.26,+0.10]  succ 0/16 vs 0  wall x1.9
+    AC_lin    +0.55 [-0.44,+1.52]  succ 0/16 vs 0  wall x15.6
+    AC_geo    -0.02 [-0.53,+0.52]  succ 0/16 vs 0  wall x20.5
+    AC_late   -0.25 [-0.79,+0.32]  succ 0/16 vs 0  wall x7.7
+    AC_early  +0.03 [-0.60,+0.64]  succ 0/16 vs 0  wall x8.6
+    AC_adapt  +0.25 [-0.44,+0.91]  succ 0/16 vs 0  wall x10.6
+  executor PT
+    B_H       +3.33 [+2.80,+3.91]  succ 0/16 vs 11  wall x15.1
+    C_0.1     +2.52 [+1.78,+3.24]  succ 3/16 vs 11  wall x17.3
+    C_0.25    +3.14 [+2.53,+3.75]  succ 0/16 vs 11  wall x14.4
+    C_0.5     +3.00 [+2.30,+3.60]  succ 1/16 vs 11  wall x12.9
+    C_0.75    +2.98 [+2.28,+3.58]  succ 1/16 vs 11  wall x12.0
+    C_0.9     +3.11 [+2.51,+3.62]  succ 1/16 vs 11  wall x6.3
+    D_HL      +0.31 [-0.10,+0.98]  succ 10/16 vs 11  wall x11.4
+    E_LL      +0.01 [-0.00,+0.02]  succ 11/16 vs 11  wall x0.8
+    G_kap     +0.77 [-0.08,+1.63]  succ 9/16 vs 11  wall x2.4
+    MS_L      +0.07 [+0.01,+0.15]  succ 11/16 vs 11  wall x1.9
+    MS_H      +0.05 [+0.01,+0.10]  succ 11/16 vs 11  wall x1.9
+    AC_lin    +2.91 [+1.94,+3.91]  succ 1/16 vs 11  wall x15.6
+    AC_geo    +2.67 [+1.79,+3.42]  succ 2/16 vs 11  wall x20.5
+    AC_late   +2.96 [+2.36,+3.53]  succ 1/16 vs 11  wall x7.7
+    AC_early  +2.49 [+1.98,+2.99]  succ 0/16 vs 11  wall x8.6
+    AC_adapt  +3.38 [+2.85,+3.84]  succ 0/16 vs 11  wall x10.6
+  matched wall-clock (PT): strategy vs best pure-L strategy (A_L / E_LL / MS_L) affordable in the same time
+    C_0.1     +2.52 [+1.68,+3.28]  success +1 / -9
+    C_0.5     +3.00 [+2.30,+3.61]  success +0 / -10
+    C_0.9     +3.11 [+2.51,+3.63]  success +0 / -10
+    AC_lin    +2.91 [+1.94,+3.91]  success +0 / -10
+    AC_late   +2.96 [+2.37,+3.53]  success +0 / -10
+    MS_H      +0.06 [+0.02,+0.11]  success +0 / -0
+    B_H       +3.33 [+2.81,+3.92]  success +0 / -11
+  best executor per method (min over CR, PT) vs A_L's best executor; MS_H vs MS_L (PT)
+    C_0.5     +2.74 [+2.09,+3.38]
+    AC_late   +2.34 [+1.74,+2.92]
+    B_H       +2.98 [+2.48,+3.53]
+    MS_H      +0.05 [+0.01,+0.10]
+  strictest: strategy's best executor vs best (pure-L strategy x executor) affordable in the same wall time
+    C_0.1     +2.42 [+1.62,+3.15]  (n = 15)
+    C_0.5     +2.74 [+2.10,+3.38]  (n = 16)
+    C_0.75    +2.81 [+2.16,+3.41]  (n = 16)
+    AC_late   +2.35 [+1.74,+2.93]  (n = 16)
+    AC_geo    +2.31 [+1.44,+3.12]  (n = 16)
+    B_H       +2.99 [+2.48,+3.54]  (n = 16)
+    MS_H      +0.06 [+0.02,+0.11]  (n = 16)
+    MS_H vs MS_L (PT): -0.02 [-0.08,+0.04], same start selected in 5/16
+
+== rod (8 instances): paired log10(J_P(s) / J_P(A_L)) [95% CI], negative = better than A_L; success counts s vs A_L
+  executor CR
+    B_H       -0.38 [-0.77,+0.02]  succ 7/8 vs 7  wall x4.4
+    C_0.1     -0.36 [-0.75,+0.04]  succ 7/8 vs 7  wall x3.9
+    C_0.25    -0.37 [-0.76,+0.01]  succ 7/8 vs 7  wall x4.1
+    C_0.5     -0.41 [-0.80,-0.00]  succ 7/8 vs 7  wall x4.6
+    C_0.75    -0.41 [-0.80,-0.00]  succ 7/8 vs 7  wall x4.7
+    C_0.9     -0.37 [-0.73,-0.01]  succ 7/8 vs 7  wall x2.9
+    D_HL      -0.00 [-0.01,+0.00]  succ 7/8 vs 7  wall x4.8
+    E_LL      -0.00 [-0.00,-0.00]  succ 7/8 vs 7  wall x1.1
+    G_kap     +0.03 [-0.21,+0.30]  succ 6/8 vs 7  wall x2.7
+    MS_L      -0.02 [-0.05,+0.00]  succ 7/8 vs 7  wall x2.6
+    MS_H      -0.03 [-0.08,+0.03]  succ 7/8 vs 7  wall x2.6
+    AC_lin    -0.33 [-0.73,+0.05]  succ 7/8 vs 7  wall x9.6
+    AC_geo    -0.31 [-0.66,+0.06]  succ 7/8 vs 7  wall x12.9
+    AC_late   -0.37 [-0.76,+0.02]  succ 7/8 vs 7  wall x4.5
+    AC_early  -0.38 [-0.78,+0.02]  succ 7/8 vs 7  wall x5.4
+    AC_adapt  -0.30 [-0.68,+0.07]  succ 7/8 vs 7  wall x9.6
+  executor PT
+    B_H       -0.06 [-0.31,+0.18]  succ 7/8 vs 8  wall x4.4
+    C_0.1     -0.22 [-0.38,-0.06]  succ 8/8 vs 8  wall x3.9
+    C_0.25    -0.17 [-0.32,-0.01]  succ 8/8 vs 8  wall x4.1
+    C_0.5     -0.21 [-0.38,-0.03]  succ 8/8 vs 8  wall x4.6
+    C_0.75    -0.20 [-0.38,-0.03]  succ 8/8 vs 8  wall x4.7
+    C_0.9     -0.26 [-0.45,-0.08]  succ 8/8 vs 8  wall x2.9
+    D_HL      +0.06 [+0.00,+0.16]  succ 7/8 vs 8  wall x4.8
+    E_LL      -0.00 [-0.01,+0.00]  succ 8/8 vs 8  wall x1.1
+    G_kap     -0.13 [-0.46,+0.18]  succ 7/8 vs 8  wall x2.7
+    MS_L      -0.01 [-0.04,+0.00]  succ 8/8 vs 8  wall x2.6
+    MS_H      +0.01 [-0.04,+0.07]  succ 8/8 vs 8  wall x2.6
+    AC_lin    -0.14 [-0.38,+0.10]  succ 7/8 vs 8  wall x9.6
+    AC_geo    -0.13 [-0.34,+0.09]  succ 7/8 vs 8  wall x12.9
+    AC_late   -0.08 [-0.32,+0.13]  succ 7/8 vs 8  wall x4.5
+    AC_early  -0.18 [-0.42,+0.06]  succ 7/8 vs 8  wall x5.4
+    AC_adapt  -0.13 [-0.36,+0.11]  succ 7/8 vs 8  wall x9.6
+  matched wall-clock (PT): strategy vs best pure-L strategy (A_L / E_LL / MS_L) affordable in the same time
+    C_0.1     -0.21 [-0.37,-0.03]  success +0 / -0
+    C_0.5     -0.19 [-0.37,-0.01]  success +0 / -0
+    C_0.9     -0.26 [-0.45,-0.08]  success +0 / -0
+    AC_lin    -0.12 [-0.37,+0.13]  success +0 / -1
+    AC_late   -0.00 [-0.26,+0.20]  success +0 / -1
+    MS_H      +0.03 [-0.00,+0.08]  success +0 / -0
+    B_H       -0.04 [-0.30,+0.19]  success +0 / -1
+  best executor per method (min over CR, PT) vs A_L's best executor; MS_H vs MS_L (PT)
+    C_0.5     -0.36 [-0.72,+0.01]
+    AC_late   -0.21 [-0.62,+0.18]
+    B_H       -0.22 [-0.63,+0.18]
+    MS_H      -0.02 [-0.08,+0.05]
+  strictest: strategy's best executor vs best (pure-L strategy x executor) affordable in the same wall time
+    C_0.1     -0.30 [-0.67,+0.08]  (n = 8)
+    C_0.5     -0.34 [-0.71,+0.03]  (n = 8)
+    C_0.75    -0.34 [-0.71,+0.03]  (n = 8)
+    AC_late   -0.14 [-0.64,+0.25]  (n = 7)
+    AC_geo    -0.18 [-0.55,+0.19]  (n = 8)
+    B_H       -0.20 [-0.62,+0.20]  (n = 8)
+    MS_H      -0.00 [-0.06,+0.06]  (n = 8)
+    MS_H vs MS_L (PT): +0.02 [-0.00,+0.07], same start selected in 2/8
+
+== pooled RotZ sphere + rod (16 instances): strictest matched wall-clock, best executor
+    C_0.1     -0.15 [-0.45,+0.14]  (n = 16, better in 0.62)
+    C_0.5     -0.38 [-0.66,-0.10]  (n = 16, better in 0.75)
+    C_0.75    -0.38 [-0.67,-0.10]  (n = 16, better in 0.75)
+    C_0.9     -0.20 [-0.47,+0.07]  (n = 16, better in 0.69)
+    AC_late   -0.24 [-0.55,+0.06]  (n = 15, better in 0.60)
+    B_H       -0.08 [-0.35,+0.17]  (n = 16, better in 0.56)
+    MS_H      +0.08 [-0.09,+0.26]  (n = 16, better in 0.31)
