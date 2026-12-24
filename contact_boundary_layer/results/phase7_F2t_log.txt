@@ -1,0 +1,48 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+model F2t
+  R0: gait  0 held  0 rel 15 rec  6 / 16 (err 0) | plan fails 23 | plans with a release 0.85 | planned-release drift med +1.20 s | solve 14.23 s
+  R3: gait  0 held  0 rel 16 rec 10 / 16 (err 0) | plan fails 21 | plans with a release 0.79 | planned-release drift med +1.05 s | solve 15.42 s
+  R6: gait  0 held  0 rel 16 rec  8 / 16 (err 0) | plan fails 23 | plans with a release 0.87 | planned-release drift med +1.10 s | solve 11.23 s

@@ -1,0 +1,242 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+192 jobs in 1231 s
+variant | init: Drake gait / held / release / recontact (n=16) | qsim gait | J med | J/J_oracle med | iters | time med
+  B0   oracle_raw  : gait  3 held  8 rel 11 rec  9 / 16 (err 0) | qsim gait  6 | J med      4.48 | J/Jor 1.000 | it 0 | 0.0 s
+  B0   zero        : gait  0 held 14 rel  2 rec  2 / 16 (err 0) | qsim gait  0 | J med      0.06 | J/Jor 0.019 | it 16 | 0.6 s
+  B0   oracle      : gait  0 held 14 rel  2 rec  2 / 16 (err 0) | qsim gait  0 | J med      0.06 | J/Jor 0.019 | it 16 | 0.6 s
+  B0   oracle_noise: gait  0 held 14 rel  2 rec  2 / 16 (err 0) | qsim gait  0 | J med      0.06 | J/Jor 0.019 | it 23 | 0.9 s
+  B0   pin         : gait  0 held 14 rel  2 rec  2 / 16 (err 0) | qsim gait  0 | J med      0.07 | J/Jor 0.019 | it 34 | 1.3 s
+  B1   oracle_raw  : gait  7 held  8 rel 15 rec 14 / 16 (err 1) | qsim gait 10 | J med      1.99 | J/Jor 1.000 | it 0 | 0.0 s
+  B1   zero        : gait  2 held 11 rel 16 rec  6 / 16 (err 0) | qsim gait  5 | J med      0.05 | J/Jor 0.030 | it 32 | 1.6 s
+  B1   oracle      : gait  3 held 12 rel 15 rec  5 / 15 (err 0) | qsim gait  4 | J med      0.04 | J/Jor 0.030 | it 28 | 1.8 s
+  B1   oracle_noise: gait  3 held 12 rel 14 rec  5 / 15 (err 0) | qsim gait  4 | J med      0.04 | J/Jor 0.030 | it 42 | 2.2 s
+  B1   pin         : gait  3 held 12 rel 14 rec  5 / 15 (err 0) | qsim gait  4 | J med      0.05 | J/Jor 0.030 | it 70 | 4.1 s
+  F1   oracle_raw  : gait 15 held 16 rel 16 rec 16 / 16 (err 0) | qsim gait 13 | J med      1.56 | J/Jor 1.000 | it 0 | 0.0 s
+  F1   zero        : gait  0 held 10 rel  7 rec  2 / 16 (err 0) | qsim gait  1 | J med      0.09 | J/Jor 0.068 | it 36 | 55.6 s
+  F1   oracle      : gait  0 held 13 rel  3 rec  3 / 16 (err 0) | qsim gait  2 | J med      0.06 | J/Jor 0.045 | it 24 | 25.7 s
+  F1   oracle_noise: gait  0 held  0 rel 15 rec  4 / 16 (err 0) | qsim gait  0 | J med     67.40 | J/Jor 49.949 | it 35 | 99.7 s
+  F1   pin         : gait  2 held 14 rel  4 rec  4 / 16 (err 0) | qsim gait  2 | J med      0.08 | J/Jor 0.056 | it 44 | 53.6 s
+  F2   oracle_raw  : gait 13 held 16 rel 16 rec 16 / 16 (err 0) | qsim gait 13 | J med      0.60 | J/Jor 1.000 | it 0 | 0.0 s
+  F2   zero        : gait  0 held  0 rel 16 rec  7 / 16 (err 0) | qsim gait  0 | J med    361.67 | J/Jor 545.612 | it 22 | 19.5 s
+  F2   oracle      : gait  5 held  6 rel 16 rec 13 / 16 (err 0) | qsim gait  8 | J med      0.12 | J/Jor 0.222 | it 20 | 15.8 s
+  F2   oracle_noise: gait  0 held  0 rel 13 rec  7 / 16 (err 2) | qsim gait  0 | J med    480.73 | J/Jor 853.724 | it 18 | 16.1 s
+  F2   pin         : gait  6 held 13 rel 15 rec 12 / 16 (err 0) | qsim gait 10 | J med      0.12 | J/Jor 0.202 | it 37 | 20.2 s
+  F3   oracle_raw  : gait 12 held 15 rel 15 rec 15 / 16 (err 1) | qsim gait 12 | J med      0.55 | J/Jor 1.000 | it 0 | 0.0 s
+  F3   zero        : gait  1 held  7 rel 13 rec  5 / 16 (err 1) | qsim gait  2 | J med      0.15 | J/Jor 0.244 | it 23 | 67.5 s
+  F3   oracle      : gait  4 held 12 rel 15 rec  7 / 15 (err 0) | qsim gait  5 | J med      0.05 | J/Jor 0.087 | it 24 | 33.3 s
+  F3   oracle_noise: gait  0 held  0 rel  3 rec  1 / 15 (err 12) | qsim gait  0 | J med   1165.10 | J/Jor 2654.355 | it 15 | 55.0 s
+  F3   pin         : gait  4 held 10 rel 14 rec  8 / 15 (err 0) | qsim gait  7 | J med      0.14 | J/Jor 0.261 | it 35 | 65.0 s
+  F4   oracle_raw  : gait 13 held 16 rel 16 rec 16 / 16 (err 0) | qsim gait 13 | J med      0.62 | J/Jor 1.000 | it 0 | 0.0 s
+  F4   zero        : gait  0 held  1 rel 15 rec  6 / 16 (err 0) | qsim gait  0 | J med      0.18 | J/Jor 0.272 | it 28 | 14.4 s
+  F4   oracle      : gait  2 held  3 rel 16 rec  8 / 16 (err 0) | qsim gait  6 | J med      0.06 | J/Jor 0.086 | it 19 | 4.1 s
+  F4   oracle_noise: gait  0 held  0 rel 15 rec  6 / 16 (err 1) | qsim gait  1 | J med    295.64 | J/Jor 525.810 | it 20 | 15.5 s
+  F4   pin         : gait  2 held  3 rel 16 rec  9 / 16 (err 0) | qsim gait  6 | J med      0.06 | J/Jor 0.104 | it 38 | 9.3 s
+  B0t  oracle_raw  : gait  3 held  8 rel 11 rec  9 / 16 (err 0) | qsim gait  6 | J med      4.49 | J/Jor 1.000 | it 0 | 0.0 s
+  B0t  zero        : gait  0 held 11 rel  3 rec  3 / 16 (err 0) | qsim gait 13 | J med      0.10 | J/Jor 0.027 | it 27 | 1.2 s
+  B0t  oracle      : gait  1 held 13 rel  3 rec  3 / 16 (err 0) | qsim gait 13 | J med      0.09 | J/Jor 0.027 | it 23 | 1.0 s
+  B0t  oracle_noise: gait  0 held 12 rel  3 rec  3 / 16 (err 0) | qsim gait 13 | J med      0.09 | J/Jor 0.027 | it 32 | 1.4 s
+  B0t  pin         : gait  0 held 12 rel  2 rec  2 / 16 (err 0) | qsim gait 13 | J med      0.09 | J/Jor 0.027 | it 44 | 2.2 s
+  B1t  oracle_raw  : gait  7 held  8 rel 15 rec 14 / 16 (err 1) | qsim gait 10 | J med      2.01 | J/Jor 1.000 | it 0 | 0.0 s
+  B1t  zero        : gait  9 held  9 rel 16 rec 12 / 16 (err 0) | qsim gait 13 | J med      0.05 | J/Jor 0.032 | it 44 | 3.5 s
+  B1t  oracle      : gait  9 held  9 rel 15 rec 13 / 15 (err 0) | qsim gait 12 | J med      0.05 | J/Jor 0.032 | it 35 | 2.7 s
+  B1t  oracle_noise: gait  8 held  8 rel 15 rec 13 / 15 (err 0) | qsim gait 11 | J med      0.05 | J/Jor 0.033 | it 43 | 3.9 s
+  B1t  pin         : gait 10 held 10 rel 15 rec 12 / 15 (err 0) | qsim gait 12 | J med      0.05 | J/Jor 0.033 | it 70 | 5.4 s
+  F1t  oracle_raw  : gait 15 held 16 rel 16 rec 16 / 16 (err 0) | qsim gait 13 | J med      1.56 | J/Jor 1.000 | it 0 | 0.0 s
+  F1t  zero        : gait  0 held  3 rel 10 rec  4 / 16 (err 0) | qsim gait  3 | J med     13.11 | J/Jor 8.339 | it 36 | 92.7 s
+  F1t  oracle      : gait  3 held 13 rel  7 rec  7 / 16 (err 0) | qsim gait 13 | J med      0.09 | J/Jor 0.058 | it 27 | 28.7 s
+  F1t  oracle_noise: gait  0 held  1 rel 15 rec  9 / 16 (err 0) | qsim gait  1 | J med     52.97 | J/Jor 30.797 | it 37 | 108.2 s
+  F1t  pin         : gait  6 held 13 rel  9 rec  9 / 16 (err 0) | qsim gait 13 | J med      0.11 | J/Jor 0.070 | it 50 | 55.5 s
+  F2t  oracle_raw  : gait 13 held 16 rel 16 rec 16 / 16 (err 0) | qsim gait 13 | J med      0.60 | J/Jor 1.000 | it 0 | 0.0 s
+  F2t  zero        : gait  0 held  0 rel 15 rec  6 / 16 (err 0) | qsim gait  0 | J med    372.81 | J/Jor 630.865 | it 23 | 20.1 s
+  F2t  oracle      : gait  9 held 10 rel 16 rec 14 / 16 (err 0) | qsim gait 11 | J med      0.18 | J/Jor 0.345 | it 24 | 15.5 s
+  F2t  oracle_noise: gait  0 held  0 rel 15 rec  6 / 16 (err 0) | qsim gait  0 | J med    481.39 | J/Jor 730.333 | it 18 | 16.5 s
+  F2t  pin         : gait  9 held  9 rel 16 rec 16 / 16 (err 0) | qsim gait 12 | J med      0.18 | J/Jor 0.332 | it 35 | 17.0 s
+  F3t  oracle_raw  : gait 12 held 15 rel 15 rec 15 / 16 (err 1) | qsim gait 12 | J med      0.56 | J/Jor 1.000 | it 0 | 0.0 s
+  F3t  zero        : gait  5 held  6 rel 11 rec  8 / 16 (err 1) | qsim gait  7 | J med      0.09 | J/Jor 0.111 | it 27 | 64.6 s
+  F3t  oracle      : gait 10 held 11 rel 13 rec 13 / 15 (err 2) | qsim gait 10 | J med      0.06 | J/Jor 0.092 | it 21 | 32.6 s
+  F3t  oracle_noise: gait  0 held  0 rel  2 rec  1 / 15 (err 13) | qsim gait  0 | J med   1139.91 | J/Jor 1713.320 | it 20 | 68.6 s
+  F3t  pin         : gait  9 held  9 rel 15 rec 11 / 15 (err 0) | qsim gait 12 | J med      0.13 | J/Jor 0.262 | it 39 | 71.0 s
+  F4t  oracle_raw  : gait 13 held 16 rel 16 rec 16 / 16 (err 0) | qsim gait 13 | J med      0.62 | J/Jor 1.000 | it 0 | 0.0 s
+  F4t  zero        : gait  0 held  0 rel 15 rec 10 / 16 (err 0) | qsim gait  2 | J med      2.49 | J/Jor 3.496 | it 24 | 12.9 s
+  F4t  oracle      : gait  5 held  7 rel 16 rec 11 / 16 (err 0) | qsim gait 12 | J med      0.12 | J/Jor 0.208 | it 22 | 4.6 s
+  F4t  oracle_noise: gait  0 held  1 rel 14 rec  5 / 16 (err 2) | qsim gait  0 | J med    220.80 | J/Jor 398.448 | it 25 | 15.3 s
+  F4t  pin         : gait  5 held  6 rel 16 rec 12 / 16 (err 0) | qsim gait 11 | J med      0.15 | J/Jor 0.176 | it 38 | 7.2 s

@@ -1,0 +1,7 @@
+16 jobs in 1039 s
+variant | init: Drake gait / held / release / recontact (n=16) | qsim gait | J med | J/J_oracle med | iters | time med
+  G3t  oracle_raw  : gait 12 held 15 rel 15 rec 15 / 16 (err 1) | qsim gait 12 | J med      0.56 | J/Jor 1.000 | it 0 | 0.0 s
+  G3t  zero        : gait  7 held 12 rel 10 rec 10 / 16 (err 0) | qsim gait  4 | J med      0.06 | J/Jor 0.091 | it 28 | 469.6 s
+  G3t  oracle      : gait 10 held 13 rel 11 rec 11 / 15 (err 1) | qsim gait  3 | J med      0.07 | J/Jor 0.086 | it 32 | 223.0 s
+  G3t  oracle_noise: gait  0 held  0 rel  0 rec  0 / 0 (err 0) | qsim gait  0 | J med       nan | J/Jor nan | it 0 | 0.0 s
+  G3t  pin         : gait  0 held  0 rel  0 rec  0 / 0 (err 0) | qsim gait  0 | J med       nan | J/Jor nan | it 0 | 0.0 s

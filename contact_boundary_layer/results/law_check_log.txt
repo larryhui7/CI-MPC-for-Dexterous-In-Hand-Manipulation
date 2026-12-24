@@ -1,0 +1,5 @@
+n = 82 lifted gaiting-tip contacts; exact Anitescu active in 68
+activation test (margin_loo < 0) vs exact: agreement 1.000
+upper bound F <= law_finger holds in 0.963; median ratio F/law_finger (active) 0.580, range 0.322-1.886
+law_fd (local stiffness): median rel err (active) 0.056
+k_finger median 6556 N/m, k_fd median 3586 N/m; mu|D_t| median 12.2 mm, phi median 8.7 mm

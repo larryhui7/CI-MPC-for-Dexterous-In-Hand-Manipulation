@@ -1,0 +1,36 @@
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+/Users/larryhui/Desktop/CI-MPC-for-Dexterous-In-Hand-Manipulation/anticipatory_force_redistribution/../core/sim.py:340: RuntimeWarning: overflow encountered in exp
+  k_n = tr["contact_stiffness"] / (1 + np.exp(g["phi"] / tr["cc_soft"]))  # d f / d phi
+32 jobs in 693 s
+variant | init: Drake gait / held / release / recontact (n=16) | qsim gait | J med | J/J_oracle med | iters | time med
+  G3t  oracle_raw  : gait 12 held 15 rel 15 rec 15 / 16 (err 1) | qsim gait 12 | J med      0.56 | J/Jor 1.000 | it 0 | 0.0 s
+  G3t  zero        : gait  1 held  4 rel  2 rec  2 / 16 (err 10) | qsim gait  0 | J med      0.04 | J/Jor 0.079 | it 34 | 587.5 s
+  G3t  oracle      : gait  0 held  1 rel  0 rec  0 / 15 (err 14) | qsim gait  0 | J med      0.03 | J/Jor 0.048 | it 32 | 179.1 s
+  G3t  oracle_noise: gait  0 held  0 rel  0 rec  0 / 0 (err 0) | qsim gait  0 | J med       nan | J/Jor nan | it 0 | 0.0 s
+  G3t  pin         : gait  0 held  0 rel  0 rec  0 / 0 (err 0) | qsim gait  0 | J med       nan | J/Jor nan | it 0 | 0.0 s
+  G4t  oracle_raw  : gait 13 held 16 rel 16 rec 16 / 16 (err 0) | qsim gait 13 | J med      0.62 | J/Jor 1.000 | it 0 | 0.0 s
+  G4t  zero        : gait  0 held  0 rel 16 rec  7 / 16 (err 0) | qsim gait  1 | J med      0.10 | J/Jor 0.118 | it 52 | 102.1 s
+  G4t  oracle      : gait  0 held  3 rel 14 rec  8 / 16 (err 0) | qsim gait  2 | J med      0.10 | J/Jor 0.181 | it 42 | 70.2 s
+  G4t  oracle_noise: gait  0 held  0 rel  0 rec  0 / 0 (err 0) | qsim gait  0 | J med       nan | J/Jor nan | it 0 | 0.0 s
+  G4t  pin         : gait  0 held  0 rel  0 rec  0 / 0 (err 0) | qsim gait  0 | J med       nan | J/Jor nan | it 0 | 0.0 s

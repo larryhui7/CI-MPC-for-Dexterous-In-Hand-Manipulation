@@ -1,0 +1,13 @@
+22 states (10 lifted)
+  cqdc_k100        lifted : object-row rel. error med 0.010 max 0.028 | cosine med 1.000 | all rows rel med 0.003
+  cqdc_k100        contact: object-row rel. error med 0.005 max 0.005 | cosine med 1.000 | all rows rel med 0.001
+  selective_k100   lifted : object-row rel. error med 0.270 max 0.655 | cosine med 0.963 | all rows rel med 0.245
+  selective_k100   contact: object-row rel. error med 0.005 max 0.005 | cosine med 1.000 | all rows rel med 0.002
+  desaxce_exact    lifted : object-row rel. error med 0.296 max 0.715 | cosine med 0.955 | all rows rel med 0.293
+  desaxce_exact    contact: object-row rel. error med 0.274 max 0.274 | cosine med 0.964 | all rows rel med 0.290
+  selective_exact  lifted : object-row rel. error med 0.296 max 0.715 | cosine med 0.955 | all rows rel med 0.293
+  selective_exact  contact: object-row rel. error med 0.274 max 0.274 | cosine med 0.964 | all rows rel med 0.290
+  cqdc_k3000       lifted : object-row rel. error med 0.005 max 0.460 | cosine med 1.000 | all rows rel med 0.001
+  cqdc_k3000       contact: object-row rel. error med 0.002 max 0.002 | cosine med 1.000 | all rows rel med 0.000
+  selective_k3000  lifted : object-row rel. error med 0.186 max 0.891 | cosine med 0.983 | all rows rel med 0.270
+  selective_k3000  contact: object-row rel. error med 0.002 max 0.002 | cosine med 1.000 | all rows rel med 0.000
