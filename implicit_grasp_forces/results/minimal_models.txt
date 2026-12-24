@@ -1,0 +1,23 @@
+(1) no_penetration  n 1440: log F = +1.55 -0.91 [-0.93,-0.90] log gap' -0.99 [-1.00,-0.98] log kappa +0.01 [-0.01,+0.03] log Kp; R2 0.970; F gap' kappa h median 0.288
+(1) retracted       n 1200: log F = +1.45 -0.96 [-0.97,-0.94] log gap' -1.00 [-1.01,-0.99] log kappa -0.00 [-0.02,+0.02] log Kp; R2 0.969; F gap' kappa h median 0.310
+(1) penetrating     n 960: log F = +0.29 -0.04 [-0.10,+0.02] log gap' -0.12 [-0.18,-0.07] log kappa +0.88 [+0.79,+0.96] log Kp; R2 0.366; F gap' kappa h median 0.529
+(1) free_z_grasp  hold command (d = 0), Kp 50: total planned force (all links) vs kappa 30/100/300/1000/3000: 91.6 41.6 19.1 7.3 2.8 N
+(1) free_z_grasp  hold command (d = 0), Kp 100: total planned force (all links) vs kappa 30/100/300/1000/3000: 117.0 51.3 22.3 8.0 2.9 N
+(1) free_z_grasp  hold command (d = 0), Kp 200: total planned force (all links) vs kappa 30/100/300/1000/3000: 147.0 61.4 25.0 8.4 2.9 N
+(1) free_z_grasp  hold command (d = 0), Kp 400: total planned force (all links) vs kappa 30/100/300/1000/3000: 180.0 70.5 27.0 8.7 3.0 N
+(1) free_z_index  hold command (d = 0), Kp 50: total planned force (all links) vs kappa 30/100/300/1000/3000: 109.5 59.4 36.4 23.3 17.4 N
+(1) free_z_index  hold command (d = 0), Kp 100: total planned force (all links) vs kappa 30/100/300/1000/3000: 152.8 86.5 55.6 38.3 30.8 N
+(1) free_z_index  hold command (d = 0), Kp 200: total planned force (all links) vs kappa 30/100/300/1000/3000: 218.1 129.5 88.2 65.9 56.9 N
+(1) free_z_index  hold command (d = 0), Kp 400: total planned force (all links) vs kappa 30/100/300/1000/3000: 319.6 200.9 146.5 118.7 108.4 N
+(1) free_z_thumb  hold command (d = 0), Kp 50: total planned force (all links) vs kappa 30/100/300/1000/3000: 109.5 59.4 36.4 23.3 17.4 N
+(1) free_z_thumb  hold command (d = 0), Kp 100: total planned force (all links) vs kappa 30/100/300/1000/3000: 152.8 86.5 55.6 38.3 30.8 N
+(1) free_z_thumb  hold command (d = 0), Kp 200: total planned force (all links) vs kappa 30/100/300/1000/3000: 218.1 129.5 88.2 65.9 56.9 N
+(1) free_z_thumb  hold command (d = 0), Kp 400: total planned force (all links) vs kappa 30/100/300/1000/3000: 319.6 200.9 146.5 118.7 108.4 N
+(2) 1D closed form (k = Kp / n'JJ'n, delta 1 mm, C 0.288), Kp 50: predicted total squeeze 86.1 42.5 20.8 8.5 3.4 N  (qsim: 91.6 41.6 19.1 7.3 2.8)
+(2) 1D closed form (k = Kp / n'JJ'n, delta 1 mm, C 0.288), Kp 100: predicted total squeeze 115.5 54.7 25.4 9.6 3.6 N  (qsim: 117.0 51.3 22.3 8.0 2.9)
+(2) 1D closed form (k = Kp / n'JJ'n, delta 1 mm, C 0.288), Kp 200: predicted total squeeze 151.8 68.2 29.5 10.4 3.7 N  (qsim: 147.0 61.4 25.0 8.4 2.9)
+(2) 1D closed form (k = Kp / n'JJ'n, delta 1 mm, C 0.288), Kp 400: predicted total squeeze 194.0 81.5 32.9 10.9 3.8 N  (qsim: 180.0 70.5 27.0 8.7 3.0)
+    lever n'JJ'n per finger [0.0078, 0.0115, 0.0078, 0.0062] m^2 -> k_cart at Kp 100: [12847.0, 8717.0, 12847.0, 16076.0] N/m; log(pred / qsim) mean +0.13, max |.| 0.24
+(3) planar antipodal hold threshold kappa* = 2 mu C / (m g h delta) (delta 1 mm): m 0.1 mu 0.3: 1762  m 0.1 mu 1.0: 5874  m 1.0 mu 0.3: 176  m 1.0 mu 1.0: 587
+(4) Drake PT, gravity off, commanded inward s -> measured normal (per finger): s=0: -0.0 -0.0 -0.0 -0.0 | s=2: 1.1 1.2 1.2 1.5 | s=5: 4.3 4.4 4.5 5.1 | s=10: 9.4 9.5 9.9 11.3 | s=15: 14.5 14.5 15.2 17.4 | s=20: 19.5 19.4 20.5 23.5 | s=30: 29.5 29.2 30.9 35.5
+    per-finger fit  F_meas = A s + b: A 1.00 b -0.51  A 0.99 b -0.39  A 1.05 b -0.54  A 1.20 b -0.59

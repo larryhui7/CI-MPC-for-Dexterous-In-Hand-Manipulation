@@ -1,0 +1,30 @@
+== free rod 0.1 kg (6 tasks)
+   plan L : model success 0.67, planned sum|F| 141.4, internal 81.7, wrench 1.8, separated 111.3
+   plan 3k: model success 0.67, planned sum|F| 19.7, internal 11.6, wrench 0.5, separated 3.5
+   Drake success / dropped: A 0.67/0.00  E 0.00/1.00  W 0.00/1.00  S 0.67/0.00  G 0.00/1.00  K 0.33/0.50  KL 0.50/0.00  CR 0.00/1.00  A_cyl 0.33/0.00
+     rod_free_m0.1_rot_y+     A:S E:d W:d S:S G:d K:S KL:S CR:d A_cyl:S
+     rod_free_m0.1_rot_y-     A:- E:d W:d S:- G:d K:d KL:- CR:d A_cyl:-
+     rod_free_m0.1_rot_z+     A:S E:d W:d S:S G:d K:d KL:S CR:d A_cyl:-
+     rod_free_m0.1_rot_z-     A:- E:d W:d S:- G:d K:- KL:- CR:d A_cyl:-
+     rod_free_m0.1_rot_x+     A:S E:d W:d S:S G:d K:S KL:- CR:d A_cyl:-
+     rod_free_m0.1_hold       A:S E:d W:d S:S G:d K:d KL:S CR:d A_cyl:S
+== free rod 0.3 kg (6 tasks)
+   plan L : model success 0.67, planned sum|F| 131.4, internal 75.9, wrench 2.3, separated 104.4
+   plan 3k: model success 0.67, planned sum|F| 23.7, internal 14.2, wrench 1.7, separated 4.3
+   Drake success / dropped: A 0.17/0.00  E 0.00/1.00  W 0.00/1.00  S 0.67/0.00  G 0.00/1.00  K 0.67/0.17  KL 0.50/0.00  CR 0.00/1.00  A_cyl 0.17/0.00
+     rod_free_m0.3_rot_y+     A:S E:d W:d S:S G:d K:S KL:S CR:d A_cyl:S
+     rod_free_m0.3_rot_y-     A:- E:d W:d S:- G:d K:d KL:- CR:d A_cyl:-
+     rod_free_m0.3_rot_z+     A:- E:d W:d S:S G:d K:S KL:S CR:d A_cyl:-
+     rod_free_m0.3_rot_z-     A:- E:d W:d S:- G:d K:- KL:- CR:d A_cyl:-
+     rod_free_m0.3_rot_x+     A:- E:d W:d S:S G:d K:S KL:- CR:d A_cyl:-
+     rod_free_m0.3_hold       A:- E:d W:d S:S G:d K:S KL:S CR:d A_cyl:-
+== free rod 1.0 kg (6 tasks)
+   plan L : model success 0.67, planned sum|F| 159.1, internal 92.1, wrench 5.4, separated 127.2
+   plan 3k: model success 0.67, planned sum|F| 35.4, internal 20.6, wrench 5.6, separated 2.6
+   Drake success / dropped: A 0.17/0.00  E 0.00/1.00  W 0.00/1.00  S 0.67/0.00  G 0.17/0.33  K 0.67/0.17  KL 0.67/0.00  CR 0.00/1.00  A_cyl 0.17/0.00
+     rod_free_m1_rot_y+       A:S E:d W:d S:S G:d K:S KL:S CR:d A_cyl:S
+     rod_free_m1_rot_y-       A:- E:d W:d S:- G:- K:d KL:- CR:d A_cyl:-
+     rod_free_m1_rot_z+       A:- E:d W:d S:S G:- K:S KL:S CR:d A_cyl:-
+     rod_free_m1_rot_z-       A:- E:d W:d S:- G:- K:- KL:- CR:d A_cyl:-
+     rod_free_m1_rot_x+       A:- E:d W:d S:S G:d K:S KL:S CR:d A_cyl:-
+     rod_free_m1_hold         A:- E:d W:d S:S G:S K:S KL:S CR:d A_cyl:-

@@ -1,0 +1,36 @@
+== free_rot: 322 candidates / 12 instances; reproduction (success agreement, median / max rel. J diff): A vs PT_L 1.000 0.0e+00 0.0e+00; D vs PT_H 1.000 9.8e-08 4.0e-04 (M_H fixed-point tolerance 1e-5)
+   success rate [cluster-bootstrap 95% CI]: A 0.45[0.39,0.50]  B 0.00[0.00,0.00]  C 0.50[0.48,0.53]  D 0.00[0.00,0.00]  E 0.00[0.00,0.00]  F 0.00[0.00,0.00]  G 0.23[0.14,0.33]  H 0.06[0.01,0.13]  Cl 0.46[0.40,0.52]  Ce 0.50[0.47,0.53]  Bl 0.00[0.00,0.00]  Be 0.00[0.00,0.00]  SL 0.39[0.25,0.50]  SH 0.39[0.26,0.50]  CR 0.00[0.00,0.00]
+   force_main         +0.477 [+0.440, +0.514]
+   motion_main        -0.026 [-0.054, -0.003]
+   interaction        -0.053 [-0.108, -0.006]
+   force_main_logJ    +2.897 [+2.592, +3.199]
+   motion_main_logJ   -0.107 [-0.152, -0.069]
+   planned force (mean over steps, N): L total 102.5 internal 57.1 wrench 7.0 on separated tips 57.6 | H total 50.8 internal 27.8 wrench 11.5 separated 24.4
+   measured internal force / mean contacts / commanded share on separated tips: A 41.9/3.39/0.09  B 12.4/0.79/0.48  C 43.2/3.42/0.09  D 13.8/0.91/0.43  E 0.5/0.15/0.00  F 0.6/0.19/0.00  G 13.6/3.06/0.02  H 15.4/1.89/0.03  Cl 47.6/3.48/0.06  Ce 42.5/3.40/0.02  Bl 14.1/0.83/0.45  Be 12.1/0.77/0.20  SL 20.0/3.62/0.09  SH 21.6/3.60/0.10
+== reloc: 557 candidates / 16 instances; reproduction (success agreement, median / max rel. J diff): A vs PT_L 1.000 0.0e+00 0.0e+00; D vs PT_H 1.000 5.5e-07 1.2e-01 (M_H fixed-point tolerance 1e-5)
+   success rate [cluster-bootstrap 95% CI]: A 0.39[0.28,0.49]  B 0.06[0.05,0.08]  C 0.36[0.24,0.47]  D 0.09[0.08,0.10]  E 0.00[0.00,0.00]  F 0.00[0.00,0.00]  G 0.18[0.08,0.28]  H 0.09[0.05,0.14]  Cl 0.45[0.36,0.53]  Ce 0.36[0.25,0.47]  Bl 0.08[0.06,0.09]  Be 0.06[0.05,0.08]  SL 0.37[0.21,0.52]  SH 0.38[0.23,0.52]  CR 0.06[0.05,0.08]
+   force_main         +0.300 [+0.198, +0.395]
+   motion_main        +0.004 [-0.012, +0.023]
+   interaction        +0.057 [+0.024, +0.100]
+   force_main_logJ    +2.401 [+2.150, +2.653]
+   motion_main_logJ   -0.073 [-0.105, -0.041]
+   planned force (mean over steps, N): L total 123.0 internal 67.7 wrench 6.5 on separated tips 56.6 | H total 55.1 internal 30.1 wrench 11.2 separated 18.3
+   measured internal force / mean contacts / commanded share on separated tips: A 55.6/3.33/0.12  B 17.3/1.11/0.42  C 57.3/3.32/0.13  D 18.6/1.24/0.38  E 0.3/0.14/0.00  F 0.5/0.19/0.00  G 16.4/3.15/0.02  H 16.5/2.21/0.03  Cl 64.2/3.49/0.08  Ce 56.3/3.28/0.04  Bl 19.0/1.18/0.40  Be 17.3/1.09/0.10  SL 19.2/3.32/0.16  SH 21.7/3.41/0.14
+== rotz: 208 candidates / 8 instances; reproduction (success agreement, median / max rel. J diff): A vs PT_L 1.000 0.0e+00 0.0e+00; D vs PT_H 1.000 2.6e-04 9.2e-03 (M_H fixed-point tolerance 1e-5)
+   success rate [cluster-bootstrap 95% CI]: A 0.75[0.71,0.78]  B 0.64[0.58,0.71]  C 0.74[0.70,0.78]  D 0.72[0.68,0.75]  E 0.00[0.00,0.00]  F 0.00[0.00,0.00]  G 0.00[0.00,0.00]  H 0.00[0.00,0.00]  Cl 0.75[0.71,0.79]  Ce 0.72[0.65,0.78]  Bl 0.64[0.58,0.71]  Be 0.55[0.41,0.66]  SL 0.33[0.15,0.49]  SH 0.71[0.66,0.76]  CR 0.64[0.58,0.71]
+   force_main         +0.062 [+0.024, +0.096]
+   motion_main        -0.034 [-0.062, -0.002]
+   interaction        +0.077 [+0.038, +0.120]
+   force_main_logJ    -0.078 [-0.210, +0.088]
+   motion_main_logJ   +0.039 [-0.048, +0.113]
+   planned force (mean over steps, N): L total 57.0 internal 34.2 wrench 21.6 on separated tips 37.7 | H total 28.0 internal 1.4 wrench 26.7 separated 6.7
+   measured internal force / mean contacts / commanded share on separated tips: A 5.1/0.96/0.43  B 2.1/0.69/0.29  C 9.4/1.14/0.42  D 3.6/0.79/0.23  E 0.0/0.00/0.00  F 0.0/0.04/0.00  G 0.0/0.00/0.36  H 0.1/0.48/0.13  Cl 9.8/1.16/0.41  Ce 7.2/0.97/0.05  Bl 2.1/0.70/0.29  Be 1.3/0.58/0.11  SL 0.3/0.59/0.78  SH 1.9/1.03/0.74
+== all: 1087 candidates / 36 instances; reproduction (success agreement, median / max rel. J diff): A vs PT_L 1.000 0.0e+00 0.0e+00; D vs PT_H 1.000 8.3e-07 1.2e-01 (M_H fixed-point tolerance 1e-5)
+   success rate [cluster-bootstrap 95% CI]: A 0.48[0.40,0.55]  B 0.16[0.09,0.23]  C 0.47[0.40,0.55]  D 0.18[0.11,0.27]  E 0.00[0.00,0.00]  F 0.00[0.00,0.00]  G 0.16[0.10,0.23]  H 0.07[0.04,0.10]  Cl 0.51[0.45,0.57]  Ce 0.47[0.40,0.54]  Bl 0.16[0.09,0.24]  Be 0.14[0.08,0.21]  SL 0.37[0.28,0.46]  SH 0.45[0.35,0.53]  CR 0.16[0.09,0.24]
+   force_main         +0.307 [+0.239, +0.377]
+   motion_main        -0.012 [-0.026, +0.002]
+   interaction        +0.029 [-0.004, +0.061]
+   force_main_logJ    +2.074 [+1.699, +2.425]
+   motion_main_logJ   -0.061 [-0.091, -0.029]
+   planned force (mean over steps, N): L total 104.3 internal 58.1 wrench 9.5 on separated tips 53.3 | H total 48.7 internal 23.9 wrench 14.3 separated 17.9
+   measured internal force / mean contacts / commanded share on separated tips: A 41.9/2.90/0.17  B 12.9/0.93/0.41  C 44.0/2.93/0.17  D 14.3/1.06/0.37  E 0.3/0.12/0.00  F 0.4/0.16/0.00  G 12.4/2.52/0.08  H 13.0/1.79/0.05  Cl 48.9/3.04/0.14  Ce 42.8/2.87/0.03  Bl 14.3/0.98/0.39  Be 12.7/0.90/0.13  SL 15.8/2.89/0.26  SH 17.9/3.01/0.24
