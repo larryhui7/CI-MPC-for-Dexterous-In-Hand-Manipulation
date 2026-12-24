@@ -1,0 +1,45 @@
+
+== rotz: 12 line searches, 72 trial steps; rho_act quantiles (10/25/50/75/90): -176 +0.00927 +0.821 +1.19 +145
+  Drake CR: base rate of improvement among L-improving steps 0.09
+    rule L   : accepts  47/47 | precision 0.09 | recall 1.00
+    rule rhoA: accepts  30/47 | precision 0.13 | recall 1.00
+    rule rhoP: accepts  29/47 | precision 0.14 | recall 1.00
+    rule H   : accepts  33/47 | precision 0.12 | recall 1.00
+  Drake PT: base rate of improvement among L-improving steps 0.83
+    rule L   : accepts  47/47 | precision 0.83 | recall 1.00
+    rule rhoA: accepts  30/47 | precision 0.80 | recall 0.62
+    rule rhoP: accepts  29/47 | precision 0.79 | recall 0.59
+    rule H   : accepts  33/47 | precision 0.76 | recall 0.64
+  first accepted step, rule L   : stall 0/12, Drake CR improved 2, PT improved 9
+  first accepted step, rule rhoA: stall 4/12, Drake CR improved 2, PT improved 5
+  first accepted step, rule rhoP: stall 4/12, Drake CR improved 2, PT improved 5
+
+== free_rot: 12 line searches, 72 trial steps; rho_act quantiles (10/25/50/75/90): -8.06e+07 -1.27e+03 +1.29e+05 +9.7e+05 +5.88e+06
+  Drake CR: base rate of improvement among L-improving steps 0.61
+    rule L   : accepts  62/62 | precision 0.61 | recall 1.00
+    rule rhoA: accepts  37/62 | precision 0.68 | recall 0.66
+    rule rhoP: accepts  37/62 | precision 0.68 | recall 0.66
+    rule H   : accepts  37/62 | precision 0.68 | recall 0.66
+  Drake PT: base rate of improvement among L-improving steps 0.69
+    rule L   : accepts  62/62 | precision 0.69 | recall 1.00
+    rule rhoA: accepts  37/62 | precision 0.84 | recall 0.72
+    rule rhoP: accepts  37/62 | precision 0.84 | recall 0.72
+    rule H   : accepts  37/62 | precision 0.84 | recall 0.72
+  first accepted step, rule L   : stall 0/12, Drake CR improved 6, PT improved 6
+  first accepted step, rule rhoA: stall 1/12, Drake CR improved 4, PT improved 8
+  first accepted step, rule rhoP: stall 1/12, Drake CR improved 4, PT improved 8
+
+== reloc: 12 line searches, 72 trial steps; rho_act quantiles (10/25/50/75/90): -434 -46.2 -0.839 +0.158 +0.209
+  Drake CR: base rate of improvement among L-improving steps 0.59
+    rule L   : accepts  29/29 | precision 0.59 | recall 1.00
+    rule rhoA: accepts   8/29 | precision 0.75 | recall 0.35
+    rule rhoP: accepts   7/29 | precision 0.71 | recall 0.29
+    rule H   : accepts  12/29 | precision 0.75 | recall 0.53
+  Drake PT: base rate of improvement among L-improving steps 0.34
+    rule L   : accepts  29/29 | precision 0.34 | recall 1.00
+    rule rhoA: accepts   8/29 | precision 0.50 | recall 0.40
+    rule rhoP: accepts   7/29 | precision 0.57 | recall 0.40
+    rule H   : accepts  12/29 | precision 0.50 | recall 0.60
+  first accepted step, rule L   : stall 4/12, Drake CR improved 3, PT improved 1
+  first accepted step, rule rhoA: stall 8/12, Drake CR improved 3, PT improved 1
+  first accepted step, rule rhoP: stall 9/12, Drake CR improved 2, PT improved 1

@@ -1,0 +1,10 @@
+['rotz_+_k0', 'free_z_grasp', 'reloc_index_d+25_t200_g10']
+rotz_+_k0                    L: line min at a = +0.00, J(-1 hold) 236, J(0 final) 0.0947, local minima on line 2, total variation 260
+rotz_+_k0                    H: line min at a = -0.12, J(-1 hold) 243, J(0 final) 6.76, local minima on line 3, total variation 301
+                             CR: -1.50:240 -1.25:239 -1.00:240 -0.75:187 -0.50:95.7 -0.25:34.7 +0.00:4.47 +0.25:1.82 +0.50:0.762 +0.75:0.68 +1.00:0.853
+free_z_grasp                 L: line min at a = +0.00, J(-1 hold) 27.7, J(0 final) 0.0347, local minima on line 1, total variation 98.7
+free_z_grasp                 H: line min at a = -0.57, J(-1 hold) 3.69e+06, J(0 final) 849, local minima on line 32, total variation 2.01e+08
+                             CR: -1.50:2.84e+05 -1.25:1.89e+05 -1.00:1.46e+05 -0.75:1.36e+05 -0.50:1.31e+05 -0.25:1.36e+05 +0.00:1.45e+05 +0.25:1.55e+05 +0.50:1.6e+05 +0.75:1.66e+05 +1.00:1.76e+05
+reloc_index_d+25_t200_g10    L: line min at a = +0.00, J(-1 hold) 1.9, J(0 final) 0.0838, local minima on line 1, total variation 22.1
+reloc_index_d+25_t200_g10    H: line min at a = -0.97, J(-1 hold) 0.803, J(0 final) 2.5, local minima on line 14, total variation 2.84e+03
+                             CR: -1.50:2.09e+05 -1.25:1.9e+05 -1.00:0.834 -0.75:0.608 -0.50:9.92e+03 -0.25:7.34e+03 +0.00:7.07e+03 +0.25:8.06e+03 +0.50:9.01e+03 +0.75:1.16e+04 +1.00:1.11e+04

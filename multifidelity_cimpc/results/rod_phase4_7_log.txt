@@ -1,0 +1,69 @@
+8 instances in 389 s
+
+== rotz: 208 candidates; |J_H - J_L| > 1e-3 in 208
+  pred1: Spearman with J_H - J_L +0.47, sign agreement 0.52, median relative error 1.01
+  pred2: Spearman with J_H - J_L +0.48, sign agreement 0.81, median relative error 0.89
+  predV: Spearman with J_H - J_L +0.20, sign agreement 0.45, median relative error 1.00
+  captured fraction of J_H - J_L (median) at m = 1, 2, 3, 5 stages:
+    rand  +0.03  +0.06  +0.11  +0.27   | ranking vs Drake CR (m=3): Spearman +0.84
+    gap   +0.02  +0.06  +0.13  +0.32   | ranking vs Drake CR (m=3): Spearman +0.76
+    force +0.02  +0.09  +0.18  +0.32   | ranking vs Drake CR (m=3): Spearman +0.79
+    blr   +0.04  +0.10  +0.22  +0.37   | ranking vs Drake CR (m=3): Spearman +0.78
+    disc  +0.12  +0.20  +0.22  +0.47   | ranking vs Drake CR (m=3): Spearman +0.87
+    val1  +0.14  +0.12  +0.25  +0.51   | ranking vs Drake CR (m=3): Spearman +0.82
+    val2  +0.15  +0.16  +0.26  +0.46   | ranking vs Drake CR (m=3): Spearman +0.84
+    valV  +0.08  +0.11  +0.19  +0.39   | ranking vs Drake CR (m=3): Spearman +0.80
+    knap  +0.07  +0.17  +0.25  +0.47   | ranking vs Drake CR (m=3): Spearman +0.80
+    orac  +0.24  +0.43  +0.58  +0.68   | ranking vs Drake CR (m=3): Spearman +0.76
+    (L alone +0.78, H alone +0.60) | time per plan [ms]: {'t_L': 5.485604051500559, 't_df': 42.465707985684276, 't_val': 34.44558347109705, 't_blr': 3.3150414237752557}
+
+== free_rot: 324 candidates; |J_H - J_L| > 1e-3 in 324
+  pred1: Spearman with J_H - J_L +0.16, sign agreement 0.51, median relative error 1.00
+  pred2: Spearman with J_H - J_L +0.32, sign agreement 0.87, median relative error 5.47
+  predV: Spearman with J_H - J_L -0.03, sign agreement 0.46, median relative error 1.00
+  captured fraction of J_H - J_L (median) at m = 1, 2, 3, 5 stages:
+    rand  +0.23  +0.49  +0.71  +1.27   | ranking vs Drake CR (m=3): Spearman +0.28
+    gap   +0.03  +0.47  +0.89  +0.98   | ranking vs Drake CR (m=3): Spearman +0.13
+    force +0.03  +0.30  +0.59  +0.86   | ranking vs Drake CR (m=3): Spearman +0.25
+    blr   +0.05  +0.41  +0.61  +0.83   | ranking vs Drake CR (m=3): Spearman +0.29
+    disc  +0.83  +1.12  +1.09  +1.04   | ranking vs Drake CR (m=3): Spearman +0.24
+    val1  +0.80  +1.00  +1.00  +1.04   | ranking vs Drake CR (m=3): Spearman +0.21
+    val2  +0.97  +1.03  +1.02  +1.03   | ranking vs Drake CR (m=3): Spearman +0.25
+    valV  +0.50  +0.83  +1.00  +1.00   | ranking vs Drake CR (m=3): Spearman +0.16
+    knap  +0.29  +0.59  +0.84  +0.95   | ranking vs Drake CR (m=3): Spearman +0.23
+    orac  +0.47  +0.73  +0.97  +1.00   | ranking vs Drake CR (m=3): Spearman +0.21
+    (L alone -0.21, H alone +0.26) | time per plan [ms]: {'t_L': 18.582333461381495, 't_df': 282.74679195601493, 't_val': 43.216645484790206, 't_blr': 3.8059584330767393}
+
+== reloc: 558 candidates; |J_H - J_L| > 1e-3 in 558
+  pred1: Spearman with J_H - J_L +0.12, sign agreement 0.59, median relative error 1.00
+  pred2: Spearman with J_H - J_L +0.56, sign agreement 0.82, median relative error 2.95
+  predV: Spearman with J_H - J_L +0.17, sign agreement 0.59, median relative error 1.00
+  captured fraction of J_H - J_L (median) at m = 1, 2, 3, 5 stages:
+    rand  +0.08  +0.24  +0.42  +0.78   | ranking vs Drake CR (m=3): Spearman +0.39
+    gap   +0.00  +0.05  +0.16  +0.53   | ranking vs Drake CR (m=3): Spearman +0.26
+    force +0.00  +0.02  +0.20  +0.54   | ranking vs Drake CR (m=3): Spearman +0.27
+    blr   +0.08  +0.44  +0.58  +0.90   | ranking vs Drake CR (m=3): Spearman +0.27
+    disc  +0.67  +0.79  +0.93  +1.00   | ranking vs Drake CR (m=3): Spearman +0.38
+    val1  +0.56  +0.72  +0.94  +1.00   | ranking vs Drake CR (m=3): Spearman +0.42
+    val2  +0.82  +0.86  +0.93  +1.00   | ranking vs Drake CR (m=3): Spearman +0.46
+    valV  +0.37  +0.73  +0.84  +1.00   | ranking vs Drake CR (m=3): Spearman +0.43
+    knap  +0.10  +0.50  +0.71  +0.94   | ranking vs Drake CR (m=3): Spearman +0.30
+    orac  +0.45  +0.78  +0.95  +0.99   | ranking vs Drake CR (m=3): Spearman +0.31
+    (L alone +0.10, H alone +0.31) | time per plan [ms]: {'t_L': 14.036166481673717, 't_df': 181.23964604455978, 't_val': 36.486500524915755, 't_blr': 4.05474950093776}
+
+== rod: 210 candidates; |J_H - J_L| > 1e-3 in 210
+  pred1: Spearman with J_H - J_L +0.58, sign agreement 0.59, median relative error 1.02
+  pred2: Spearman with J_H - J_L +0.71, sign agreement 0.85, median relative error 0.71
+  predV: Spearman with J_H - J_L +0.36, sign agreement 0.57, median relative error 1.00
+  captured fraction of J_H - J_L (median) at m = 1, 2, 3, 5 stages:
+    rand  +0.05  +0.10  +0.17  +0.42   | ranking vs Drake CR (m=3): Spearman +0.58
+    gap   +0.01  +0.05  +0.12  +0.44   | ranking vs Drake CR (m=3): Spearman +0.56
+    force +0.03  +0.13  +0.24  +0.54   | ranking vs Drake CR (m=3): Spearman +0.59
+    blr   +0.04  +0.14  +0.25  +0.51   | ranking vs Drake CR (m=3): Spearman +0.62
+    disc  +0.10  +0.20  +0.30  +0.52   | ranking vs Drake CR (m=3): Spearman +0.63
+    val1  +0.06  +0.15  +0.29  +0.56   | ranking vs Drake CR (m=3): Spearman +0.63
+    val2  +0.10  +0.20  +0.36  +0.55   | ranking vs Drake CR (m=3): Spearman +0.61
+    valV  +0.06  +0.16  +0.21  +0.46   | ranking vs Drake CR (m=3): Spearman +0.57
+    knap  +0.06  +0.18  +0.31  +0.50   | ranking vs Drake CR (m=3): Spearman +0.60
+    orac  +0.18  +0.39  +0.59  +0.79   | ranking vs Drake CR (m=3): Spearman +0.65
+    (L alone +0.57, H alone +0.68) | time per plan [ms]: {'t_L': 14.069103985093534, 't_df': 55.933917057700455, 't_val': 40.870479424484074, 't_blr': 8.944728993810713}
